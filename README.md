@@ -1,6 +1,6 @@
-# BMS THK Projects
+# Falcon BMS Projects
 
-Skins, cockpits and fixes for Falcon BMS 4.38. This page always points to the latest version of each package.
+Skins, cockpits, airbases and fixes for Falcon BMS 4.38. This page always points to the latest version of each package.
 
 Private repository. The packages contain edited and original Falcon BMS files, so do not make it public without checking that first.
 
