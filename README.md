@@ -20,7 +20,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | KC-135R Asenalar | `KC135R_Turkish_Asenalar_v2.zip` | [Release](../../releases/tag/kc135r-asenalar-v2) | [Read](readmes/KC135R_Turkish_Asenalar_v2.txt) |
 | Gioia del Colle runways and taxiways | `GioiaDelColle_Runways_Taxiways_v4_16K.zip` | [Release](../../releases/tag/gioia-del-colle-v4) | [Read](readmes/GioiaDelColle_Runways_Taxiways_v4_16K.txt) |
 
-Every version here has been tested in BMS. A new version replaces the old one only after it is tested and approved.
+A new version replaces the old one only after it is tested in BMS and approved.
 
 ## Previews
 
