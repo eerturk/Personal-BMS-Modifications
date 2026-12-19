@@ -15,12 +15,12 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | Skin 6, Kartallar and Yarasalar | `Skin6_KartallarYarasalar_v4_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v4_FULL.txt) |
 | Skin 7, 182 Atmacalar | `Skin7_Atmacalar182_v10_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin7_Atmacalar182_v10_FULL.txt) |
 | HTO: THK cockpit fix and Pars for the 50+ | `THK_F16_CockpitFix_Pars_v5_FULL.zip` | [Release](../../releases/tag/hto-cockpitfix-pars-v5) | [Read](readmes/THK_F16_CockpitFix_Pars_v5_FULL.txt) |
-| Korea, Balkans, LKTO-: THK 50+ (not yet tried in BMS) | `THK_Block50plus_Korea_Balkans_v2_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v2) | [Read](readmes/THK_Block50plus_Korea_Balkans_v2_FULL.txt) |
-| F-16D Block 52+, Pars as skin 2 (not yet tried in BMS) | `THK_F16D_Block52plus_Pars_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-pars-v1) | [Read](readmes/THK_F16D_Block52plus_Pars_v1_FULL.txt) |
+| Korea, Balkans, LKTO-: THK 50+ | `THK_Block50plus_Korea_Balkans_v2_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v2) | [Read](readmes/THK_Block50plus_Korea_Balkans_v2_FULL.txt) |
+| F-16D Block 52+, Pars as skin 2 | `THK_F16D_Block52plus_Pars_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-pars-v1) | [Read](readmes/THK_F16D_Block52plus_Pars_v1_FULL.txt) |
 | KC-135R Asenalar | `KC135R_Turkish_Asenalar_v2.zip` | [Release](../../releases/tag/kc135r-asenalar-v2) | [Read](readmes/KC135R_Turkish_Asenalar_v2.txt) |
 | Gioia del Colle runways and taxiways | `GioiaDelColle_Runways_Taxiways_v4_16K.zip` | [Release](../../releases/tag/gioia-del-colle-v4) | [Read](readmes/GioiaDelColle_Runways_Taxiways_v4_16K.txt) |
 
-Only tested and approved versions replace the ones above, unless marked "not yet tried".
+Every version here has been tested in BMS. A new version replaces the old one only after it is tested and approved.
 
 ## Previews
 
