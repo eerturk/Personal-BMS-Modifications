@@ -1,0 +1,82 @@
+﻿181 Filo "Pars" (Leopard) - v5 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 5
+Full set (4 files). Unofficial fan-made skin, not tested in the game.
+
+ENGLISH
+FIX (v5): the stray red triangle under the left wing (on the flap) is gone, with two smaller
+stray bits next to it. Only F-16CM50_Albedo9.dds changed.
+
+SLOT: this package is for skin 5 (moved from slot 7). The textures are the same, only renamed.
+
+FIX (v4): wet look in rain. The last channel (W, wetness) of both ARMW files is now the
+inverse of the R channel: W = 255 - R. Before, W was high almost everywhere, so the wet jet
+became mirror-like and looked see-through. Only F-16CM50_ARMW9.dds and ARMW10.dds changed.
+
+FIX (v3): the black WARNING plate below the canopy (left side) is now one clean rectangle.
+Before, its top edge had a step in the middle. Only F-16CM50_Albedo9.dds changed.
+
+v2: no diagonal line through the leopard any more. The grey hinge-cover strip that the
+DCS texture paints across the leopard is filled with leopard art (from the matching side
+of the face). The DIYARBAKIR band is redrawn cleanly, centred on the BMS fin.
+Only F-16CM50_Albedo10.dds changed.
+
+181 Filo "Pars" (8th Main Jet Base, Diyarbakir) for skin slot 5.
+Replaces skin 5 (F-16CM50_Albedo9/10, ARMW9/10).
+- Tail: ported from the DCS livery "TUAF Diyarbakir 8 Ana Jet Us Komutanligi"
+  (leopard with green eyes, black DIYARBAKIR band with red letters, Turkish flag).
+  Only the markings were taken; the fin paint is the clean BMS fin in the same grey as
+  the airframe. The band is moved down to sit under the BMS fin cap.
+- Each of the 4 tail-number variants of the BMS model has a 181 Filo Block 50 serial:
+  07-1018, 07-1005, 07-1011, 07-1006. Includes the fin-edge fix (no see-through gap).
+- Pilot patch: 8th Main Jet Base patch from the same DCS livery.
+- Airframe: the same as Akincilar 152 v19 (DCS greys, standard Turkish markings).
+  Note: the canopy data block still reads the 152 serial 90-0035.
+- ARMW9/10: same shine maps as Akincilar v19 (stock BMS), with the new W channel (v4).
+
+INSTALL
+1. Open  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
+2. Back up these 4 files first:
+   F-16CM50_Albedo9.dds  F-16CM50_Albedo10.dds  F-16CM50_ARMW9.dds  F-16CM50_ARMW10.dds
+3. Copy the 4 .dds files from this zip in and overwrite.
+UNDO: copy your backup files back.
+
+------------------------------------------------------------------------------
+TÜRKÇE
+DÜZELTME (v5): sol kanat altında, flap üzerindeki yanlış kırmızı üçgen ve yanındaki iki küçük
+parça temizlendi. Sadece F-16CM50_Albedo9.dds değişti.
+
+YUVA: bu paket 5. kaplama içindir (7. yuvadan taşındı). Dokular aynı, sadece dosya adları değişti.
+
+DÜZELTME (v4): yağmurdaki ıslak görünüm. İki ARMW dosyasının son kanalı (W, ıslaklık) artık
+R kanalının negatifi: W = 255 - R. Önceden W neredeyse her yerde yüksekti; ıslanan uçak ayna
+gibi parlıyor ve içi görünüyormuş gibi duruyordu. Sadece F-16CM50_ARMW9.dds ve ARMW10.dds değişti.
+
+DÜZELTME (v3): kanopinin altındaki siyah WARNING plakası (sol taraf) artık tek parça, düzgün
+bir dikdörtgen. Önceden üst kenarının ortasında bir basamak vardı. Sadece F-16CM50_Albedo9.dds değişti.
+
+v2: parsın üzerindeki çapraz çizgi kaldırıldı. DCS dokusunun parsın üzerine çizdiği gri
+menteşe kapağı şeridi, parsın kendi deseniyle (yüzün karşı tarafından) dolduruldu.
+DİYARBAKIR bandı BMS kuyruğuna ortalanarak temiz şekilde yeniden çizildi.
+Sadece F-16CM50_Albedo10.dds değişti.
+
+181 Filo "Pars" (8. Ana Jet Üs, Diyarbakır), 5. kaplama yuvası için.
+5. kaplamanın yerine geçer (F-16CM50_Albedo9/10, ARMW9/10).
+- Dikey kuyruk: DCS'teki "TUAF Diyarbakir 8 Ana Jet Us Komutanligi" kaplamasından
+  aktarıldı (yeşil gözlü pars, kırmızı harfli siyah DİYARBAKIR bandı, Türk bayrağı).
+  Sadece işaretler alındı; kuyruk boyası gövdeyle aynı gride temiz BMS kuyruğu. Bant,
+  BMS kuyruk kapağının altına oturacak şekilde aşağı alındı.
+- BMS modelindeki 4 kuyruk numarası varyantının her birinde bir 181 Filo Block 50 seri
+  numarası var: 07-1018, 07-1005, 07-1011, 07-1006. Kuyruk kenarı düzeltmesi de dahil
+  (saydam boşluk yok).
+- Pilot arması: aynı DCS kaplamasından 8. Ana Jet Üs arması.
+- Gövde: Akıncılar 152 v19 ile aynı (DCS grileri, standart Türk işaretleri).
+  Not: kanopi bilgi etiketinde hâlâ 152'nin 90-0035 seri numarası yazıyor.
+- ARMW9/10: Akıncılar v19 ile aynı parlaklık dosyaları (BMS'in orijinalleri), yeni W kanalıyla (v4).
+
+KURULUM
+1. Falcon BMS 4.38\Data\TerrData\Objects\Models\1052 klasörünü açın.
+2. Önce şu 4 dosyanın yedeğini alın:
+   F-16CM50_Albedo9.dds  F-16CM50_Albedo10.dds  F-16CM50_ARMW9.dds  F-16CM50_ARMW10.dds
+3. Bu zip içindeki 4 .dds dosyasını klasöre kopyalayıp üzerine yazın.
+GERİ ALMA: yedek dosyalarınızı geri kopyalayın.
+
+Resmi olmayan, hayran yapımı kaplama; oyunda test edilmedi.

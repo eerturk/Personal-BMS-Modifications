@@ -1,0 +1,43 @@
+﻿Arctic Splinter - original version, v2 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 3
+Full set (4 files). Unofficial fan-made skin, not tested in the game.
+
+ENGLISH
+SLOT: this package is for skin 3 (moved from slot 5). The textures are the same, only renamed.
+
+FIX (v2): wet look in rain. The last channel (W, wetness) of both ARMW files is now the
+inverse of the R channel: W = 255 - R. Before, W was high almost everywhere, so the wet jet
+became mirror-like and looked see-through. Only F-16CM50_ARMW5.dds and ARMW6.dds changed.
+
+The first Arctic Splinter skin (splinter pattern on top and under the fuselage), for skin
+slot 3. Replaces skin 3 (F-16CM50_Albedo5/6, ARMW5/6).
+- F-16CM50_ARMW5.dds is the stock BMS shine map with the new W channel (v2). It is included so this zip is a full set:
+  it also undoes the shine map from the HQ / PhotoTop Arctic versions if you installed one.
+
+INSTALL
+1. Open  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
+2. Back up these 4 files first:
+   F-16CM50_Albedo5.dds  F-16CM50_Albedo6.dds  F-16CM50_ARMW5.dds  F-16CM50_ARMW6.dds
+3. Copy the 4 .dds files from this zip in and overwrite.
+UNDO: copy your backup files back.
+
+------------------------------------------------------------------------------
+TÜRKÇE
+YUVA: bu paket 3. kaplama içindir (5. yuvadan taşındı). Dokular aynı, sadece dosya adları değişti.
+
+DÜZELTME (v2): yağmurdaki ıslak görünüm. İki ARMW dosyasının son kanalı (W, ıslaklık) artık
+R kanalının negatifi: W = 255 - R. Önceden W neredeyse her yerde yüksekti; ıslanan uçak ayna
+gibi parlıyor ve içi görünüyormuş gibi duruyordu. Sadece F-16CM50_ARMW5.dds ve ARMW6.dds değişti.
+
+İlk yapılan Arctic Splinter kaplaması (gövdenin üstünde ve altında kırık desen), 3. kaplama
+yuvası için. 3. kaplamanın yerine geçer (F-16CM50_Albedo5/6, ARMW5/6).
+- F-16CM50_ARMW5.dds yeni W kanallı (v2) orijinal BMS parlaklık dosyasıdır. Zip tam set olsun diye eklendi:
+  HQ / PhotoTop Arctic sürümlerinden birini kurduysanız onun parlaklık dosyasını da geri alır.
+
+KURULUM
+1. Falcon BMS 4.38\Data\TerrData\Objects\Models\1052 klasörünü açın.
+2. Önce şu 4 dosyanın yedeğini alın:
+   F-16CM50_Albedo5.dds  F-16CM50_Albedo6.dds  F-16CM50_ARMW5.dds  F-16CM50_ARMW6.dds
+3. Bu zip içindeki 4 .dds dosyasını klasöre kopyalayıp üzerine yazın.
+GERİ ALMA: yedek dosyalarınızı geri kopyalayın.
+
+Resmi olmayan, hayran yapımı kaplama; oyunda test edilmedi.

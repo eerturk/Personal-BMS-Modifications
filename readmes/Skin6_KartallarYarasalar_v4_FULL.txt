@@ -1,0 +1,70 @@
+﻿"Kartallar / Yarasalar" (Beyaz Kartallar) - v4 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 6
+Full set (4 files). Unofficial fan-made skin, not tested in the game.
+
+ENGLISH
+FIX (v4): the stray red triangle under the left wing (on the flap) is gone, with two smaller
+stray bits next to it. Only F-16CM50_Albedo11.dds changed.
+
+SLOT: this package is for skin 6 (moved from slot 8). The textures are the same, only renamed.
+
+FIX (v3): wet look in rain. The last channel (W, wetness) of both ARMW files is now the
+inverse of the R channel: W = 255 - R. Before, W was high almost everywhere, so the wet jet
+became mirror-like and looked see-through. Only F-16CM50_ARMW11.dds and ARMW12.dds changed.
+
+NEW (v2): the right side of the fin now has the YARASALAR bat instead of a mirrored eagle.
+Only F-16CM50_Albedo12.dds changed.
+
+Eagle (left) and bat (right) tail for skin slot 6.
+Replaces skin 6 (F-16CM50_Albedo11/12, ARMW11/12).
+- Left side: black fin cap with orange KARTALLAR lettering and a large eagle head.
+- Right side: black fin cap with green YARASALAR lettering and a bat carrying a missile.
+- Turkish flag and serial on both sides. The eagle and bat were traced from DCS
+  screenshots of 92-0019; lettering, flag, serials and the bat's teeth were redrawn.
+- The 4 tail-number variants read 92-0019 and 92-0018 (from the screenshots), 92-0020 and
+  92-0021 (chosen as neighbouring numbers). Includes the fin-edge fix (no see-through gap).
+- Pilot patch: the same eagle head on a round patch (made up for this skin).
+- Airframe: the same as Akincilar 152 v20 (DCS greys, standard Turkish markings).
+  Note: the canopy data block still reads the 152 serial 90-0035.
+- ARMW11/12: same shine maps as Akincilar v20 (stock BMS), with the new W channel (v3).
+
+INSTALL
+1. Open  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
+2. Back up these 4 files first:
+   F-16CM50_Albedo11.dds  F-16CM50_Albedo12.dds  F-16CM50_ARMW11.dds  F-16CM50_ARMW12.dds
+3. Copy the 4 .dds files from this zip in and overwrite.
+UNDO: copy your backup files back.
+
+------------------------------------------------------------------------------
+TÜRKÇE
+DÜZELTME (v4): sol kanat altında, flap üzerindeki yanlış kırmızı üçgen ve yanındaki iki küçük
+parça temizlendi. Sadece F-16CM50_Albedo11.dds değişti.
+
+YUVA: bu paket 6. kaplama içindir (8. yuvadan taşındı). Dokular aynı, sadece dosya adları değişti.
+
+DÜZELTME (v3): yağmurdaki ıslak görünüm. İki ARMW dosyasının son kanalı (W, ıslaklık) artık
+R kanalının negatifi: W = 255 - R. Önceden W neredeyse her yerde yüksekti; ıslanan uçak ayna
+gibi parlıyor ve içi görünüyormuş gibi duruyordu. Sadece F-16CM50_ARMW11.dds ve ARMW12.dds değişti.
+
+YENİ (v2): kuyruğun sağ tarafında artık aynalanmış kartal yerine YARASALAR yarasası var.
+Sadece F-16CM50_Albedo12.dds değişti.
+
+6. kaplama yuvası için kartallı (sol) ve yarasalı (sağ) kuyruk.
+6. kaplamanın yerine geçer (F-16CM50_Albedo11/12, ARMW11/12).
+- Sol taraf: turuncu KARTALLAR yazılı siyah kuyruk ucu ve büyük kartal başı.
+- Sağ taraf: yeşil YARASALAR yazılı siyah kuyruk ucu ve füze taşıyan yarasa.
+- İki tarafta da Türk bayrağı ve seri numarası. Kartal ve yarasa, 92-0019'un DCS ekran
+  görüntülerinden çizildi; yazılar, bayrak, seri numaraları ve yarasanın dişleri yeniden
+  çizildi.
+- 4 kuyruk numarası varyantı: 92-0019 ve 92-0018 (ekran görüntülerinden), 92-0020 ve
+  92-0021 (komşu numaralar olarak seçildi). Kuyruk kenarı düzeltmesi de dahil (saydam boşluk yok).
+- Pilot arması: yuvarlak arma üzerinde aynı kartal başı (bu kaplama için tasarlandı).
+- Gövde: Akıncılar 152 v20 ile aynı (DCS grileri, standart Türk işaretleri).
+  Not: kanopi bilgi etiketinde hâlâ 152'nin 90-0035 seri numarası yazıyor.
+- ARMW11/12: Akıncılar v20 ile aynı parlaklık dosyaları (BMS'in orijinalleri), yeni W kanalıyla (v3).
+
+KURULUM
+1. Falcon BMS 4.38\Data\TerrData\Objects\Models\1052 klasörünü açın.
+2. Önce şu 4 dosyanın yedeğini alın:
+   F-16CM50_Albedo11.dds  F-16CM50_Albedo12.dds  F-16CM50_ARMW11.dds  F-16CM50_ARMW12.dds
+3. Bu zip'teki 4 .dds dosyasını klasöre kopyalayıp üzerine yazın.
+GERİ ALMA: yedek dosyalarınızı geri kopyalayın.

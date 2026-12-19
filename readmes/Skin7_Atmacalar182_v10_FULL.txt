@@ -1,0 +1,79 @@
+﻿182 Filo "Atmacalar" - v10 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 7
+Full set (4 files). Unofficial fan-made skin, not tested in the game.
+
+ENGLISH
+FIX (v10): the stray red triangle under the left wing (on the flap) is gone, with two smaller
+stray bits next to it. Only F-16CM50_Albedo13.dds changed.
+
+SLOT: this package is for skin 7 (moved from slot 4). The textures are the same, only renamed.
+
+FIX (v9): wet look in rain. The last channel (W, wetness) of both ARMW files is now the
+inverse of the R channel: W = 255 - R. Before, W was high almost everywhere, so the wet jet
+became mirror-like and looked see-through. Only F-16CM50_ARMW13.dds and ARMW14.dds changed.
+
+FIX (v8): the black WARNING plate below the canopy (left side) is now one clean rectangle.
+Before, its top edge had a step in the middle. Only F-16CM50_Albedo13.dds changed.
+
+FIX (v7): the front edge of the fin no longer goes missing (see-through) on the right side.
+It happened on the 92-0005 tail variant: a tail-number cut-out in the fin texture was too wide.
+Only F-16CM50_Albedo14.dds changed; the other files are the same as before.
+
+Latest Atmacalar 182 (v6) for skin slot 7. Replaces skin 7 (F-16CM50_Albedo13/14, ARMW13/14).
+- Airframe: same as Akıncılar 152 v18 (DCS greys and markings, 182 canopy plate, rescue
+  label and ejection triangle, levelled rescue group, longer and levelled WARNING plate).
+  Note: the canopy data block still reads the 152 serial 90-0035.
+- Tail: 182 fin matched to a photo of 93-0007 - eagle, black "N" and flag, thin black tip
+  band with "SAVAŞÇILARIN ÜSSÜ" (left) / "DİYARBAKIR" (right), 182 pilot patch.
+  BMS draws the tail number.
+- ARMW13/14: stock BMS shine maps with the new W channel (v9).
+
+INSTALL
+1. Open  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
+2. Back up these 4 files first:
+   F-16CM50_Albedo13.dds  F-16CM50_Albedo14.dds  F-16CM50_ARMW13.dds  F-16CM50_ARMW14.dds
+3. Copy the 4 .dds files from this zip in and overwrite.
+UNDO: copy your backup files back.
+
+Fin, pilot patch and canopy plate/label/triangle from the DCS World livery "182. Atmacalar"
+(its author's work). Airframe markings from the DCS World livery "TUAF 152 Akincilar"
+(credit to its original author).
+
+------------------------------------------------------------------------------
+TÜRKÇE
+DÜZELTME (v10): sol kanat altında, flap üzerindeki yanlış kırmızı üçgen ve yanındaki iki küçük
+parça temizlendi. Sadece F-16CM50_Albedo13.dds değişti.
+
+YUVA: bu paket 7. kaplama içindir (4. yuvadan taşındı). Dokular aynı, sadece dosya adları değişti.
+
+DÜZELTME (v9): yağmurdaki ıslak görünüm. İki ARMW dosyasının son kanalı (W, ıslaklık) artık
+R kanalının negatifi: W = 255 - R. Önceden W neredeyse her yerde yüksekti; ıslanan uçak ayna
+gibi parlıyor ve içi görünüyormuş gibi duruyordu. Sadece F-16CM50_ARMW13.dds ve ARMW14.dds değişti.
+
+DÜZELTME (v8): kanopinin altındaki siyah WARNING plakası (sol taraf) artık tek parça, düzgün
+bir dikdörtgen. Önceden üst kenarının ortasında bir basamak vardı. Sadece F-16CM50_Albedo13.dds değişti.
+
+DÜZELTME (v7): sağ taraftan bakınca dikey kuyruğun ön kenarında görünen eksik (saydam)
+parça giderildi. 92-0005 kuyruk varyantında oluyordu: kuyruk dokusundaki numara boşluğu
+fazla genişti. Sadece F-16CM50_Albedo14.dds değişti; diğer dosyalar öncekiyle aynı.
+
+En son Atmacalar 182 (v6), 7. kaplama yuvası için. 7. kaplamanın yerine geçer
+(F-16CM50_Albedo13/14, ARMW13/14).
+- Gövde: Akıncılar 152 v18 ile aynı (DCS gri tonları ve işaretleri, 182 kanopi plakası,
+  kurtarma etiketi ve fırlatma üçgeni, yere paralel kurtarma grubu, uzatılmış ve
+  düzeltilmiş WARNING plakası). Not: kanopi bilgi bloğunda hâlâ 152'nin 90-0035 seri
+  numarası yazar.
+- Kuyruk: 93-0007 fotoğrafına göre 182 dikey stabilize - kartal, siyah "N" ve bayrak,
+  "SAVAŞÇILARIN ÜSSÜ" (sol) / "DİYARBAKIR" (sağ) yazılı ince siyah uç bandı, 182 pilot
+  arması. Kuyruk numarasını BMS kendisi çizer.
+- ARMW13/14: W kanalı yenilenmiş orijinal BMS parlaklık dosyaları (v9).
+
+KURULUM
+1. Falcon BMS 4.38\Data\TerrData\Objects\Models\1052 klasörünü açın.
+2. Önce şu 4 dosyanın yedeğini alın:
+   F-16CM50_Albedo13.dds  F-16CM50_Albedo14.dds  F-16CM50_ARMW13.dds  F-16CM50_ARMW14.dds
+3. Bu zip içindeki 4 .dds dosyasını klasöre kopyalayıp üzerine yazın.
+GERİ ALMA: yedek dosyalarınızı geri kopyalayın.
+
+Dikey stabilize, pilot arması ve kanopi plakası/etiket/üçgen DCS World "182. Atmacalar"
+kaplamasından; gövde işaretleri DCS World "TUAF 152 Akincilar" kaplamasından (orijinal
+yazarlarına teşekkürler). Resmi olmayan, hayran yapımı kaplama; oyunda test edilmedi.

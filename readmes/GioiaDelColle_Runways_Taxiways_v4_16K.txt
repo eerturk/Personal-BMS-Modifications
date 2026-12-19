@@ -1,0 +1,48 @@
+﻿Gioia del Colle (LIBV) runways and taxiways - v4 16K - Falcon BMS 4.38, Balkans theater
+One file: 8122.dds (16384x16384, DXT1). Unofficial, not tested in the game.
+Full version: replaces v1, v2 and v3. Keep v3 (8K) as the fallback.
+
+ENGLISH
+- Runways and taxiways redrawn at 16K: four times the resolution of the original in each
+  direction, twice that of v3.
+- Runway asphalt rebuilt: finer surface and tyre marks, without the blocky photo noise.
+- All painted lines, paving seams and slab joints drawn again at 16K, with sharper edges.
+- Cleaner concrete shoulders on the curved taxiway parts.
+- Not redrawn: aprons, hardstands, ground photo, buildings. Distance texture 8123.dds is
+  not touched, so from far away the runways look as before.
+- Uses about 170 MB of video memory (v3: 43 MB, original: 11 MB).
+- Needs full-size model textures in BMS: g_sTexturesLODPreset "High". With "Medium" or
+  "Low" the game shrinks model textures and you will not see the difference.
+
+INSTALL
+1. Open  Falcon BMS 4.38\Data\Add-On Balkans\Terrdata\objects\KoreaObj
+   (Balkans only: the Hellas theater has a different file with the same name.)
+2. Copy the existing 8122.dds somewhere safe first. If you already backed up the original
+   for an earlier version, keep that backup and do not overwrite it.
+3. Copy the 8122.dds from this zip in and overwrite.
+UNDO: copy your backup file back. If the runways look black or white, or the game stutters
+near the base, use v3 instead.
+
+------------------------------------------------------------------------------
+TÜRKÇE
+Tam sürümdür: v1, v2 ve v3'ün yerine geçer. v3'ü (8K) yedek olarak saklayın. Oyunda denenmedi.
+- Pistler ve taksi yolları 16K olarak yeniden çizildi: her yönde orijinalin dört katı,
+  v3'ün iki katı çözünürlük.
+- Pist asfaltı yeniden oluşturuldu: daha ince yüzey ve lastik izleri, fotoğraftaki bloklu
+  bozulma yok.
+- Tüm boyalı çizgiler, kaplama ekleri ve beton derzleri 16K'da daha net kenarlarla çizildi.
+- Kavisli taksi yolu bölümlerinde daha temiz beton banketler.
+- Yeniden çizilmeyenler: apronlar, park yerleri, zemin fotoğrafı, binalar. Uzak görünüm
+  dokusu 8123.dds'e dokunulmadı; pistler çok uzaktan eskisi gibi görünür.
+- Yaklaşık 170 MB ekran kartı belleği kullanır (v3: 43 MB, orijinal: 11 MB).
+- BMS'te model dokuları tam boyutta olmalı: g_sTexturesLODPreset "High". "Medium" veya
+  "Low" ayarında oyun dokuları küçültür ve fark görünmez.
+
+KURULUM
+1. Falcon BMS 4.38\Data\Add-On Balkans\Terrdata\objects\KoreaObj klasörünü açın.
+   (Sadece Balkans: Hellas sahasında aynı adlı farklı bir dosya var.)
+2. Önce mevcut 8122.dds dosyasını güvenli bir yere kopyalayın. Orijinali daha önce
+   yedeklediyseniz o yedeği saklayın, üzerine yazmayın.
+3. Bu zip'teki 8122.dds dosyasını klasöre kopyalayıp üzerine yazın.
+GERİ ALMA: yedek dosyanızı geri kopyalayın. Pistler siyah veya beyaz görünürse ya da üs
+yakınında takılma olursa v3'ü kullanın.

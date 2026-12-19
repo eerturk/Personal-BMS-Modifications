@@ -1,0 +1,76 @@
+﻿152 Filo "Akıncılar" - v22 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 4
+Full set (4 files). Unofficial fan-made skin, not tested in the game.
+
+ENGLISH
+FIX (v22): the stray red triangle under the left wing (on the flap) is gone, with two smaller
+stray bits next to it. Only F-16CM50_Albedo7.dds changed.
+
+SLOT: this package is for skin 4 (moved from slot 3). The textures are the same, only renamed.
+
+FIX (v21): wet look in rain. The last channel (W, wetness) of both ARMW files is now the
+inverse of the R channel: W = 255 - R. Before, W was high almost everywhere, so the wet jet
+became mirror-like and looked see-through. Only F-16CM50_ARMW7.dds and ARMW8.dds changed.
+
+FIX (v20): the black WARNING plate below the canopy (left side) is now one clean rectangle.
+Before, its top edge had a step in the middle. Only F-16CM50_Albedo7.dds changed.
+
+FIX (v19): the front edge of the fin no longer goes missing (see-through) on the right side.
+It happened on the 92-0005 tail variant: a tail-number cut-out in the fin texture was too wide.
+Only F-16CM50_Albedo8.dds changed; the other files are the same as before.
+
+Latest Akıncılar 152 (DCS port), for skin slot 4. Replaces skin 4
+(F-16CM50_Albedo7/8, ARMW7/8).
+- Airframe: DCS greys and markings, 182-style canopy plate, rescue label and ejection
+  triangle; rescue group level and just aft of the side IFF antenna, complete black outline
+  around the handle door; WARNING plate about 15% longer and turned about 2 degrees CCW.
+- Tail: 152 Akıncılar fin. ARMW7/8: stock BMS shine maps with the new W channel (v21).
+- Note: the canopy data block reads the serial 90-0035.
+
+INSTALL
+1. Open  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
+2. Back up these 4 files first:
+   F-16CM50_Albedo7.dds  F-16CM50_Albedo8.dds  F-16CM50_ARMW7.dds  F-16CM50_ARMW8.dds
+3. Copy the 4 .dds files from this zip in and overwrite.
+UNDO: copy your backup files back.
+
+Airframe markings from the DCS World livery "TUAF 152 Akincilar" (credit to its original
+author); canopy plate, rescue label and ejection triangle from the DCS World livery
+"182. Atmacalar" (its author's work).
+
+------------------------------------------------------------------------------
+TÜRKÇE
+DÜZELTME (v22): sol kanat altında, flap üzerindeki yanlış kırmızı üçgen ve yanındaki iki küçük
+parça temizlendi. Sadece F-16CM50_Albedo7.dds değişti.
+
+YUVA: bu paket 4. kaplama içindir (3. yuvadan taşındı). Dokular aynı, sadece dosya adları değişti.
+
+DÜZELTME (v21): yağmurdaki ıslak görünüm. İki ARMW dosyasının son kanalı (W, ıslaklık) artık
+R kanalının negatifi: W = 255 - R. Önceden W neredeyse her yerde yüksekti; ıslanan uçak ayna
+gibi parlıyor ve içi görünüyormuş gibi duruyordu. Sadece F-16CM50_ARMW7.dds ve ARMW8.dds değişti.
+
+DÜZELTME (v20): kanopinin altındaki siyah WARNING plakası (sol taraf) artık tek parça, düzgün
+bir dikdörtgen. Önceden üst kenarının ortasında bir basamak vardı. Sadece F-16CM50_Albedo7.dds değişti.
+
+DÜZELTME (v19): sağ taraftan bakınca dikey kuyruğun ön kenarında görünen eksik (saydam)
+parça giderildi. 92-0005 kuyruk varyantında oluyordu: kuyruk dokusundaki numara boşluğu
+fazla genişti. Sadece F-16CM50_Albedo8.dds değişti; diğer dosyalar öncekiyle aynı.
+
+En son Akıncılar 152 (DCS uyarlaması), 4. kaplama yuvası için. 4. kaplamanın
+yerine geçer (F-16CM50_Albedo7/8, ARMW7/8).
+- Gövde: DCS gri tonları ve işaretleri, 182 tarzı kanopi plakası, kurtarma etiketi ve
+  fırlatma üçgeni; kurtarma grubu yere paralel ve yan IFF anteninin hemen arkasında, kol
+  kapağının siyah çerçevesi tam; WARNING plakası yaklaşık %15 daha uzun ve saat yönünün
+  tersine yaklaşık 2 derece döndürülmüş.
+- Kuyruk: 152 Akıncılar dikey stabilize. ARMW7/8: W kanalı yenilenmiş orijinal BMS parlaklık dosyaları (v21).
+- Not: kanopi bilgi bloğunda 90-0035 seri numarası yazar.
+
+KURULUM
+1. Falcon BMS 4.38\Data\TerrData\Objects\Models\1052 klasörünü açın.
+2. Önce şu 4 dosyanın yedeğini alın:
+   F-16CM50_Albedo7.dds  F-16CM50_Albedo8.dds  F-16CM50_ARMW7.dds  F-16CM50_ARMW8.dds
+3. Bu zip içindeki 4 .dds dosyasını klasöre kopyalayıp üzerine yazın.
+GERİ ALMA: yedek dosyalarınızı geri kopyalayın.
+
+Gövde işaretleri DCS World "TUAF 152 Akincilar" kaplamasından (orijinal yazarına teşekkürler);
+kanopi plakası, kurtarma etiketi ve fırlatma üçgeni DCS World "182. Atmacalar" kaplamasından.
+Resmi olmayan, hayran yapımı kaplama; oyunda test edilmedi.
