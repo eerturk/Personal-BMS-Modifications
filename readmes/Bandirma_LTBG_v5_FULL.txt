@@ -1,0 +1,113 @@
+﻿BANDIRMA (LTBG) - HTO - GROUND TEXTURES + SHELTER SPAWN v5
+Falcon BMS 4.38, Hellas Theater (HTO)
+
+=== ENGLISH ===
+
+WHAT IT DOES
+New runway, taxiway, apron and hardstand surfaces for Bandirma, with clean
+markings. Bandirma gets its own texture numbers (7301-7310), so no other
+airbase changes.
+
+NEW IN v5
+- The first two players should start inside shelters on both runways:
+  runway 36: PK 1 and PK 2
+  runway 17: PK 1 and PK 6 (PK 7 is also inside its shelter)
+- In our recordings, flights took the free spot with the shortest taxi
+  distance to the runway. In v4 some open spots were closer than the
+  shelters. v5 reserves those for alert aircraft, so normal flights should
+  skip them:
+  runway 36: PK 21-23
+  runway 17: PK 0, PK 2-5 and PK 19-24
+- All other parking groups and the width limit are removed.
+- Multiplayer: the host and all players should install the same files.
+
+FROM v2
+- Sharper tyre marks, concentrated in the two touchdown zones
+- Oil stains on the aprons and hardstands
+- Soft joins where two asphalt types meet
+- New, larger runway numbers (36 and 18)
+
+INSTALL
+This is the full package. If an older version is installed, copy v5 over it
+and accept all replacements.
+
+1. Close Falcon BMS.
+2. Back up these two files (the only stock files that get replaced):
+   Data\Add-On Hellas\TerrData\Objects\Models\6211\LTBG_L0.bml
+   Data\Add-On Hellas\TerrData\Objects\ObjectiveRelatedData\OCD_00658\
+   PDX_00658.XML
+   Copies of both originals are also in the Original_backup folder.
+3. Copy the Data folder from this package into your Falcon BMS 4.38 folder
+   and accept the replacements.
+
+The ten files 7301.dds - 7310.dds are new. If Windows asks to replace any of
+them and you do NOT have an older version
+installed, stop: another mod is using that number.
+
+REMOVE
+1. Copy LTBG_L0.bml from Original_backup back into
+   Data\Add-On Hellas\TerrData\Objects\Models\6211
+2. Copy PDX_00658.XML from Original_backup back into
+   Data\Add-On Hellas\TerrData\Objects\ObjectiveRelatedData\OCD_00658
+3. Delete 7301.dds - 7310.dds from
+   Data\Add-On Hellas\TerrData\Objects\KoreaObj
+
+NOT CHANGED
+- The two distance models (LTBG_L1, LTBG_L2). Beyond about 6000 ft the game
+  shows the old colours, tyre marks and numbers.
+- Buildings and shelters.
+
+=== TÜRKÇE ===
+
+NE YAPAR
+Bandırma için yeni pist, taksi yolu, apron ve park yeri yüzeyleri ile temiz
+işaretlemeler. Bandırma kendi doku numaralarını (7301-7310) kullanır, bu yüzden
+başka hiçbir meydan değişmez.
+
+v5'TEKİ YENİLİKLER
+- İlk iki oyuncu her iki pistte de sığınak içinde başlamalı:
+  pist 36: PK 1 ve PK 2
+  pist 17: PK 1 ve PK 6 (PK 7 de kendi sığınağının içinde)
+- Kayıtlarımızda uçuşlar, piste taksi mesafesi en kısa olan boş yeri
+  alıyordu. v4'te bazı açık yerler sığınaklardan daha yakındı. v5 bu yerleri
+  alarm uçaklarına ayırır; normal uçuşlar bunları atlamalıdır:
+  pist 36: PK 21-23
+  pist 17: PK 0, PK 2-5 ve PK 19-24
+- Diğer tüm park grupları ve genişlik sınırı kaldırıldı.
+- Çok oyunculu: sunucu ve tüm oyuncular aynı dosyaları kurmalıdır.
+
+v2'DEN GELENLER
+- İki teker koyma bölgesinde yoğunlaşan daha keskin lastik izleri
+- Apron ve park yerlerinde yağ lekeleri
+- İki asfalt türünün birleştiği yerlerde yumuşak geçişler
+- Yeni ve daha büyük pist numaraları (36 ve 18)
+
+KURULUM
+Bu tam pakettir. Eski bir sürüm kuruluysa v5'i üzerine kopyalayın ve tüm
+değiştirmeleri onaylayın.
+
+1. Falcon BMS'i kapatın.
+2. Şu iki dosyayı yedekleyin (değiştirilen orijinal dosyalar yalnızca bunlardır):
+   Data\Add-On Hellas\TerrData\Objects\Models\6211\LTBG_L0.bml
+   Data\Add-On Hellas\TerrData\Objects\ObjectiveRelatedData\OCD_00658\
+   PDX_00658.XML
+   İki orijinalin kopyaları Original_backup klasöründe de vardır.
+3. Bu paketteki Data klasörünü Falcon BMS 4.38 klasörünüze kopyalayın ve
+   değiştirmeleri onaylayın.
+
+7301.dds - 7310.dds arasındaki on dosya yenidir. Windows bunlardan birini
+değiştirmek isteyip istemediğinizi sorarsa ve eski bir sürüm kurulu DEĞİLSE durun: o
+numarayı başka bir mod kullanıyordur.
+
+KALDIRMA
+1. Original_backup içindeki LTBG_L0.bml dosyasını şuraya geri kopyalayın:
+   Data\Add-On Hellas\TerrData\Objects\Models\6211
+2. Original_backup içindeki PDX_00658.XML dosyasını şuraya geri kopyalayın:
+   Data\Add-On Hellas\TerrData\Objects\ObjectiveRelatedData\OCD_00658
+3. Şu klasörden 7301.dds - 7310.dds dosyalarını silin:
+   Data\Add-On Hellas\TerrData\Objects\KoreaObj
+
+DEĞİŞMEYENLER
+- İki uzak mesafe modeli (LTBG_L1, LTBG_L2). Yaklaşık 6000 ft'ten sonra oyun
+  eski renkleri, lastik izlerini ve numaraları gösterir.
+- Binalar ve sığınaklar.

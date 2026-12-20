@@ -19,6 +19,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | F-16D Block 52+, Pars as skin 2 | `THK_F16D_Block52plus_Pars_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-pars-v1) | [Read](readmes/THK_F16D_Block52plus_Pars_v1_FULL.txt) |
 | KC-135R Asenalar | `KC135R_Turkish_Asenalar_v2.zip` | [Release](../../releases/tag/kc135r-asenalar-v2) | [Read](readmes/KC135R_Turkish_Asenalar_v2.txt) |
 | Gioia del Colle runways and taxiways | `GioiaDelColle_Runways_Taxiways_v4_16K.zip` | [Release](../../releases/tag/gioia-del-colle-v4) | [Read](readmes/GioiaDelColle_Runways_Taxiways_v4_16K.txt) |
+| HTO: Bandırma (LTBG) ground and shelter spawn | `Bandirma_LTBG_v5_FULL.zip` | [Release](../../releases/tag/bandirma-ltbg-v5) | [Read](readmes/Bandirma_LTBG_v5_FULL.txt) |
 
 A new version replaces the old one only after it is tested in BMS and approved.
 
@@ -31,3 +32,4 @@ Some previews were made before the latest small fixes.
 | ![Pars Block 50](previews/Pars181_preview.png) | ![Kartallar and Yarasalar](previews/KartallarYarasalar_v2_preview.png) |
 | ![THK 50+ Pars, HTO](previews/THK_50plus_Pars_outside.png) | ![THK 50+ Pars, Korea and Balkans](previews/THK_52plus_Pars.png) |
 | ![F-16D Pars](previews/THK_F16D_52plus_Pars_preview.png) | ![Gioia del Colle](previews/GioiaDelColle_v4_before_after.png) |
+| ![Bandırma shelter spawn](previews/Bandirma_v5_shelter_spawn.png) | |
