@@ -8,7 +8,6 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 
 | Package | File | Download | Readme |
 |---|---|---|---|
-| F-16 Block 50, skins 3–6 in one pack | `F16_Block50_Skins3-6_v4_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/F16_Block50_Skins3-6_v4_FULL.txt) |
 | F16CM-50: Skin Slot 3 - Arctic Splinter | `Skin3_ArcticSplinter_Original_v2_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin3_ArcticSplinter_Original_v2_FULL.txt) |
 | F16CM-50: Skin Slot 4 - TuAF 152 Raiders | `Skin4_Akincilar152_v23_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin4_Akincilar152_v23_FULL.txt) |
 | F16CM-50: Skin Slot 5 - TuAF 181 Pars | `Skin5_Pars181_v6_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin5_Pars181_v6_FULL.txt) |
