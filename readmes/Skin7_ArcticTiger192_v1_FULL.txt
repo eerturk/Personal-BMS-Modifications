@@ -1,0 +1,45 @@
+﻿192 Filo "Arctic Tiger" (NATO Tiger Meet 2012, Norway) - F-16CM Block 50, SKIN 7, v1
+Falcon BMS 4.38, base game (Korea), model 1052. Full set (4 files). Unofficial fan-made skin.
+
+ENGLISH
+  Tail   Arctic Tiger art on both sides, redrawn from a photo of the real tail   Albedo14
+  Body   the same as the 152 Filo Akıncılar skin (v23)                            Albedo13
+  Shine  the same as the Akıncılar skin                                           ARMW13, ARMW14
+The outside view and the body seen from the cockpit both use these files.
+The real tail has no serial number on it, so this one has none. All four tail numbers look the same.
+
+THIS PACK REPLACES WHATEVER IS IN SKIN 7 NOW (182 Filo Atmacalar, if you still have it).
+Skins 1-6 and 8-10 are not touched. It works together with the "Skins 3-6" pack.
+
+INSTALL
+1. Close BMS.
+2. Back up these 4 files from  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052 :
+   F-16CM50_Albedo13, F-16CM50_Albedo14, F-16CM50_ARMW13, F-16CM50_ARMW14 (.dds)
+   The ORIGINAL_BACKUP folder already has a copy of them, taken from your game on 20 December 2026.
+3. Copy the "Data" folder from this zip into your "Falcon BMS 4.38" folder and allow it to
+   replace files. Do not copy the ORIGINAL_BACKUP folder.
+4. In BMS choose the F-16CM-50 and skin (texture) 7.
+UNDO: copy the "Data" folder from inside ORIGINAL_BACKUP into "Falcon BMS 4.38".
+
+------------------------------------------------------------------------------
+TÜRKÇE
+192. Filo "Arctic Tiger" (NATO Tiger Meet 2012, Norveç) - F-16CM Block 50, 7. SKIN, v1
+
+  Kuyruk  Arctic Tiger resmi, iki tarafta; gerçek kuyruğun fotoğrafından yeniden çizildi  Albedo14
+  Gövde   152. Filo Akıncılar skini (v23) ile aynı                                        Albedo13
+  Parlaklık  Akıncılar skini ile aynı                                                     ARMW13, ARMW14
+Hem dış görünüm hem de kokpitten görünen gövde bu dosyaları kullanır.
+Gerçek kuyrukta seri numarası yok, bu yüzden burada da yok. Dört kuyruk numarası da aynı görünür.
+
+BU PAKET ŞU AN 7. SKİNDE NE VARSA ONUN YERİNE GEÇER (hâlâ duruyorsa 182. Filo Atmacalar).
+1-6 ve 8-10 numaralı skinlere dokunmaz. "Skins 3-6" paketi ile birlikte çalışır.
+
+KURULUM
+1. BMS'i kapatın.
+2. Şu 4 dosyanın yedeğini alın (Falcon BMS 4.38\Data\TerrData\Objects\Models\1052):
+   F-16CM50_Albedo13, F-16CM50_Albedo14, F-16CM50_ARMW13, F-16CM50_ARMW14 (.dds)
+   ORIGINAL_BACKUP klasöründe bunların 20 Aralık 2026'da oyununuzdan alınmış kopyası zaten var.
+3. Bu zip içindeki "Data" klasörünü "Falcon BMS 4.38" klasörünüze kopyalayın ve dosyaların
+   değiştirilmesine izin verin. ORIGINAL_BACKUP klasörünü kopyalamayın.
+4. BMS'te F-16CM-50 uçağını ve 7. skini (texture) seçin.
+GERİ ALMA: ORIGINAL_BACKUP içindeki "Data" klasörünü "Falcon BMS 4.38" klasörüne kopyalayın.

@@ -13,6 +13,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | Skin 4, 152 Akıncılar | `Skin4_Akincilar152_v23_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin4_Akincilar152_v23_FULL.txt) |
 | Skin 5, 181 Pars | `Skin5_Pars181_v6_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin5_Pars181_v6_FULL.txt) |
 | Skin 6, Kartallar and Yarasalar | `Skin6_KartallarYarasalar_v5_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v5_FULL.txt) |
+| Skin 7, 192 Arctic Tiger | `Skin7_ArcticTiger192_v1_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin7_ArcticTiger192_v1_FULL.txt) |
 | HTO: THK Block 50 on the Korea model, 3 skins | `THK_F16_Block50_KoreaModel_HTO_v3_FULL.zip` | [Release](../../releases/tag/hto-block50-korea-model-v3) | [Read](readmes/THK_F16_Block50_KoreaModel_HTO_v3_FULL.txt) |
 | HTO: THK Block 40 on the Korea model, 2 skins | `THK_F16_Block40_KoreaModel_HTO_v1_FULL.zip` | [Release](../../releases/tag/hto-block40-korea-model-v1) | [Read](readmes/THK_F16_Block40_KoreaModel_HTO_v1_FULL.txt) |
 | HTO: THK 50+ eagle and bat, PXIV model, with the cockpit fix | `THK_F16_PXIVmodel_HTO_v11_FULL.zip` | [Release](../../releases/tag/hto-50plus-eagle-bat-v11) | [Read](readmes/THK_F16_PXIVmodel_HTO_v11_FULL.txt) |
@@ -35,4 +36,4 @@ Some previews were made before the latest small fixes.
 | ![F-16D Pars](previews/THK_F16D_52plus_Pars_preview.png) | ![Gioia del Colle](previews/GioiaDelColle_v4_before_after.png) |
 | ![Bandırma shelter spawn](previews/Bandirma_v5_shelter_spawn.png) | ![152 Akıncılar with walkway line](previews/Akincilar152_v23_white_line.png) |
 | ![Pars and Kartallar/Yarasalar with walkway line](previews/Pars_Kartallar_white_line.png) | ![HTO Block 50, corrected Pars tail](previews/Pars_tail_before_after.png) |
-| ![HTO THK Block 40](previews/Block40_preview.png) | |
+| ![HTO THK Block 40](previews/Block40_preview.png) | ![192 Arctic Tiger](previews/ArcticTiger192_v1_preview.png) |
