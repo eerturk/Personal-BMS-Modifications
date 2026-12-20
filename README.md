@@ -19,6 +19,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | HTO: THK 50+ eagle and bat, PXIV model, with the cockpit fix | `THK_F16_PXIVmodel_HTO_v11_FULL.zip` | [Release](../../releases/tag/hto-50plus-eagle-bat-v11) | [Read](readmes/THK_F16_PXIVmodel_HTO_v11_FULL.txt) |
 | Korea, Balkans, LKTO-: THK 50+ | `THK_Block50plus_Korea_Balkans_v2_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v2) | [Read](readmes/THK_Block50plus_Korea_Balkans_v2_FULL.txt) |
 | F-16D Block 52+, Pars as skin 2 | `THK_F16D_Block52plus_Pars_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-pars-v1) | [Read](readmes/THK_F16D_Block52plus_Pars_v1_FULL.txt) |
+| Korea: F-16D Block 52, eagle and bat as skin 3 | `F16D_Block52_Korea_KartallarYarasalar_v3_FULL.zip` | [Release](../../releases/tag/f16d-block52-eagle-bat-v3) | [Read](readmes/F16D_Block52_Korea_KartallarYarasalar_v3_FULL.txt) |
 | KC-135R Asenalar | `KC135R_Turkish_Asenalar_v2.zip` | [Release](../../releases/tag/kc135r-asenalar-v2) | [Read](readmes/KC135R_Turkish_Asenalar_v2.txt) |
 | Gioia del Colle runways and taxiways | `GioiaDelColle_Runways_Taxiways_v4_16K.zip` | [Release](../../releases/tag/gioia-del-colle-v4) | [Read](readmes/GioiaDelColle_Runways_Taxiways_v4_16K.txt) |
 | HTO: Bandırma (LTBG) ground and shelter spawn | `Bandirma_LTBG_v5_FULL.zip` | [Release](../../releases/tag/bandirma-ltbg-v5) | [Read](readmes/Bandirma_LTBG_v5_FULL.txt) |
@@ -37,3 +38,4 @@ Some previews were made before the latest small fixes.
 | ![Bandırma shelter spawn](previews/Bandirma_v5_shelter_spawn.png) | ![152 Akıncılar with walkway line](previews/Akincilar152_v23_white_line.png) |
 | ![Pars and Kartallar/Yarasalar with walkway line](previews/Pars_Kartallar_white_line.png) | ![HTO Block 50, corrected Pars tail](previews/Pars_tail_before_after.png) |
 | ![HTO THK Block 40](previews/Block40_preview.png) | ![192 Arctic Tiger](previews/ArcticTiger192_v1_preview.png) |
+| ![F-16D Block 52 eagle and bat](previews/F16D_Block52_KartallarYarasalar_v3_preview.png) | |
