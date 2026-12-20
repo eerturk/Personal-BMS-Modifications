@@ -1,7 +1,10 @@
-﻿181 Filo "Pars" (Leopard) - v6 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 5
+﻿181 Filo "Pars" (Leopard) - v7 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 5
 Full set (4 files). Unofficial fan-made skin.
 
 ENGLISH
+NEW (v7): the leopard on the tail is redrawn. It now lines up across fin and rudder on both sides,
+and the cut head, the brown patches and the missing paw are fixed. Only F-16CM50_Albedo10.dds changed.
+
 NEW (v6): the thin white walkway line of the real Turkish F-16s is added on top of both wings
 and across the back. Only F-16CM50_Albedo9.dds changed.
 
@@ -45,6 +48,9 @@ UNDO: copy your backup files back.
 
 ------------------------------------------------------------------------------
 TÜRKÇE
+YENİ (v7): kuyruktaki pars yeniden çizildi. Artık iki tarafta da dikey kuyruk ile dümen hizalı;
+kesik baş, kahverengi lekeler ve eksik pençe düzeltildi. Sadece F-16CM50_Albedo10.dds değişti.
+
 YENİ (v6): gerçek Türk F-16'larındaki ince beyaz yürüme yolu çizgisi iki kanadın üstüne ve
 sırta eklendi. Sadece F-16CM50_Albedo9.dds değişti.
 

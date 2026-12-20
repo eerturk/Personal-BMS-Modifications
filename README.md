@@ -10,8 +10,8 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 |---|---|---|---|
 | F16CM-50: Skin Slot 3 - Arctic Splinter | `Skin3_ArcticSplinter_Original_v2_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin3_ArcticSplinter_Original_v2_FULL.txt) |
 | F16CM-50: Skin Slot 4 - TuAF 152 Raiders | `Skin4_Akincilar152_v23_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin4_Akincilar152_v23_FULL.txt) |
-| F16CM-50: Skin Slot 5 - TuAF 181 Pars | `Skin5_Pars181_v6_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin5_Pars181_v6_FULL.txt) |
-| F16CM-50: Skin Slot 6 - TuAF 161 Eagles / Bats | `Skin6_KartallarYarasalar_v5_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v5_FULL.txt) |
+| F16CM-50: Skin Slot 5 - TuAF 181 Pars | `Skin5_Pars181_v7_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin5_Pars181_v7_FULL.txt) |
+| F16CM-50: Skin Slot 6 - TuAF 161 Eagles / Bats | `Skin6_KartallarYarasalar_v6_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v6_FULL.txt) |
 | F16CM-50: Skin Slot 7 - 192 Arctic Tiger (2012) | `Skin7_ArcticTiger192_v1_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin7_ArcticTiger192_v1_FULL.txt) |
 | HTO TuAF Model Upgrade and Skin Pack v0.8 (Block 30, 40, 50 and 50+) | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.8.zip` | [Release](../../releases/tag/hto-tuaf-pack-v0.8) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.8.txt) |
 | Korea, Balkans, LKTO-: THK 50+ | `THK_Block50plus_Korea_Balkans_v4_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v4) | [Read](readmes/THK_Block50plus_Korea_Balkans_v4_FULL.txt) |
@@ -29,7 +29,7 @@ Some previews were made before the latest small fixes.
 
 | | |
 |---|---|
-| ![HTO TuAF pack v0.8](previews/HTO_TuAF_Pack_v0.8_preview.png) | ![Pars Block 50](previews/Pars181_preview.png) |
+| ![HTO TuAF pack v0.8](previews/HTO_TuAF_Pack_v0.8_preview.png) | ![Pars Block 50](previews/Pars181_v7_preview.png) |
 | ![Kartallar and Yarasalar](previews/KartallarYarasalar_v2_preview.png) | ![THK 50+ eagle and bat, HTO](previews/THK_50plus_v11_white_line.png) |
 | ![THK 50+ eagle and bat, Korea and Balkans](previews/THK_Block50plus_Korea_Balkans_v4_preview.png) | ![F-16D Pars](previews/THK_F16D_52plus_Pars_preview.png) |
 | ![Gioia del Colle](previews/GioiaDelColle_v4_before_after.png) | ![Bandırma shelter spawn](previews/Bandirma_v5_shelter_spawn.png) |
