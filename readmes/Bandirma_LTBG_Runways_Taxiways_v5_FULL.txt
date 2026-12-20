@@ -1,0 +1,70 @@
+﻿BANDIRMA (LTBG) - HTO - RUNWAYS AND TAXIWAYS ENHANCEMENT v5
+Falcon BMS 4.38, Hellas Theater (HTO)
+
+=== ENGLISH ===
+
+WHAT IT DOES
+New runway, taxiway, apron and hardstand surfaces for Bandirma, with clean markings:
+- Sharper tyre marks, concentrated in the two touchdown zones
+- Oil stains on the aprons and hardstands
+- Soft joins where two asphalt types meet
+- New, larger runway numbers (36 and 18)
+Bandirma gets its own texture numbers (7301-7310), so no other airbase changes.
+
+These are the same files as in our old combined Bandirma v5 package. The spawn point change is now
+a separate package, "Bandirma AB Spawn Point Priority Change". You can use either one or both.
+If the combined v5 is installed, you do not need to install this again.
+
+INSTALL
+1. Close Falcon BMS.
+2. Back up this file (the only original file that gets replaced):
+   Data\Add-On Hellas\TerrData\Objects\Models\6211\LTBG_L0.bml
+   A copy of the original is also in the ORIGINAL_BACKUP folder.
+3. Copy the Data folder from this package into your Falcon BMS 4.38 folder and allow it to
+   replace files.
+The ten files 7301.dds - 7310.dds are new. If Windows asks to replace any of them and you do NOT
+have an older version installed, stop: another mod is using that number.
+
+REMOVE
+1. Copy the Data folder that is inside ORIGINAL_BACKUP into your Falcon BMS 4.38 folder.
+2. Delete 7301.dds - 7310.dds from
+   Data\Add-On Hellas\TerrData\Objects\KoreaObj
+
+NOT CHANGED
+- The two distance models (LTBG_L1, LTBG_L2). Beyond about 6000 ft the game shows the old colours,
+  tyre marks and numbers.
+- Buildings, shelters and spawn points.
+
+=== TÜRKÇE ===
+
+NE YAPAR
+Bandırma için yeni pist, taksi yolu, apron ve park yeri yüzeyleri ile temiz işaretlemeler:
+- İki teker koyma bölgesinde yoğunlaşan daha keskin lastik izleri
+- Apron ve park yerlerinde yağ lekeleri
+- İki asfalt türünün birleştiği yerlerde yumuşak geçişler
+- Yeni ve daha büyük pist numaraları (36 ve 18)
+Bandırma kendi doku numaralarını (7301-7310) kullanır, bu yüzden başka hiçbir meydan değişmez.
+
+Dosyalar eski birleşik Bandırma v5 paketimizdekilerle aynıdır. Başlangıç noktası değişikliği artık
+ayrı bir pakettir: "Bandirma AB Spawn Point Priority Change". Birini ya da ikisini kullanabilirsiniz.
+Birleşik v5 kuruluysa bunu yeniden kurmanız gerekmez.
+
+KURULUM
+1. Falcon BMS'i kapatın.
+2. Şu dosyayı yedekleyin (değiştirilen tek orijinal dosya budur):
+   Data\Add-On Hellas\TerrData\Objects\Models\6211\LTBG_L0.bml
+   Orijinalin bir kopyası ORIGINAL_BACKUP klasöründe de vardır.
+3. Bu paketteki Data klasörünü Falcon BMS 4.38 klasörünüze kopyalayın ve dosyaların
+   değiştirilmesine izin verin.
+7301.dds - 7310.dds arasındaki on dosya yenidir. Windows bunlardan birini değiştirmek isteyip
+istemediğinizi sorarsa ve eski bir sürüm kurulu DEĞİLSE durun: o numarayı başka bir mod kullanıyordur.
+
+KALDIRMA
+1. ORIGINAL_BACKUP içindeki Data klasörünü Falcon BMS 4.38 klasörünüze kopyalayın.
+2. Şu klasörden 7301.dds - 7310.dds dosyalarını silin:
+   Data\Add-On Hellas\TerrData\Objects\KoreaObj
+
+DEĞİŞMEYENLER
+- İki uzak mesafe modeli (LTBG_L1, LTBG_L2). Yaklaşık 6000 ft'ten sonra oyun eski renkleri, lastik
+  izlerini ve numaraları gösterir.
+- Binalar, sığınaklar ve başlangıç noktaları.
