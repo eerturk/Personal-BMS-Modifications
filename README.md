@@ -14,7 +14,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | F16CM-50: Skin Slot 6 - TuAF 161. Eagles / Bats | `Skin6_KartallarYarasalar_v6_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v6_FULL.txt) |
 | F16CM-50: Skin Slot 7 - 192. Arctic Tiger (2012) | `Skin7_ArcticTiger192_v1_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin7_ArcticTiger192_v1_FULL.txt) |
 | F16DM-52: Skin Slot 3 - TuAF 161. Eagles / Bats | `F16D_Block52_Korea_KartallarYarasalar_v3_FULL.zip` | [Release](../../releases/tag/f16d-block52-eagle-bat-v3) | [Read](readmes/F16D_Block52_Korea_KartallarYarasalar_v3_FULL.txt) |
-| F16DM-52+: Skin Slot 1 - Polish Air Force | `Polish_F16D_Block52plus_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-polish-v1) | [Read](readmes/Polish_F16D_Block52plus_v1_FULL.txt) |
+| F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force | `Polish_F16D_Block52plus_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-polish-v1) | [Read](readmes/Polish_F16D_Block52plus_v1_FULL.txt) |
 | F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v4_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v4) | [Read](readmes/THK_Block50plus_Korea_Balkans_v4_FULL.txt) |
 | KC-135R: TuAF - 101. Asena | `KC135R_Turkish_Asenalar_v2.zip` | [Release](../../releases/tag/kc135r-asenalar-v2) | [Read](readmes/KC135R_Turkish_Asenalar_v2.txt) |
 | HTO - TuAF Model Upgrade and Skin Pack v0.8 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.8.zip` | [Release](../../releases/tag/hto-tuaf-pack-v0.8) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.8.txt) |
