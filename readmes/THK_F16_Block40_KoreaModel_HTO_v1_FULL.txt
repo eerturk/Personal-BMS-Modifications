@@ -1,0 +1,104 @@
+﻿THK F-16C Block 40 with the Korea Block 40 model, v1
+HTO theater, Falcon BMS 4.38
+============================================================
+
+ENGLISH
+-------
+Tested in BMS and approved on 20 December 2026.
+
+What it does
+  HTO's THK Block 40 now uses the detailed Block 40 model of the Korea theater (1982),
+  with our Turkish skins, outside and in the view from the cockpit:
+    1 = Beyaz Kartallar (Kartallar / Yarasalar)      2 = 181 Pars
+  The name in the list, weapons, flight model, radar and cockpit stay HTO's own.
+  HTO's four THK Block 40 skins cannot be chosen while this is installed. Their
+  texture files stay in the folder and are not changed.
+
+What it changes (all in  Falcon BMS 4.38\Data\Add-On Hellas)
+  TerrData\Objects\Models\5811      the aircraft: 5 model files, 7 small text files,
+                                    14 new textures (TUAF40_*.dds)
+  TerrData\Objects\Models\5810      the body seen from the cockpit (was an empty slot)
+  Art\CkptArt\F-16C B40 THK\3dCkpit.dat      one number changed (model 5810)
+  Only the THK Block 40 uses these. No database file is changed. Nothing
+  outside the HTO folder is needed.
+
+Install
+  1. Close BMS.
+  2. If you use our HTO THK 50+ package (v11), it must already be installed.
+  3. Back up from  Falcon BMS 4.38\Data\Add-On Hellas :
+       TerrData\Objects\Models\5811     (everything except the .dds files)
+       TerrData\Objects\Models\5810     (the whole folder)
+       Art\CkptArt\F-16C B40 THK\3dCkpit.dat
+  4. Copy the "Data" folder from this package into your "Falcon BMS 4.38" folder
+     and allow it to replace files.
+  If you install the 50+ package again later, install this one again after it.
+
+Remove
+  1. Delete the folder  Data\Add-On Hellas\TerrData\Objects\Models\5810
+     Do NOT delete the folder 5811. It holds HTO's own textures.
+  2. In 5811, delete only the files whose names start with  TUAF40_
+  3. Copy the "Data" folder that is inside ORIGINAL_BACKUP into "Falcon BMS 4.38".
+  4. If you use our 50+ package (v11), copy its "Data" folder in again. It brings back
+     the cockpit view fix for the Block 40.
+
+Good to know
+  - Missions saved with HTO's skins 1 or 2 will show our skins instead. For missions saved
+    with skin 3 or 4, choose skin 1 or 2 again.
+  - The Pars tail numbers (07-10xx) belong to real Block 50+ aircraft.
+  - The pilot figure has US patches.
+  - On multiplayer flights, others see this only if they have this package too.
+  - An HTO or BMS update may overwrite these files. If either has been updated since
+    20 December 2026, do not use this package.
+  - For online flights, ask your group if changed files are allowed.
+  Airframe and tail credits: see the readmes of the single skins.
+
+
+TÜRKÇE
+------
+20 Aralık 2026'da BMS'te test edildi ve onaylandı.
+
+Ne yapar
+  HTO'nun THK Block 40'ı artık Kore sahasının ayrıntılı Block 40 modelini (1982)
+  kullanıyor. Türk kaplamalarımız hem dışarıda hem kokpitten bakınca görünür:
+    1 = Beyaz Kartallar (Kartallar / Yarasalar)      2 = 181 Pars
+  Listedeki ad, silahlar, uçuş modeli, radar ve kokpit HTO'nunki olarak kalır.
+  Bu paket kuruluyken HTO'nun dört THK Block 40 kaplaması seçilemez. Doku dosyaları
+  klasörde durur ve değişmez.
+
+Ne değişiyor (hepsi  Falcon BMS 4.38\Data\Add-On Hellas  içinde)
+  TerrData\Objects\Models\5811      uçak: 5 model dosyası, 7 küçük metin dosyası,
+                                    14 yeni doku (TUAF40_*.dds)
+  TerrData\Objects\Models\5810      kokpitten görünen gövde (önceden boştu)
+  Art\CkptArt\F-16C B40 THK\3dCkpit.dat      tek bir sayı değişti (model 5810)
+  Bunları yalnızca THK Block 40 kullanır. Veritabanı dosyaları değişmez. HTO
+  klasörünün dışında hiçbir dosya gerekmez.
+
+Kurulum
+  1. BMS'i kapatın.
+  2. HTO THK 50+ paketimizi (v11) kullanıyorsanız önce o kurulu olmalıdır.
+  3. Falcon BMS 4.38\Data\Add-On Hellas  içinden yedekleyin:
+       TerrData\Objects\Models\5811     (.dds dosyaları dışında her şey)
+       TerrData\Objects\Models\5810     (klasörün tamamı)
+       Art\CkptArt\F-16C B40 THK\3dCkpit.dat
+  4. Bu paketteki "Data" klasörünü "Falcon BMS 4.38" klasörünüze kopyalayın ve
+     dosyaların değiştirilmesine izin verin.
+  50+ paketini sonradan yeniden kurarsanız ardından bunu da yeniden kurun.
+
+Geri alma
+  1. Şu klasörü silin:  Data\Add-On Hellas\TerrData\Objects\Models\5810
+     5811 klasörünü SİLMEYİN. İçinde HTO'nun kendi dokuları var.
+  2. 5811 içinden yalnızca adı  TUAF40_  ile başlayan dosyaları silin.
+  3. ORIGINAL_BACKUP içindeki "Data" klasörünü "Falcon BMS 4.38" klasörüne kopyalayın.
+  4. 50+ paketimizi (v11) kullanıyorsanız onun "Data" klasörünü yeniden kopyalayın.
+     Block 40'ın kokpit görünümü düzeltmesi böylece geri gelir.
+
+Bilmeniz gerekenler
+  - HTO'nun 1 veya 2. kaplamasıyla kaydedilmiş görevlerde bizim kaplamalar görünür. 3 veya 4.
+    kaplamayla kaydedilmiş görevlerde 1 veya 2'yi yeniden seçin.
+  - Pars kuyruk numaraları (07-10xx) gerçekte Block 50+ uçaklarına aittir.
+  - Pilot figüründe ABD armaları vardır.
+  - Çok oyunculu uçuşlarda bunu yalnızca bu paketi kuran oyuncular görür.
+  - Bir HTO veya BMS güncellemesi bu dosyaların üzerine yazabilir. İkisinden biri
+    20 Aralık 2026'dan sonra güncellendiyse bu paketi kullanmayın.
+  - Çevrimiçi uçuşlarda, değiştirilmiş dosyalara izin verilip verilmediğini grubunuza sorun.
+  Gövde ve kuyruk için emeği geçenler: tek kaplama paketlerinin readme dosyalarına bakın.
