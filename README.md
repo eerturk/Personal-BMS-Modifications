@@ -13,7 +13,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | Skin 4, 152 Akıncılar | `Skin4_Akincilar152_v23_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin4_Akincilar152_v23_FULL.txt) |
 | Skin 5, 181 Pars | `Skin5_Pars181_v6_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin5_Pars181_v6_FULL.txt) |
 | Skin 6, Kartallar and Yarasalar | `Skin6_KartallarYarasalar_v5_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v5_FULL.txt) |
-| HTO: THK cockpit fix and Pars for the 50+ | `THK_F16_CockpitFix_Pars_v5_FULL.zip` | [Release](../../releases/tag/hto-cockpitfix-pars-v5) | [Read](readmes/THK_F16_CockpitFix_Pars_v5_FULL.txt) |
+| HTO: THK 50+ eagle and bat, PXIV model, with the cockpit fix | `THK_F16_PXIVmodel_HTO_v11_FULL.zip` | [Release](../../releases/tag/hto-50plus-eagle-bat-v11) | [Read](readmes/THK_F16_PXIVmodel_HTO_v11_FULL.txt) |
 | Korea, Balkans, LKTO-: THK 50+ | `THK_Block50plus_Korea_Balkans_v2_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v2) | [Read](readmes/THK_Block50plus_Korea_Balkans_v2_FULL.txt) |
 | F-16D Block 52+, Pars as skin 2 | `THK_F16D_Block52plus_Pars_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-pars-v1) | [Read](readmes/THK_F16D_Block52plus_Pars_v1_FULL.txt) |
 | KC-135R Asenalar | `KC135R_Turkish_Asenalar_v2.zip` | [Release](../../releases/tag/kc135r-asenalar-v2) | [Read](readmes/KC135R_Turkish_Asenalar_v2.txt) |
@@ -29,7 +29,7 @@ Some previews were made before the latest small fixes.
 | | |
 |---|---|
 | ![Pars Block 50](previews/Pars181_preview.png) | ![Kartallar and Yarasalar](previews/KartallarYarasalar_v2_preview.png) |
-| ![THK 50+ Pars, HTO](previews/THK_50plus_Pars_outside.png) | ![THK 50+ Pars, Korea and Balkans](previews/THK_52plus_Pars.png) |
+| ![THK 50+ eagle and bat, HTO](previews/THK_50plus_v11_white_line.png) | ![THK 50+ Pars, Korea and Balkans](previews/THK_52plus_Pars.png) |
 | ![F-16D Pars](previews/THK_F16D_52plus_Pars_preview.png) | ![Gioia del Colle](previews/GioiaDelColle_v4_before_after.png) |
 | ![Bandırma shelter spawn](previews/Bandirma_v5_shelter_spawn.png) | ![152 Akıncılar with walkway line](previews/Akincilar152_v23_white_line.png) |
 | ![Pars and Kartallar/Yarasalar with walkway line](previews/Pars_Kartallar_white_line.png) | |

@@ -1,0 +1,187 @@
+﻿THK F-16C Block 30, 40, 50 and 50+ - inside view fix + one THK 50+ skin, v11 FULL, PXIV model
+HTO theater, Falcon BMS 4.38
+============================================================
+
+ENGLISH
+-------
+New in v11
+  The thin white walkway line of the real Turkish F-16s is added on top of both wings
+  and across the back, outside and inside. The fuel tanks on the back cover part of it.
+  Nothing else has changed since v10.
+
+From v10
+  The orange ejection seat warning triangles below the canopy are removed on both
+  sides, outside and inside. Nothing else has changed since v9.
+
+From v9
+  Block 50+ now has only ONE skin: the eagle (left) and bat (right) tail on the body of
+  our Pars jet, outside and inside. The Pars tail and HTO's leopard skin are left out.
+  Tail numbers: 07-1006, 07-1010, 07-1001, 07-1004.
+
+From v7
+  Block 50+, outside: the aircraft now uses the more detailed 3D model of the
+  F-16C Block 52+ PXIV, with Turkish paint.
+  The name in the list, weapons, flight model, radar and cockpit stay HTO's THK 50+.
+  The PXIV is a Greek aircraft: details such as the engine nozzle can differ from a
+  real Turkish 50+, and the pilot figure has Greek patches.
+  If you prefer HTO's own model, use "Remove" below.
+
+From v5
+  The inside view fixes for Block 30, 40, 50 and 50+ are included and have not changed.
+
+What it changes
+  F-16C 50+ THK :  model folder 5716 gets a new body with CFTs and THK paint.
+                   Its 3dCkpit.dat is the original HTO file (model 5716).
+  F-16C B50 THK :  cockpitwingsmodel 5806;  ->  cockpitwingsmodel 1196;
+  F-16C B40 THK :  cockpitwingsmodel 5806;  ->  cockpitwingsmodel 1765;
+  F-16C B30 THK :  cockpitwingsmodel 5806;  ->  cockpitwingsmodel 1196;
+  F-16C 50+ THK outside: in model folder 5715, the five Model_*.bml files are
+                   replaced with the PXIV model that HTO already has in folder 1325,
+                   two textures are added and 7 small text files are replaced.
+                   No database file is changed.
+  The cockpits and the HUDs are not changed.
+
+Install
+  1. Close BMS.
+  2. Back up these first. All are in  Falcon BMS 4.38\Data\Add-On Hellas\
+       TerrData\Objects\Models\5716          (the whole folder)
+       TerrData\Objects\Models\5715          (Model_0.bml to Model_4.bml,
+                                              model_0.mti to model_4.mti,
+                                              materials.mtl and Parent.dat)
+       Art\CkptArt\F-16C 50+ THK\3dCkpit.dat
+       Art\CkptArt\F-16C B50 THK\3dCkpit.dat
+       Art\CkptArt\F-16C B40 THK\3dCkpit.dat
+       Art\CkptArt\F-16C B30 THK\3dCkpit.dat
+  3. Copy the "Data" folder from this package into your "Falcon BMS 4.38" folder
+     and allow it to replace files.
+  If an earlier version (v1 to v10) is installed, copy this over it. Copy everything: the 50+
+  needs its 3dCkpit.dat and both the 5715 and 5716 folders from this package.
+
+Going back to v6 or older
+  Do steps 1 to 3 of "Remove" below, then install the older version. Copying only the
+  older version over this one is NOT enough: the PXIV model would stay and the skins
+  would not fit.
+
+Remove
+  1. Delete the folder  Data\Add-On Hellas\TerrData\Objects\Models\5716
+     Do NOT delete the folder 5715. It holds HTO's own aircraft.
+  2. In 5715, delete only the files whose names start with
+     TUAF52P_  or  THK50P_
+  3. Copy the "Data" folder that is inside ORIGINAL_BACKUP into "Falcon BMS 4.38".
+     It puts the original 5716 folder, the 5715 model and text files and the four
+     original cockpit files back.
+
+What to check in the game
+  - Block 50+: do weapons, tanks and pods sit correctly under the wings and intake?
+  - Block 50+: do gear, flaps, stabilizers, rudder, airbrakes and canopy move correctly?
+  - Block 50+: do the lights and the afterburner work?
+  - Block 50+: THK grey on nose, wings, CFTs and tail? No blue Greek paint left?
+  - Block 50+: is the eagle/bat jet the only skin?
+  - Block 50+: is the skin inside the same as the skin outside?
+  - Block 50+: does the tail number from inside match the one outside?
+  - Does the cockpit sit correctly at the nose and both side edges?
+  - Left wing root: is the gap closed?
+  - Canopy frame: any stray or overlapping parts, canopy open and closed?
+
+Good to know
+  - Missions or campaigns saved with skin 2 or 3 now ask for a skin that is not there.
+    If the aircraft looks wrong in one of them, choose skin 1 for that flight.
+  - On multiplayer flights, others see this skin only if they have this package too.
+  - Block 30 and 50 still show the US Block 50 skins (folder 1052) from inside,
+    and Block 40 the US Block 40 skins (folder 1982).
+  - An HTO update may overwrite these files. If HTO has been updated since
+    18 December 2026, do not use this package.
+  - For online flights, ask your group if changed cockpit files are allowed.
+
+
+TÜRKÇE
+------
+v11'de yeni
+  Gerçek Türk F-16'larındaki ince beyaz yürüme yolu çizgisi iki kanadın üstüne ve sırta
+  eklendi, hem dışarıda hem içeride. Sırttaki yakıt tankları çizginin bir kısmını örter.
+  v10'dan bu yana başka bir şey değişmedi.
+
+v10'dan gelenler
+  Kanopinin altındaki turuncu fırlatma koltuğu uyarı üçgenleri iki tarafta da, hem dışarıda
+  hem içeride kaldırıldı. v9'dan bu yana başka bir şey değişmedi.
+
+v9'dan gelenler
+  Block 50+ artık yalnızca TEK kaplamaya sahip: Pars uçağımızın gövdesi üzerinde kartallı
+  (sol) ve yarasalı (sağ) kuyruk, hem dışarıda hem içeride. Pars kuyruğu ve HTO'nun
+  leopar kaplaması çıkarıldı.
+  Kuyruk numaraları: 07-1006, 07-1010, 07-1001, 07-1004.
+
+v7'den gelenler
+  Block 50+, dış görünüm: uçak artık F-16C Block 52+ PXIV'ün daha ayrıntılı 3B modelini
+  kullanıyor ve Türk boyasını taşıyor.
+  Listedeki ad, silahlar, uçuş modeli, radar ve kokpit HTO'nun THK 50+'ı olarak kalır.
+  PXIV bir Yunan uçağıdır: motor lülesi gibi ayrıntılar gerçek Türk 50+'tan farklı
+  olabilir ve pilot figüründe Yunan armaları vardır.
+  HTO'nun kendi modelini tercih ederseniz aşağıdaki "Geri alma" bölümünü uygulayın.
+
+v5'ten gelenler
+  Block 30, 40, 50 ve 50+ iç görünüm düzeltmeleri dahildir ve değişmedi.
+
+Ne değişiyor
+  F-16C 50+ THK :  5716 model klasörüne CFT'li ve THK boyalı yeni bir gövde geliyor.
+                   3dCkpit.dat dosyası HTO'nun orijinal dosyasıdır (model 5716).
+  F-16C B50 THK :  cockpitwingsmodel 5806;  ->  cockpitwingsmodel 1196;
+  F-16C B40 THK :  cockpitwingsmodel 5806;  ->  cockpitwingsmodel 1765;
+  F-16C B30 THK :  cockpitwingsmodel 5806;  ->  cockpitwingsmodel 1196;
+  F-16C 50+ THK dış görünüm: 5715 model klasöründeki beş Model_*.bml dosyasının yerine
+                   HTO'nun 1325 klasöründe zaten bulunan PXIV modeli geliyor, iki kaplama
+                   ekleniyor ve 7 küçük metin dosyası değişiyor.
+                   Veritabanı dosyaları değişmez.
+  Kokpitler ve HUD'lar değişmez.
+
+Kurulum
+  1. BMS'i kapatın.
+  2. Önce şunları yedekleyin. Hepsi  Falcon BMS 4.38\Data\Add-On Hellas\  içinde:
+       TerrData\Objects\Models\5716          (klasörün tamamı)
+       TerrData\Objects\Models\5715          (Model_0.bml - Model_4.bml,
+                                              model_0.mti - model_4.mti,
+                                              materials.mtl ve Parent.dat)
+       Art\CkptArt\F-16C 50+ THK\3dCkpit.dat
+       Art\CkptArt\F-16C B50 THK\3dCkpit.dat
+       Art\CkptArt\F-16C B40 THK\3dCkpit.dat
+       Art\CkptArt\F-16C B30 THK\3dCkpit.dat
+  3. Bu paketteki "Data" klasörünü "Falcon BMS 4.38" klasörünüze kopyalayın ve
+     dosyaların değiştirilmesine izin verin.
+  Eski bir sürüm (v1 - v10) kuruluysa bunu üzerine kopyalayın. Her şeyi kopyalayın: 50+ için
+  bu paketteki 3dCkpit.dat ile 5715 ve 5716 klasörlerinin hepsi gerekir.
+
+v6 veya daha eski bir sürüme dönüş
+  Aşağıdaki "Geri alma" bölümünün 1-3. adımlarını yapın, sonra eski sürümü kurun. Eski
+  sürümü yalnızca bunun üzerine kopyalamak YETMEZ: PXIV modeli kalır ve kaplamalar uymaz.
+
+Geri alma
+  1. Şu klasörü silin:  Data\Add-On Hellas\TerrData\Objects\Models\5716
+     5715 klasörünü SİLMEYİN. İçinde HTO'nun kendi uçağı var.
+  2. 5715 içinden yalnızca adı  TUAF52P_  veya  THK50P_  ile başlayan dosyaları silin.
+  3. ORIGINAL_BACKUP içindeki "Data" klasörünü "Falcon BMS 4.38" klasörüne kopyalayın.
+     Orijinal 5716 klasörü, 5715 model ve metin dosyaları ve dört orijinal kokpit dosyası
+     geri gelir.
+
+Oyunda kontrol edilecekler
+  - Block 50+: Silahlar, tanklar ve podlar kanat ve hava alığı altında doğru duruyor mu?
+  - Block 50+: İniş takımı, flaplar, yatay ve dikey dümenler, hava frenleri ve kanopi
+    doğru hareket ediyor mu?
+  - Block 50+: Işıklar ve art yakıcı çalışıyor mu?
+  - Block 50+: Burun, kanatlar, CFT'ler ve kuyruk THK grisi mi? Mavi Yunan boyası kaldı mı?
+  - Block 50+: Tek kaplama kartal/yarasa kuyruklu uçak mı?
+  - Block 50+: İçerideki kaplama dışarıdakiyle aynı mı?
+  - Block 50+: İçeriden görünen kuyruk numarası dışarıdakiyle aynı mı?
+  - Kokpit, burunda ve iki yan kenarda doğru oturuyor mu?
+  - Sol kanat kökü: boşluk kapandı mı?
+  - Kanopi çerçevesi: kanopi açıkken ve kapalıyken fazla ya da iç içe geçen parça var mı?
+
+Bilmeniz gerekenler
+  - 2. veya 3. kaplamayla kaydedilmiş görevler artık var olmayan bir kaplamayı ister.
+    Uçak bunlardan birinde yanlış görünürse o uçuş için 1. kaplamayı seçin.
+  - Çok oyunculu uçuşlarda bu kaplamayı yalnızca bu paketi kuran oyuncular görür.
+  - İçeriden bakınca Block 30 ve 50 hâlâ ABD Block 50 kaplamalarıyla (1052 klasörü),
+    Block 40 ise ABD Block 40 kaplamalarıyla (1982 klasörü) görünür.
+  - Bir HTO güncellemesi bu dosyaların üzerine yazabilir. HTO 18 Aralık 2026'dan
+    sonra güncellendiyse bu paketi kullanmayın.
+  - Çevrimiçi uçuşlarda, değiştirilmiş kokpit dosyalarına izin verilip verilmediğini
+    grubunuza sorun.
