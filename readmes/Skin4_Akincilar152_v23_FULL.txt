@@ -1,7 +1,10 @@
-﻿152 Filo "Akıncılar" - v22 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 4
-Full set (4 files). Unofficial fan-made skin, not tested in the game.
+﻿152 Filo "Akıncılar" - v23 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 4
+Full set (4 files). Unofficial fan-made skin.
 
 ENGLISH
+NEW (v23): the thin white walkway line of the real Turkish F-16s is added on top of both wings
+and across the back. Only F-16CM50_Albedo7.dds changed.
+
 FIX (v22): the stray red triangle under the left wing (on the flap) is gone, with two smaller
 stray bits next to it. Only F-16CM50_Albedo7.dds changed.
 
@@ -27,10 +30,11 @@ Latest Akıncılar 152 (DCS port), for skin slot 4. Replaces skin 4
 - Note: the canopy data block reads the serial 90-0035.
 
 INSTALL
-1. Open  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
-2. Back up these 4 files first:
+1. Close BMS.
+2. Back up these 4 files first, from  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
    F-16CM50_Albedo7.dds  F-16CM50_Albedo8.dds  F-16CM50_ARMW7.dds  F-16CM50_ARMW8.dds
-3. Copy the 4 .dds files from this zip in and overwrite.
+3. Copy the "Data" folder from this zip into your "Falcon BMS 4.38" folder and allow it to
+   replace files. The files are already in the right folders.
 UNDO: copy your backup files back.
 
 Airframe markings from the DCS World livery "TUAF 152 Akincilar" (credit to its original
@@ -39,6 +43,9 @@ author); canopy plate, rescue label and ejection triangle from the DCS World liv
 
 ------------------------------------------------------------------------------
 TÜRKÇE
+YENİ (v23): gerçek Türk F-16'larındaki ince beyaz yürüme yolu çizgisi iki kanadın üstüne ve
+sırta eklendi. Sadece F-16CM50_Albedo7.dds değişti.
+
 DÜZELTME (v22): sol kanat altında, flap üzerindeki yanlış kırmızı üçgen ve yanındaki iki küçük
 parça temizlendi. Sadece F-16CM50_Albedo7.dds değişti.
 
@@ -65,12 +72,13 @@ yerine geçer (F-16CM50_Albedo7/8, ARMW7/8).
 - Not: kanopi bilgi bloğunda 90-0035 seri numarası yazar.
 
 KURULUM
-1. Falcon BMS 4.38\Data\TerrData\Objects\Models\1052 klasörünü açın.
-2. Önce şu 4 dosyanın yedeğini alın:
+1. BMS'i kapatın.
+2. Önce şu 4 dosyanın yedeğini alın:  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
    F-16CM50_Albedo7.dds  F-16CM50_Albedo8.dds  F-16CM50_ARMW7.dds  F-16CM50_ARMW8.dds
-3. Bu zip içindeki 4 .dds dosyasını klasöre kopyalayıp üzerine yazın.
+3. Bu zip içindeki "Data" klasörünü "Falcon BMS 4.38" klasörünüze kopyalayın ve dosyaların
+   değiştirilmesine izin verin. Dosyalar zaten doğru klasörlerde.
 GERİ ALMA: yedek dosyalarınızı geri kopyalayın.
 
 Gövde işaretleri DCS World "TUAF 152 Akincilar" kaplamasından (orijinal yazarına teşekkürler);
 kanopi plakası, kurtarma etiketi ve fırlatma üçgeni DCS World "182. Atmacalar" kaplamasından.
-Resmi olmayan, hayran yapımı kaplama; oyunda test edilmedi.
+Resmi olmayan, hayran yapımı kaplama.
