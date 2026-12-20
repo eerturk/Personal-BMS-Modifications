@@ -1,20 +1,22 @@
-﻿THK F-16 Block 50+ for Korea, Balkans and LKTO-, v2 FULL
+﻿THK F-16 Block 50+ for Korea, Balkans and LKTO-, v4 FULL
 Falcon BMS 4.38
 ============================================================
 
 ENGLISH
 -------
-TEST VERSION: not yet tried in the game.
+Tested in BMS and approved on 20 December 2026.
+New in v4: the Turkish skin is now the same as on the THK 50+ in HTO (our v11 package): eagle on the
+left, bat on the right, the white walkway line, and no orange triangles below the canopy. As in HTO
+there is only this one Turkish skin. The Pars skin and the two older HTO skins are gone.
+The cockpit, the weapons and the Greek skins have not changed. You can copy v4 over v1, v2 or v3.
 
 In the game, choose:  F-16C Block 52+ PXIV
-This package gives that aircraft the THK cockpit, three Turkish skins and,
-new in v2, a Turkish weapon list. It contains everything from v1.
+This package gives that aircraft the THK cockpit, a Turkish skin and
+a Turkish weapon list.
 
 Skins (outside and inside)
   1, 2 = Greek skins (not changed)
-  3    = 181 Filo "Pars"      07-1018, 07-1011, 07-1005, 07-1006
-  4    = HTO's first THK skin (eagle and bat tails)
-  5    = HTO's THK leopard skin
+  3    = Eagle and bat        07-1006, 07-1010, 07-1001, 07-1004
 
 Cockpit
   Same cockpit, WAR HUD and switches as HTO's THK 50+. All of it uses files
@@ -52,11 +54,13 @@ Install
      If another mod has changed these four files, do not install this package:
      it would undo that mod's changes.
   3. Copy the "Data" folder from this package into your "Falcon BMS 4.38" folder
-     and allow it to replace files. If you have v1, copy v2 over it.
+     and allow it to replace files. If you have v1, v2 or v3, copy v4 over it.
+     Then you may delete these old files in Models\1325. They are no longer used:
+       TUAF52P_Pars_1.dds, TUAF52P_Pars_2.dds, TUAF52P_THK_1.dds, TUAF52P_THK_2.dds, TUAF52P_THK_3.dds
   If you do not have Balkans or LKTO-, leave out its "Add-On" folder.
 
 Remove
-  1. In Data\TerrData\Objects\Models\1325 delete the five files whose names
+  1. In Data\TerrData\Objects\Models\1325 delete the files whose names
      start with  TUAF52P_   Do NOT delete the folders 1325 or 1773.
   2. Copy the "Data" folder that is inside ORIGINAL_BACKUP into "Falcon BMS 4.38".
 
@@ -64,12 +68,13 @@ What to check in the game
   - Make a NEW mission and add a new 50+ squadron and flight. Do the weapons
     above appear, and do IRIS-T and HARM not appear?
   - Do SLAM-ER, GBU-38, SDB and the Sniper pod load and work?
-  - Can you choose 5 skins, and are 3, 4 and 5 Turkish?
+  - Can you choose 3 skins, and does 3 look the same as the THK 50+ in HTO?
   - Is the skin seen from inside the same as outside, with the same tail number?
   - Are HUD symbols lined up, and do MFDs, switches and the RPM gauge work?
   - Do wings, stabilizers and rudder look right, also when they move?
 
 Good to know
+  - Missions saved with the old skin 4 or 5: choose a skin again for those flights.
   - HTO is not affected. It has its own copy of this aircraft and the real THK 50+.
   - Missions and campaigns you saved earlier may keep the old weapon stock.
   - A BMS update may overwrite these files. If BMS has been updated since
@@ -81,17 +86,19 @@ Good to know
 
 TÜRKÇE
 ------
-TEST SÜRÜMÜ: Oyunda henüz denenmedi.
+BMS'te test edildi ve 20 Aralık 2026'da onaylandı.
+v4'te yeni: Türk kaplaması artık HTO'daki THK 50+ ile (v11 paketimiz) aynı: solda kartal, sağda yarasa,
+beyaz yürüme yolu çizgisi var, kanopi altındaki turuncu üçgenler yok. HTO'daki gibi yalnızca bu tek
+Türk kaplaması var. Pars kaplaması ve HTO'nun iki eski kaplaması çıkarıldı.
+Kokpit, silahlar ve Yunan kaplamaları değişmedi. v4'ü v1, v2 veya v3'ün üzerine kopyalayabilirsiniz.
 
 Oyunda şunu seçin:  F-16C Block 52+ PXIV
-Bu paket o uçağa THK kokpitini, üç Türk kaplamasını ve v2 ile yeni olarak
-Türk silah listesini ekler. v1'deki her şeyi içerir.
+Bu paket o uçağa THK kokpitini, bir Türk kaplamasını ve
+Türk silah listesini ekler.
 
 Kaplamalar (dışarıda ve içeride)
   1, 2 = Yunan kaplamaları (değişmedi)
-  3    = 181. Filo "Pars"     07-1018, 07-1011, 07-1005, 07-1006
-  4    = HTO'nun ilk THK kaplaması (kartal ve yarasa kuyruk)
-  5    = HTO'nun THK leopar kaplaması
+  3    = Kartal ve yarasa     07-1006, 07-1010, 07-1001, 07-1004
 
 Kokpit
   HTO'daki THK 50+ ile aynı kokpit, WAR HUD ve düğmeler. Hepsi BMS'te zaten bulunan
@@ -130,24 +137,27 @@ Kurulum
      Bu dört dosyayı başka bir mod değiştirdiyse bu paketi kurmayın:
      o modun değişikliklerini geri alır.
   3. Bu paketteki "Data" klasörünü "Falcon BMS 4.38" klasörünüze kopyalayın ve
-     dosyaların değiştirilmesine izin verin. v1 kuruluysa v2'yi üzerine kopyalayın.
+     dosyaların değiştirilmesine izin verin. v1, v2 veya v3 kuruluysa v4'ü üzerine kopyalayın.
+     Sonra isterseniz Models\1325 içindeki şu eski dosyaları silebilirsiniz; artık kullanılmıyorlar:
+       TUAF52P_Pars_1.dds, TUAF52P_Pars_2.dds, TUAF52P_THK_1.dds, TUAF52P_THK_2.dds, TUAF52P_THK_3.dds
   Balkans ya da LKTO- sizde yoksa onun "Add-On" klasörünü kopyalamayın.
 
 Geri alma
-  1. Data\TerrData\Objects\Models\1325 içinden adı  TUAF52P_  ile başlayan beş
-     dosyayı silin. 1325 ve 1773 klasörlerini SİLMEYİN.
+  1. Data\TerrData\Objects\Models\1325 içinden adı  TUAF52P_  ile başlayan
+     dosyaları silin. 1325 ve 1773 klasörlerini SİLMEYİN.
   2. ORIGINAL_BACKUP içindeki "Data" klasörünü "Falcon BMS 4.38" klasörüne kopyalayın.
 
 Oyunda kontrol edilecekler
   - YENİ bir görev yapın, yeni bir 50+ filosu ve uçuşu ekleyin. Yukarıdaki silahlar
     görünüyor mu, IRIS-T ve HARM listeden çıkmış mı?
   - SLAM-ER, GBU-38, SDB ve Sniper podu takılıyor ve çalışıyor mu?
-  - 5 kaplama seçilebiliyor mu; 3, 4 ve 5 Türk mü?
+  - 3 kaplama seçilebiliyor mu; 3 numara HTO'daki THK 50+ ile aynı mı?
   - İçeriden görünen kaplama ve kuyruk numarası dışarıdakiyle aynı mı?
   - HUD sembolleri yerinde mi; MFD'ler, düğmeler ve RPM göstergesi çalışıyor mu?
   - Kanatlar, yatay stabilizeler ve dümen hareket ederken de doğru görünüyor mu?
 
 Bilmeniz gerekenler
+  - Eski 4. veya 5. kaplamayla kaydedilmiş görevlerde bu uçuşlar için kaplamayı yeniden seçin.
   - HTO etkilenmez. Orada bu uçağın ayrı bir kopyası ve gerçek THK 50+ var.
   - Daha önce kaydettiğiniz görev ve harekâtlar eski silah stokunu koruyabilir.
   - Bir BMS güncellemesi bu dosyaların üzerine yazabilir. BMS 19 Aralık 2026'dan
