@@ -1,7 +1,11 @@
-﻿152 Filo "Akıncılar" - v23 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 4
+﻿152 Filo "Akıncılar" - v24 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 4
 Full set (4 files). Unofficial fan-made skin.
 
 ENGLISH
+NEW (v24): the red of the roundels and of the Turkish flag is now the same on all our TuAF skins
+(RGB 189, 20, 28). Before, the roundels were a much brighter red than the flag. Nothing else changed.
+Approved on 20 December 2026.
+
 NEW (v23): the thin white walkway line of the real Turkish F-16s is added on top of both wings
 and across the back. Only F-16CM50_Albedo7.dds changed.
 
@@ -43,6 +47,10 @@ author); canopy plate, rescue label and ejection triangle from the DCS World liv
 
 ------------------------------------------------------------------------------
 TÜRKÇE
+YENİ (v24): yuvarlak armaların ve Türk bayrağının kırmızısı artık bütün TuAF kaplamalarımızda aynı
+(RGB 189, 20, 28). Önceden armaların kırmızısı bayraktan çok daha parlaktı. Başka bir şey değişmedi.
+20 Aralık 2026'da onaylandı.
+
 YENİ (v23): gerçek Türk F-16'larındaki ince beyaz yürüme yolu çizgisi iki kanadın üstüne ve
 sırta eklendi. Sadece F-16CM50_Albedo7.dds değişti.
 

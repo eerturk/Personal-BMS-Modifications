@@ -1,7 +1,11 @@
-﻿"Kartallar / Yarasalar" (Beyaz Kartallar) - v6 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 6
+﻿"Kartallar / Yarasalar" (Beyaz Kartallar) - v7 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 6
 Full set (4 files). Unofficial fan-made skin.
 
 ENGLISH
+NEW (v7): the red of the roundels and of the Turkish flag is now the same on all our TuAF skins
+(RGB 189, 20, 28). Before, the roundels were a much brighter red than the flag. Nothing else changed.
+Approved on 20 December 2026.
+
 FIX (v6): the rocket of the bat on 92-0020 is no longer cut off, and a faint dark corner on the back
 of 92-0019 is gone. Only F-16CM50_Albedo12.dds changed.
 
@@ -43,6 +47,10 @@ UNDO: copy your backup files back.
 
 ------------------------------------------------------------------------------
 TÜRKÇE
+YENİ (v7): yuvarlak armaların ve Türk bayrağının kırmızısı artık bütün TuAF kaplamalarımızda aynı
+(RGB 189, 20, 28). Önceden armaların kırmızısı bayraktan çok daha parlaktı. Başka bir şey değişmedi.
+20 Aralık 2026'da onaylandı.
+
 DÜZELTME (v6): 92-0020'deki yarasanın roketi artık kesik değil; 92-0019'un sırtındaki soluk koyu
 köşe temizlendi. Sadece F-16CM50_Albedo12.dds değişti.
 

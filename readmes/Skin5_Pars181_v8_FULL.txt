@@ -1,7 +1,11 @@
-﻿181 Filo "Pars" (Leopard) - v7 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 5
+﻿181 Filo "Pars" (Leopard) - v8 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 5
 Full set (4 files). Unofficial fan-made skin.
 
 ENGLISH
+NEW (v8): the red of the roundels and of the Turkish flag is now the same on all our TuAF skins
+(RGB 189, 20, 28). Before, the roundels were a much brighter red than the flag. Nothing else changed.
+Approved on 20 December 2026.
+
 NEW (v7): the leopard on the tail is redrawn. It now lines up across fin and rudder on both sides,
 and the cut head, the brown patches and the missing paw are fixed. Only F-16CM50_Albedo10.dds changed.
 
@@ -48,6 +52,10 @@ UNDO: copy your backup files back.
 
 ------------------------------------------------------------------------------
 TÜRKÇE
+YENİ (v8): yuvarlak armaların ve Türk bayrağının kırmızısı artık bütün TuAF kaplamalarımızda aynı
+(RGB 189, 20, 28). Önceden armaların kırmızısı bayraktan çok daha parlaktı. Başka bir şey değişmedi.
+20 Aralık 2026'da onaylandı.
+
 YENİ (v7): kuyruktaki pars yeniden çizildi. Artık iki tarafta da dikey kuyruk ile dümen hizalı;
 kesik baş, kahverengi lekeler ve eksik pençe düzeltildi. Sadece F-16CM50_Albedo10.dds değişti.
 

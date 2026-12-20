@@ -1,15 +1,14 @@
-﻿HTO TuAF Model Upgrade and Skin Pack v0.8
+﻿HTO TuAF Model Upgrade and Skin Pack v0.9
 HTO theater, Falcon BMS 4.38
 ============================================================
 
 ENGLISH
 -------
-Released on 20 December 2026. The Block 30, 40 and 50 in it are the same files as in v0.7, which was
-tested in BMS. The 50+ is our package v11, which was approved on its own.
+NEW (v0.9): the red of the roundels and of the Turkish flag is now the same on all our TuAF skins
+(RGB 189, 20, 28). Before, the roundels were a much brighter red than the flag. Nothing else changed.
+Approved on 20 December 2026.
 
-New in v0.8
-  HTO's THK F-16C Block 50+ is now part of this pack, with its eagle and bat skin.
-  You no longer need our separate 50+ package (v11). Nothing else has changed since v0.7.
+The models and cockpits are the same files as in v0.8.
 
 What it does
   HTO's THK F-16C Block 30, 40 and 50 now use the detailed Block 30, 40 and 50 models
@@ -46,7 +45,7 @@ Install
      If one of our packages is installed, use the ORIGINAL_BACKUP folder in this zip instead:
      it has HTO's original files.
   3. Copy the "Data" folder from this pack into your "Falcon BMS 4.38" folder
-     and allow it to replace files. You can copy it over v0.7 and over our single packages.
+     and allow it to replace files. You can copy it over v0.7, v0.8 and our single packages.
      Do not install the separate 50+ package (v11) after it. It would put back older cockpit
      files for Block 30, 40 and 50.
 
@@ -83,12 +82,11 @@ Good to know
 
 TÜRKÇE
 ------
-20 Aralık 2026'da yayımlandı. İçindeki Block 30, 40 ve 50 dosyaları, BMS'te test edilen v0.7 ile
-aynı. 50+ ise tek başına onaylanan v11 paketimizdir.
+YENİ (v0.9): yuvarlak armaların ve Türk bayrağının kırmızısı artık bütün TuAF kaplamalarımızda aynı
+(RGB 189, 20, 28). Önceden armaların kırmızısı bayraktan çok daha parlaktı. Başka bir şey değişmedi.
+20 Aralık 2026'da onaylandı.
 
-v0.8'de yeni
-  HTO'nun THK F-16C Block 50+ uçağı, kartal ve yarasa kaplamasıyla artık bu pakette.
-  Ayrı 50+ paketimize (v11) artık gerek yok. v0.7'den bu yana başka bir şey değişmedi.
+Modeller ve kokpitler v0.8 ile aynı dosyalardır.
 
 Ne yapar
   HTO'nun THK F-16C Block 30, 40 ve 50 uçakları artık Kore sahasının ayrıntılı Block 30,
@@ -126,7 +124,7 @@ Kurulum
      Paketlerimizden biri kuruluysa bunun yerine bu zip içindeki ORIGINAL_BACKUP klasörünü
      kullanın; HTO'nun orijinal dosyaları oradadır.
   3. Bu paketteki "Data" klasörünü "Falcon BMS 4.38" klasörünüze kopyalayın ve dosyaların
-     değiştirilmesine izin verin. v0.7'nin ve tek paketlerimizin üzerine kopyalayabilirsiniz.
+     değiştirilmesine izin verin. v0.7, v0.8 ve tek paketlerimizin üzerine kopyalayabilirsiniz.
      Sonrasında ayrı 50+ paketini (v11) kurmayın. Block 30, 40 ve 50 için eski kokpit
      dosyalarını geri getirir.
 
