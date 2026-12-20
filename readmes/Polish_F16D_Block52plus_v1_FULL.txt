@@ -1,0 +1,54 @@
+﻿POLISH AIR FORCE F-16D BLOCK 52+ "JASTRZAB" - SKIN SLOT 1, v1
+Falcon BMS 4.38, Korea
+
+=== ENGLISH ===
+
+WHAT IT DOES
+Turns the two-seat F-16D Block 52+ into a Polish Air Force jet: grey camouflage, red and white
+checkerboards, and tail numbers 4077, 4084, 4085 and 4086. The Singapore markings are gone.
+
+In the game choose:  F-16D Block 52+ CFT RSAF,  skin 1
+(This aircraft has only one skin in the original game, so the Polish skin replaces it.)
+
+INSTALL
+1. Close Falcon BMS.
+2. Back up these 13 files from Data\TerrData\Objects\KoreaObj :
+   3011.dds - 3017.dds, 3019.dds - 3024.dds
+   Copies of the originals are also in the ORIGINAL_BACKUP folder.
+3. Copy the Data folder from this package into your Falcon BMS 4.38 folder and allow it to
+   replace files.
+
+REMOVE
+Copy the Data folder that is inside ORIGINAL_BACKUP into your Falcon BMS 4.38 folder.
+
+GOOD TO KNOW
+- Our F-16D Block 52+ Pars skin (slot 2) uses other texture numbers, so both can be installed together.
+- HTO has its own copies of these textures, so the Polish skin does not show there.
+- Online, others see the Polish skin only if they have this package too.
+- The model, cockpit, flight model and weapons are not changed.
+
+=== TÜRKÇE ===
+
+NE YAPAR
+Çift kişilik F-16D Block 52+ uçağını Polonya Hava Kuvvetleri uçağına çevirir: gri kamuflaj,
+kırmızı-beyaz dama işaretleri ve 4077, 4084, 4085, 4086 kuyruk numaraları. Singapur işaretleri yoktur.
+
+Oyunda şunu seçin:  F-16D Block 52+ CFT RSAF,  1. kaplama
+(Orijinal oyunda bu uçağın tek kaplaması vardır; Polonya kaplaması onun yerine geçer.)
+
+KURULUM
+1. Falcon BMS'i kapatın.
+2. Data\TerrData\Objects\KoreaObj klasöründen şu 13 dosyayı yedekleyin:
+   3011.dds - 3017.dds, 3019.dds - 3024.dds
+   Orijinallerin kopyaları ORIGINAL_BACKUP klasöründe de vardır.
+3. Bu paketteki Data klasörünü Falcon BMS 4.38 klasörünüze kopyalayın ve dosyaların
+   değiştirilmesine izin verin.
+
+KALDIRMA
+ORIGINAL_BACKUP içindeki Data klasörünü Falcon BMS 4.38 klasörünüze kopyalayın.
+
+BİLMENİZ GEREKENLER
+- F-16D Block 52+ Pars kaplamamız (2. kaplama) başka doku numaraları kullanır; ikisi birlikte kurulabilir.
+- HTO bu dokuların kendi kopyalarını kullanır; Polonya kaplaması orada görünmez.
+- Çevrimiçi oyunda Polonya kaplamasını yalnızca bu paketi kuranlar görür.
+- Model, kokpit, uçuş modeli ve silahlar değişmedi.
