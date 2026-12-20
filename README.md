@@ -13,8 +13,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | F16CM-50: Skin Slot 5 - TuAF 181 Pars | `Skin5_Pars181_v6_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin5_Pars181_v6_FULL.txt) |
 | F16CM-50: Skin Slot 6 - TuAF 161 Eagles / Bats | `Skin6_KartallarYarasalar_v5_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v5_FULL.txt) |
 | F16CM-50: Skin Slot 7 - 192 Arctic Tiger (2012) | `Skin7_ArcticTiger192_v1_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin7_ArcticTiger192_v1_FULL.txt) |
-| HTO TuAF Model Upgrade and Skin Pack v0.7 (Block 30, 40 and 50) | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.7.zip` | [Release](../../releases/tag/hto-tuaf-pack-v0.7) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.7.txt) |
-| HTO: THK 50+ eagle and bat, PXIV model, with the cockpit fix | `THK_F16_PXIVmodel_HTO_v11_FULL.zip` | [Release](../../releases/tag/hto-50plus-eagle-bat-v11) | [Read](readmes/THK_F16_PXIVmodel_HTO_v11_FULL.txt) |
+| HTO TuAF Model Upgrade and Skin Pack v0.8 (Block 30, 40, 50 and 50+) | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.8.zip` | [Release](../../releases/tag/hto-tuaf-pack-v0.8) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.8.txt) |
 | Korea, Balkans, LKTO-: THK 50+ | `THK_Block50plus_Korea_Balkans_v4_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v4) | [Read](readmes/THK_Block50plus_Korea_Balkans_v4_FULL.txt) |
 | F-16D Block 52+, Pars as skin 2 | `THK_F16D_Block52plus_Pars_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-pars-v1) | [Read](readmes/THK_F16D_Block52plus_Pars_v1_FULL.txt) |
 | F16DM-52: Skin Slot 3 - TuAF 161 Eagles / Bats | `F16D_Block52_Korea_KartallarYarasalar_v3_FULL.zip` | [Release](../../releases/tag/f16d-block52-eagle-bat-v3) | [Read](readmes/F16D_Block52_Korea_KartallarYarasalar_v3_FULL.txt) |
@@ -30,7 +29,7 @@ Some previews were made before the latest small fixes.
 
 | | |
 |---|---|
-| ![HTO TuAF pack v0.7](previews/HTO_TuAF_Pack_v0.7_preview.png) | ![Pars Block 50](previews/Pars181_preview.png) |
+| ![HTO TuAF pack v0.8](previews/HTO_TuAF_Pack_v0.8_preview.png) | ![Pars Block 50](previews/Pars181_preview.png) |
 | ![Kartallar and Yarasalar](previews/KartallarYarasalar_v2_preview.png) | ![THK 50+ eagle and bat, HTO](previews/THK_50plus_v11_white_line.png) |
 | ![THK 50+ eagle and bat, Korea and Balkans](previews/THK_Block50plus_Korea_Balkans_v4_preview.png) | ![F-16D Pars](previews/THK_F16D_52plus_Pars_preview.png) |
 | ![Gioia del Colle](previews/GioiaDelColle_v4_before_after.png) | ![Bandırma shelter spawn](previews/Bandirma_v5_shelter_spawn.png) |
