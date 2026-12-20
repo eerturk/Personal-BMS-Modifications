@@ -14,7 +14,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | F16CM-50: Skin Slot 6 - TuAF 161 Eagles / Bats | `Skin6_KartallarYarasalar_v6_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v6_FULL.txt) |
 | F16CM-50: Skin Slot 7 - 192 Arctic Tiger (2012) | `Skin7_ArcticTiger192_v1_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin7_ArcticTiger192_v1_FULL.txt) |
 | HTO TuAF Model Upgrade and Skin Pack v0.8 (Block 30, 40, 50 and 50+) | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.8.zip` | [Release](../../releases/tag/hto-tuaf-pack-v0.8) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.8.txt) |
-| Korea, Balkans, LKTO-: THK 50+ | `THK_Block50plus_Korea_Balkans_v4_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v4) | [Read](readmes/THK_Block50plus_Korea_Balkans_v4_FULL.txt) |
+| F16-PXIV: Skin Slot 3 - TuAF 161 Eagles / Bats | `THK_Block50plus_Korea_Balkans_v4_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v4) | [Read](readmes/THK_Block50plus_Korea_Balkans_v4_FULL.txt) |
 | F16DM-52: Skin Slot 3 - TuAF 161 Eagles / Bats | `F16D_Block52_Korea_KartallarYarasalar_v3_FULL.zip` | [Release](../../releases/tag/f16d-block52-eagle-bat-v3) | [Read](readmes/F16D_Block52_Korea_KartallarYarasalar_v3_FULL.txt) |
 | KC-135R Asenalar | `KC135R_Turkish_Asenalar_v2.zip` | [Release](../../releases/tag/kc135r-asenalar-v2) | [Read](readmes/KC135R_Turkish_Asenalar_v2.txt) |
 | Gioia del Colle runways and taxiways | `GioiaDelColle_Runways_Taxiways_v4_16K.zip` | [Release](../../releases/tag/gioia-del-colle-v4) | [Read](readmes/GioiaDelColle_Runways_Taxiways_v4_16K.txt) |
