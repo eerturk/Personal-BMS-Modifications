@@ -1,4 +1,4 @@
-# Falcon BMS Projects
+# Personal BMS Modifications
 
 Skins, cockpits, airbases and fixes for Falcon BMS 4.38. This page always points to the latest version of each package.
 
