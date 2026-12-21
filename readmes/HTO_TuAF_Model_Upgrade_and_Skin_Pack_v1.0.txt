@@ -1,0 +1,180 @@
+﻿HTO TuAF Model Upgrade and Skin Pack v1.0
+HTO theater, Falcon BMS 4.38
+============================================================
+
+ENGLISH
+-------
+NEW (v1.0): the THK Block 50+ can now carry the AGM-88 HARM (and the CATM-88D training round)
+on stations 3 and 7, like HTO's THK Block 50. Only the 50+ changes: the list of weapons for its
+stations 3 and 7 is used by no other aircraft. Its avionics already had the HARM modes. Like the Block 50
+it has no HTS pod, so the HARM works without the pod modes that need it.
+New in v1.0 too: the THK Block 50 has a 4th skin, 192 Arctic Tiger (2012), the same skin as our
+Korea Block 50 skin 7.
+Approved on 21 December 2026.
+
+From v0.9: the red of the roundels and of the Turkish flag is now the same on all our TuAF skins
+(RGB 189, 20, 28). Before, the roundels were a much brighter red than the flag.
+
+The models, cockpits and the other skins are the same files as in v0.9.
+
+What it does
+  HTO's THK F-16C Block 30, 40 and 50 now use the detailed Block 30, 40 and 50 models
+  of the Korea theater, with our Turkish skins, outside and in the view from the cockpit.
+  The THK Block 50+ uses the detailed F-16C Block 52+ PXIV model that HTO already has.
+
+    THK Block 30    1 = Ceylanlar
+    THK Block 40    1 = Beyaz Kartallar (Kartallar / Yarasalar)    2 = 181 Pars
+    THK Block 50    1 = 152 Akıncılar    2 = 181 Pars    3 = Kartallar / Yarasalar    4 = 192 Arctic Tiger (2012)
+    THK Block 50+   1 = Eagle (left) and bat (right)    07-1001, 07-1004, 07-1006, 07-1010
+
+  The names in the list, the other weapons, flight models, radar and cockpits stay HTO's own.
+  HTO's old skins for these four aircraft cannot be chosen while this is installed.
+  Their texture files stay in the folders and are not changed.
+
+  This pack replaces our single Block 30, 40, 50 and 50+ packages.
+  You do not need them. More skins will be added in later versions.
+
+What it changes (all in  Falcon BMS 4.38\Data\Add-On Hellas)
+              aircraft model                 body seen from     cockpit file (one number)
+              TerrData\Objects\Models\...    the cockpit        Art\CkptArt\...
+    Block 30  5803  (TUAF30_*.dds)           5804               F-16C B30 THK\3dCkpit.dat
+    Block 40  5811  (TUAF40_*.dds)           5810               F-16C B40 THK\3dCkpit.dat
+    Block 50  5809  (TUAF50_*.dds)           5806               F-16C B50 THK\3dCkpit.dat
+    Block 50+ 5715  (TUAF52P_*.dds)          5716               F-16C 50+ THK\3dCkpit.dat  (HTO's original)
+  Weapons:  TerrData\Objects\FALCON4_WLD.XML  (one list: 50+ stations 3 and 7, two weapons added)
+  Nothing outside the HTO folder is needed.
+
+Install
+  1. Close BMS.
+  2. Back up from  Falcon BMS 4.38\Data\Add-On Hellas :
+       TerrData\Objects\Models\5803, 5809, 5811, 5715    (everything except the .dds files)
+       TerrData\Objects\Models\5804, 5806, 5810, 5716    (the whole folders)
+       the four 3dCkpit.dat files listed above
+       TerrData\Objects\FALCON4_WLD.XML
+     If one of our packages is installed, use the ORIGINAL_BACKUP folder in this zip instead:
+     it has HTO's original files.
+  3. Copy the "Data" folder from this pack into your "Falcon BMS 4.38" folder
+     and allow it to replace files. You can copy it over v0.7, v0.8, v0.9 and our single packages.
+     Do not install the separate 50+ package (v11) after it. It would put back older cockpit
+     files for Block 30, 40 and 50.
+
+Remove
+  1. In  Data\Add-On Hellas\TerrData\Objects\Models  delete the folders 5804, 5806, 5810 and 5716.
+     Do NOT delete 5803, 5809, 5811 or 5715. They hold HTO's own textures.
+  2. In 5803 delete the files whose names start with  TUAF30_  and the five files
+     Model_0.mti to Model_4.mti. (The old Block 30 has no .mti files and may fail with them.)
+     In 5811 delete the files whose names start with  TUAF40_
+     In 5809 delete the files whose names start with  TUAF50_
+     In 5715 delete the files whose names start with  TUAF52P_
+  3. Copy the "Data" folder that is inside ORIGINAL_BACKUP into "Falcon BMS 4.38".
+
+What to check in the game (Block 30, 40, 50 and 50+)
+  - Can you choose the skins listed above, and do they look right near and far away?
+  - Is the skin seen from the cockpit the same as outside, and does the cockpit sit correctly?
+  - Do weapons, tanks and pods sit correctly?
+  - 50+: can you load the AGM-88 HARM on stations 3 and 7, does it sit on its rail, and can you fire it?
+  - Do gear, flaps, airbrakes and canopy move, and do lights and afterburner work?
+
+Good to know
+  - Missions saved with HTO's old skins will show our skin with the same number. If that
+    number is not in the list above, choose a skin again.
+  - The Pars tail numbers on the Block 40 (07-10xx) belong to real Block 50+ aircraft.
+  - The pilot figure has US patches, and Greek patches on the 50+. The PXIV is a Greek aircraft,
+    so details such as the engine nozzle can differ from a real Turkish 50+.
+  - On multiplayer flights, others see this only if they have this pack too.
+  - An HTO or BMS update may overwrite these files. If either has been updated since
+    20 December 2026, do not use this pack.
+  - For online flights, ask your group if changed files are allowed.
+  Credits: Ceylanlar tail art from HTO's THK Block 30, 50+ eagle and bat tail art from HTO's THK 50+.
+  For the other tails and the
+  airframe, see the readmes of the single Block 50 skins.
+
+
+TÜRKÇE
+------
+YENİ (v1.0): THK Block 50+ artık HTO'nun THK Block 50'si gibi 3 ve 7 numaralı istasyonlarda AGM-88 HARM
+(ve CATM-88D eğitim füzesi) taşıyabiliyor. Yalnızca 50+ değişiyor: 3 ve 7 numaralı istasyonlarının
+silah listesini başka hiçbir uçak kullanmıyor. Aviyoniğinde HARM modları zaten vardı. Block 50 gibi
+HTS podu yoktur; HARM, podu gerektiren modlar olmadan çalışır.
+v1.0'da ayrıca: THK Block 50'nin 4. kaplaması var, 192 Arctic Tiger (2012). Kore Block 50'deki
+7. kaplamamızla aynıdır.
+21 Aralık 2026'da onaylandı.
+
+v0.9'dan: yuvarlak armaların ve Türk bayrağının kırmızısı artık bütün TuAF kaplamalarımızda aynı
+(RGB 189, 20, 28). Önceden armaların kırmızısı bayraktan çok daha parlaktı.
+
+Modeller, kokpitler ve diğer kaplamalar v0.9 ile aynı dosyalardır.
+
+Ne yapar
+  HTO'nun THK F-16C Block 30, 40 ve 50 uçakları artık Kore sahasının ayrıntılı Block 30,
+  40 ve 50 modellerini kullanıyor. Türk kaplamalarımız hem dışarıda hem kokpitten
+  bakınca görünür. THK Block 50+ ise HTO'da zaten bulunan ayrıntılı F-16C Block 52+ PXIV
+  modelini kullanıyor.
+
+    THK Block 30    1 = Ceylanlar
+    THK Block 40    1 = Beyaz Kartallar (Kartallar / Yarasalar)    2 = 181 Pars
+    THK Block 50    1 = 152 Akıncılar    2 = 181 Pars    3 = Kartallar / Yarasalar    4 = 192 Arctic Tiger (2012)
+    THK Block 50+   1 = Kartal (sol) ve yarasa (sağ)    07-1001, 07-1004, 07-1006, 07-1010
+
+  Listedeki adlar, diğer silahlar, uçuş modelleri, radar ve kokpitler HTO'nunki olarak kalır.
+  Bu paket kuruluyken HTO'nun bu dört uçak için eski kaplamaları seçilemez. Doku dosyaları
+  klasörlerde durur ve değişmez.
+
+  Bu paket, tek tek verdiğimiz Block 30, 40, 50 ve 50+ paketlerinin yerine
+  geçer. Onlara gerek yoktur. Sonraki sürümlerde yeni kaplamalar eklenecek.
+
+Ne değişiyor (hepsi  Falcon BMS 4.38\Data\Add-On Hellas  içinde)
+              uçak modeli                    kokpitten          kokpit dosyası (tek bir sayı)
+              TerrData\Objects\Models\...    görünen gövde      Art\CkptArt\...
+    Block 30  5803  (TUAF30_*.dds)           5804               F-16C B30 THK\3dCkpit.dat
+    Block 40  5811  (TUAF40_*.dds)           5810               F-16C B40 THK\3dCkpit.dat
+    Block 50  5809  (TUAF50_*.dds)           5806               F-16C B50 THK\3dCkpit.dat
+    Block 50+ 5715  (TUAF52P_*.dds)          5716               F-16C 50+ THK\3dCkpit.dat  (HTO'nun orijinali)
+  Silahlar:  TerrData\Objects\FALCON4_WLD.XML  (tek liste: 50+ 3 ve 7 numaralı istasyonlar, iki silah eklendi)
+  HTO klasörünün dışında hiçbir dosya gerekmez.
+
+Kurulum
+  1. BMS'i kapatın.
+  2. Falcon BMS 4.38\Data\Add-On Hellas  içinden yedekleyin:
+       TerrData\Objects\Models\5803, 5809, 5811, 5715    (.dds dosyaları dışında her şey)
+       TerrData\Objects\Models\5804, 5806, 5810, 5716    (klasörlerin tamamı)
+       yukarıda yazan dört 3dCkpit.dat dosyası
+       TerrData\Objects\FALCON4_WLD.XML
+     Paketlerimizden biri kuruluysa bunun yerine bu zip içindeki ORIGINAL_BACKUP klasörünü
+     kullanın; HTO'nun orijinal dosyaları oradadır.
+  3. Bu paketteki "Data" klasörünü "Falcon BMS 4.38" klasörünüze kopyalayın ve dosyaların
+     değiştirilmesine izin verin. v0.7, v0.8, v0.9 ve tek paketlerimizin üzerine kopyalayabilirsiniz.
+     Sonrasında ayrı 50+ paketini (v11) kurmayın. Block 30, 40 ve 50 için eski kokpit
+     dosyalarını geri getirir.
+
+Geri alma
+  1. Data\Add-On Hellas\TerrData\Objects\Models  içinden 5804, 5806, 5810 ve 5716 klasörlerini
+     silin. 5803, 5809, 5811 ve 5715 klasörlerini SİLMEYİN. İçlerinde HTO'nun kendi dokuları var.
+  2. 5803 içinden adı  TUAF30_  ile başlayan dosyaları ve şu beş dosyayı silin:
+     Model_0.mti - Model_4.mti. (Eski Block 30'da .mti dosyası yoktur; kalırsa sorun çıkarabilir.)
+     5811 içinden adı  TUAF40_  ile başlayan dosyaları silin.
+     5809 içinden adı  TUAF50_  ile başlayan dosyaları silin.
+     5715 içinden adı  TUAF52P_  ile başlayan dosyaları silin.
+  3. ORIGINAL_BACKUP içindeki "Data" klasörünü "Falcon BMS 4.38" klasörüne kopyalayın.
+
+Oyunda kontrol edilecekler (Block 30, 40, 50 ve 50+)
+  - Yukarıdaki kaplamalar seçilebiliyor mu, yakından ve uzaktan doğru görünüyor mu?
+  - Kokpitten görünen kaplama dışarıdakiyle aynı mı, kokpit doğru oturuyor mu?
+  - Silahlar, tanklar ve podlar doğru duruyor mu?
+  - 50+: 3 ve 7 numaralı istasyonlara AGM-88 HARM takılabiliyor mu, rayında doğru duruyor mu, atılabiliyor mu?
+  - İniş takımı, flaplar, hava frenleri ve kanopi hareket ediyor mu, ışıklar ve art
+    yakıcı çalışıyor mu?
+
+Bilmeniz gerekenler
+  - HTO'nun eski kaplamalarıyla kaydedilmiş görevlerde aynı numaralı kaplamamız görünür.
+    O numara yukarıdaki listede yoksa kaplamayı yeniden seçin.
+  - Block 40'taki Pars kuyruk numaraları (07-10xx) gerçekte Block 50+ uçaklarına aittir.
+  - Pilot figüründe ABD armaları, 50+ uçağında ise Yunan armaları vardır. PXIV bir Yunan uçağıdır;
+    motor lülesi gibi ayrıntılar gerçek Türk 50+'tan farklı olabilir.
+  - Çok oyunculu uçuşlarda bunu yalnızca bu paketi kuran oyuncular görür.
+  - Bir HTO veya BMS güncellemesi bu dosyaların üzerine yazabilir. İkisinden biri
+    20 Aralık 2026'dan sonra güncellendiyse bu paketi kullanmayın.
+  - Çevrimiçi uçuşlarda, değiştirilmiş dosyalara izin verilip verilmediğini grubunuza sorun.
+  Emeği geçenler: Ceylanlar kuyruk çizimi HTO'nun THK Block 30'undan, 50+ kartal ve yarasa
+  çizimleri HTO'nun THK 50+'ından. Diğer kuyruklar ve
+  gövde için tek Block 50 kaplamalarının readme dosyalarına bakın.

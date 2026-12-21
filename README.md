@@ -17,7 +17,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force | `Polish_F16D_Block52plus_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-polish-v1) | [Read](readmes/Polish_F16D_Block52plus_v1_FULL.txt) |
 | F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v5_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v5) | [Read](readmes/THK_Block50plus_Korea_Balkans_v5_FULL.txt) |
 | KC-135R: TuAF - 101. Asena | `KC135R_Turkish_Asenalar_v3.zip` | [Release](../../releases/tag/kc135r-asenalar-v3) | [Read](readmes/KC135R_Turkish_Asenalar_v3.txt) |
-| HTO - TuAF Model Upgrade and Skin Pack v0.9 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.9.zip` | [Release](../../releases/tag/hto-tuaf-pack-v0.9) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v0.9.txt) |
+| HTO - TuAF Model Upgrade and Skin Pack v1.0 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.0.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.0) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.0.txt) |
 | HTO - Bandirma AB runways and taxiways enhancement | `Bandirma_LTBG_Runways_Taxiways_v5_FULL.zip` | [Release](../../releases/tag/bandirma-runways-v5) | [Read](readmes/Bandirma_LTBG_Runways_Taxiways_v5_FULL.txt) |
 | HTO - Bandirma AB Spawn Point Priority Change | `Bandirma_LTBG_Spawn_Priority_v5_FULL.zip` | [Release](../../releases/tag/bandirma-spawn-v5) | [Read](readmes/Bandirma_LTBG_Spawn_Priority_v5_FULL.txt) |
 | BALKANS - Gioia del Colle AB runways and taxiways enhancement | `GioiaDelColle_Runways_Taxiways_v4_16K.zip` | [Release](../../releases/tag/gioia-del-colle-v4) | [Read](readmes/GioiaDelColle_Runways_Taxiways_v4_16K.txt) |
