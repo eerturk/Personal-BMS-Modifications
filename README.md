@@ -52,4 +52,4 @@ For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed K
 The cockpit position of the Block 30, 40 and 50 is fixed, so you no longer sit too high. The Block 50+ can carry the AGM-88 HARM on stations 3 and 7, like the Block 50, but without an HTS pod. HTO's old skins for these aircraft can't be chosen while the pack is installed. The names, flight models, radar, cockpits and the other weapons stay HTO's own. Everything is inside `Data\Add-On Hellas`. Use the separate ORIGINAL_BACKUP zip to go back.
 
 ### HTO - Bandirma AB Spawn Point Priority Change
-The first two players start inside shelters: PK 1 and 2 on runway 36, and PK 1 and 6 on runway 17. A few open spots closer to the runway are kept for alert aircraft, so normal flights skip them. Replaces one file, `OCD_00658\PDX_00658.XML`. In multiplayer, the host and all players need the same file.
+The first two players start inside shelters: PK 1 and 2 on runway 36, and PK 1 and 6 on runway 17. A few open spots closer to the runway are kept for alert aircraft, so normal flights skip them. Replaces one file, `OCD_00658\PDX_00658.XML`. In multiplayer, only the host needs it.
