@@ -1,6 +1,6 @@
 # Falcon BMS Projects
 
-Skins, cockpits, airbases and fixes for Falcon BMS 4.38. This page always points to the latest version of each package.
+Skins, cockpits and fixes for Falcon BMS 4.38. This page always points to the latest version of each package.
 
 Private repository. The packages contain edited and original Falcon BMS files, so do not make it public without checking that first.
 
@@ -17,7 +17,6 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force | `Polish_F16D_Block52plus_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-polish-v1) | [Read](readmes/Polish_F16D_Block52plus_v1_FULL.txt) |
 | F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v5_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v5) | [Read](readmes/THK_Block50plus_Korea_Balkans_v5_FULL.txt) |
 | HTO - TuAF Model Upgrade and Skin Pack v1.0 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.0.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.0) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.0.txt) |
-| HTO - Bandirma AB runways and taxiways enhancement | `Bandirma_LTBG_Runways_Taxiways_v5_FULL.zip` | [Release](../../releases/tag/bandirma-runways-v5) | [Read](readmes/Bandirma_LTBG_Runways_Taxiways_v5_FULL.txt) |
 
 A new version replaces the old one only after it is tested in BMS and approved.
 
@@ -50,21 +49,3 @@ For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed K
 - **Block 50+ CFT:** 161. Kartal-Yarasa (Eagle Bat)
 
 The cockpit position of the Block 30, 40 and 50 is fixed, so you no longer sit too high. The Block 50+ can carry the AGM-88 HARM on stations 3 and 7, like the Block 50, but without an HTS pod. HTO's old skins for these aircraft can't be chosen while the pack is installed. The names, flight models, radar, cockpits and the other weapons stay HTO's own. Everything is inside `Data\Add-On Hellas`. Use the separate ORIGINAL_BACKUP zip to go back.
-
-### HTO - Bandirma AB runways and taxiways enhancement
-New runway, taxiway, apron and hardstand surfaces at Bandırma: sharper tyre marks in the touchdown zones, oil stains, soft joins between asphalt types, and new runway numbers 36 and 18. It adds new textures 7301-7310 and replaces one model file, `Models\6211\LTBG_L0.bml`, so no other airbase changes. From further than about 6000 ft the game shows the old distance models, which are not changed. The buildings, shelters and spawn points are not changed either.
-
-## Previews
-
-Most previews were made before the latest fixes, so the Turkish roundels and flags in them still have the old reds. The first picture shows the new red.
-
-![New red on roundels and flags, before and after](previews/TuAF_red_before_after.png)
-
-| | |
-|---|---|
-| ![HTO TuAF pack v0.8](previews/HTO_TuAF_Pack_v0.8_preview.png) | ![Pars Block 50](previews/Pars181_v7_preview.png) |
-| ![Kartallar and Yarasalar](previews/KartallarYarasalar_v2_preview.png) | ![THK 50+ eagle and bat, HTO](previews/THK_50plus_v11_white_line.png) |
-| ![THK 50+ eagle and bat, Korea and Balkans](previews/THK_Block50plus_Korea_Balkans_v4_preview.png) | ![Bandirma runways, before and after](previews/Bandirma_runways_before_after.jpg) |
-| ![152 Akıncılar with walkway line](previews/Akincilar152_v23_white_line.png) | ![Pars and Kartallar/Yarasalar with walkway line](previews/Pars_Kartallar_white_line.png) |
-| ![192 Arctic Tiger](previews/ArcticTiger192_v1_preview.png) | ![F-16D Block 52 eagle and bat](previews/F16D_Block52_KartallarYarasalar_v3_preview.png) |
-| ![Polish F-16D Block 52+](previews/Polish_F16D_52plus_preview.png) |  |
