@@ -15,8 +15,8 @@ Unofficial, personal modifications. Each package includes the original files it 
 | F16CM-50: Skin Slot 7 - 192. Arctic Tiger (2012) | `Skin7_ArcticTiger192_v2_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin7_ArcticTiger192_v2_FULL.txt) |
 | F16DM-52: Skin Slot 1 - TuAF 161. Eagles / Bats | `F16D_Block52_Korea_KartallarYarasalar_v5_FULL.zip` | [Release](../../releases/tag/f16d-block52-eagle-bat-v5) | [Read](readmes/F16D_Block52_Korea_KartallarYarasalar_v5_FULL.txt) |
 | F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force | `Polish_F16D_Block52plus_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-polish-v1) | [Read](readmes/Polish_F16D_Block52plus_v1_FULL.txt) |
-| F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v5_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v5) | [Read](readmes/THK_Block50plus_Korea_Balkans_v5_FULL.txt) |
-| HTO - TuAF Model Upgrade and Skin Pack v1.0 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.0.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.0) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.0.txt) |
+| F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v6_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v6) | [Read](readmes/THK_Block50plus_Korea_Balkans_v6_FULL.txt) |
+| HTO - TuAF Model Upgrade and Skin Pack v1.1 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.1.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.1) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.1.txt) |
 | HTO - Bandirma AB Spawn Point Priority Change | `Bandirma_LTBG_Spawn_Priority_v5_FULL.zip` | [Release](../../releases/tag/bandirma-spawn-v5) | [Read](readmes/Bandirma_LTBG_Spawn_Priority_v5_FULL.txt) |
 
 A new version replaces the old one only after it is tested in BMS and approved.
