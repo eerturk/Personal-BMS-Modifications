@@ -40,7 +40,7 @@ Each package replaces one skin of the F-16CM Block 50 (model 1052): two paint te
 The two-seat F-16DM-52 gets the eagle and bat tail as **skin 1**. The original skin 1 moves to slot 3, and skin 2 stays. Every F-16DM-52 flight that uses skin 1, including in campaigns, now shows the Turkish skin. Changes models 2002 (outside) and 1801 (seen from the cockpit). Other theaters that use the base game's F-16DM-52 get it too.
 
 ### F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force
-The two-seat F-16D Block 52+ CFT RSAF becomes a Polish Air Force jet: grey camouflage, red and white checkerboards, tail numbers 4077, 4084, 4085, 4086. The aircraft has only one skin, so the Singapore skin is replaced. 13 textures in `KoreaObj` (3011-3017, 3019-3024). HTO has its own copies, so it does not show there.
+The two-seat F-16D Block 52+ CFT RSAF becomes a Polish Air Force jet: grey camouflage, red and white checkerboards, tail numbers 4077, 4084, 4085, 4086. The aircraft has only one skin, so the Singapore skin is replaced: a Polish jet fits the European theaters better than a Singapore one. Changes 13 textures in `KoreaObj` (3011-3017, 3019-3024). Korea, Balkans and LKTO use these textures, so the Polish skin shows in all of them. HTO has its own copies of the textures, so in HTO this jet still has the Singapore skin.
 
 ### F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats (Korea, Balkans, LKTO-)
 Turns the **F-16C Block 52+ PXIV** into a THK Block 50+: the THK cockpit with WAR HUD, the eagle and bat skin as skin 3 (skins 1 and 2 stay Greek), and a Turkish weapon list without Greek equipment (no IRIS-T, no HARM). The name in the menu, the flight model, the engine and the avionics stay PXIV. The Greek PXII and PXIII keep their weapons.
