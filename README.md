@@ -1,6 +1,6 @@
 # Falcon BMS Projects
 
-Skins, cockpits and fixes for Falcon BMS 4.38. This page always points to the latest version of each package.
+Skins, cockpits, airbases and fixes for Falcon BMS 4.38. This page always points to the latest version of each package.
 
 Private repository. The packages contain edited and original Falcon BMS files, so do not make it public without checking that first.
 
@@ -17,6 +17,7 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 | F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force | `Polish_F16D_Block52plus_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-polish-v1) | [Read](readmes/Polish_F16D_Block52plus_v1_FULL.txt) |
 | F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v5_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v5) | [Read](readmes/THK_Block50plus_Korea_Balkans_v5_FULL.txt) |
 | HTO - TuAF Model Upgrade and Skin Pack v1.0 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.0.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.0) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.0.txt) |
+| HTO - Bandirma AB Spawn Point Priority Change | `Bandirma_LTBG_Spawn_Priority_v5_FULL.zip` | [Release](../../releases/tag/bandirma-spawn-v5) | [Read](readmes/Bandirma_LTBG_Spawn_Priority_v5_FULL.txt) |
 
 A new version replaces the old one only after it is tested in BMS and approved.
 
@@ -49,3 +50,6 @@ For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed K
 - **Block 50+ CFT:** 161. Kartal-Yarasa (Eagle Bat)
 
 The cockpit position of the Block 30, 40 and 50 is fixed, so you no longer sit too high. The Block 50+ can carry the AGM-88 HARM on stations 3 and 7, like the Block 50, but without an HTS pod. HTO's old skins for these aircraft can't be chosen while the pack is installed. The names, flight models, radar, cockpits and the other weapons stay HTO's own. Everything is inside `Data\Add-On Hellas`. Use the separate ORIGINAL_BACKUP zip to go back.
+
+### HTO - Bandirma AB Spawn Point Priority Change
+The first two players start inside shelters: PK 1 and 2 on runway 36, and PK 1 and 6 on runway 17. A few open spots closer to the runway are kept for alert aircraft, so normal flights skip them. Replaces one file, `OCD_00658\PDX_00658.XML`. In multiplayer, the host and all players need the same file.
