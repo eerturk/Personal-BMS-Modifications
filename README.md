@@ -50,10 +50,10 @@ Repaints the KC-135R tanker as 101 Filo Asenalar, 57-2609: "TURK HAVA KUVVETLERI
 
 ### HTO - TuAF Model Upgrade and Skin Pack
 For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed Korea (KTO) Block 30, 40 and 50 models, and the Block 50+ gets KTO's detailed F-16C Block 52+ PXIV model, all with Turkish skins outside and in the view from the cockpit:
-- **Block 30:** 1 Ceylanlar
-- **Block 40:** 1 Beyaz Kartallar, 2 181 Pars
-- **Block 50:** 1 152 Akıncılar, 2 181 Pars, 3 Kartallar / Yarasalar, 4 192 Arctic Tiger (2012)
-- **Block 50+:** 1 eagle and bat
+- **Block 30:** 113. Ceylanlar (Gazelle)
+- **Block 40:** 161. Kartal-Yarasa (Eagle Bat), 181. Pars
+- **Block 50:** 152. Akıncılar (Raiders), 181. Pars, 161. Kartal-Yarasa (Eagle Bat), 192. Tiger Arctic Tiger (2012)
+- **Block 50+ CFT:** 161. Kartal-Yarasa (Eagle Bat)
 
 The cockpit position of the Block 30, 40 and 50 is fixed, so you no longer sit too high. The Block 50+ can carry the AGM-88 HARM on stations 3 and 7, like the Block 50, but without an HTS pod. HTO's old skins for these aircraft can't be chosen while the pack is installed. The names, flight models, radar, cockpits and the other weapons stay HTO's own. Everything is inside `Data\Add-On Hellas`. Use the separate ORIGINAL_BACKUP zip to go back.
 
