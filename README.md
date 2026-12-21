@@ -55,3 +55,14 @@ The cockpit position of the Block 30, 40 and 50 is fixed, so you no longer sit t
 I, personally, enjoy the in-shelter starts. Thanks to the creators of the theatre, in HTO, Turkish AF Hangars have great detail, an absolute eye candy for me. Therefore, I have moved the starting priority for the first two players in to in-shelter start inside THK shelters at Bandirma AB. PK 1 and 2 on runway 36, and PK 1 and 6 on runway 17. A few open spots closer to the runway are kept for alert aircraft, so normal flights skip them. Replaces one file, `OCD_00658\PDX_00658.XML`. In multiplayer, only the host needs it.
 
 I am also planning to add more objects around the AB, based on the photos I can collect.
+
+## Previews
+
+Screenshots from BMS.
+
+| | |
+|---|---|
+| ![F16CM-50 skin 6, 161. Eagles / Bats, 92-0019](previews/Block50_Skin6_Kartallar_92-0019.webp) | ![F16-PXIV skin 3, THK 50+ eagle and bat, 07-1006](previews/THK_50plus_EagleBat_07-1006.webp) |
+| ![F16CM-50 skin 7, 192. Arctic Tiger (2012)](previews/Block50_Skin7_ArcticTiger.webp) | ![F16DM-52 skin 1, 161. Eagles / Bats, 07-1006](previews/F16D_Block52_EagleBat_07-1006.webp) |
+| ![F16CM-50 skin 4, 152. Raiders, 90-0023](previews/Block50_Skin4_Akincilar_90-0023.webp) | ![F16CM-50 skin 3, Arctic Splinter](previews/Block50_Skin3_ArcticSplinter.webp) |
+| ![TuAF F-16 from above](previews/TuAF_F-16_top_view.webp) | ![152. Raiders in formation](previews/Block50_Akincilar_formation.webp) |
