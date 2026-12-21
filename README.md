@@ -49,7 +49,7 @@ Turns the **F-16C Block 52+ PXIV** into a THK Block 50+: the THK cockpit with WA
 Repaints the KC-135R tanker as 101 Filo Asenalar, 57-2609: "TURK HAVA KUVVETLERI" on the fuselage, the Asena wolf and Turkish flag on the fin, Turkish roundels on the wings. Replaces the USAF scheme (`KoreaObj\2441.dds` and its shine map). The zip also has the same files for the Singapore and French schemes (2442, 2443), if your tankers show one of those.
 
 ### HTO - TuAF Model Upgrade and Skin Pack
-For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed Korea models, and the Block 50+ gets HTO's detailed PXIV model, all with Turkish skins outside and in the view from the cockpit:
+For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed Korea (KTO) Block 30, 40 and 50 models, and the Block 50+ gets KTO's detailed F-16C Block 52+ PXIV model, all with Turkish skins outside and in the view from the cockpit:
 - **Block 30:** 1 Ceylanlar
 - **Block 40:** 1 Beyaz Kartallar, 2 181 Pars
 - **Block 50:** 1 152 Akıncılar, 2 181 Pars, 3 Kartallar / Yarasalar, 4 192 Arctic Tiger (2012)
