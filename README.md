@@ -24,6 +24,48 @@ Private repository. The packages contain edited and original Falcon BMS files, s
 
 A new version replaces the old one only after it is tested in BMS and approved.
 
+## What each package does
+
+Every package is a full set, never an update. Each zip has a README in English and Turkish with the install steps: for most packages you copy its `Data` folder into your `Falcon BMS 4.38` folder and allow it to replace files. Back up the listed files first. Most packages also include an `ORIGINAL_BACKUP` folder with the stock files, so you can go back. Nothing changes until you copy the files in, and only the files listed below are replaced.
+
+### F16CM-50 skins, slots 3 to 7 (Korea, base game)
+Each package replaces one skin of the F-16CM Block 50 (model 1052): two paint textures and two shine/wetness textures in `Data\TerrData\Objects\Models\1052`. Choose the F-16CM-50 in the mission editor and pick the skin number. The outside view and the body you see from the cockpit both change. The other skins, the cockpit, the flight model and the weapons stay the same.
+- **Skin 3, Arctic Splinter:** grey splinter camouflage on top and under the fuselage.
+- **Skin 4, TuAF 152. Raiders (Akıncılar):** Turkish greys and markings, 152 Filo tail, rescue and warning markings, white walkway line.
+- **Skin 5, TuAF 181. Pars:** the same Turkish airframe with the 181 Filo leopard tail and DIYARBAKIR band. Tail numbers 07-1018, 07-1005, 07-1011, 07-1006.
+- **Skin 6, TuAF 161. Eagles / Bats:** eagle (KARTALLAR) on the left of the fin, bat (YARASALAR) on the right.
+- **Skin 7, 192. Arctic Tiger (2012):** the NATO Tiger Meet tail on the Akıncılar airframe. Whatever was in skin 7 before is replaced.
+
+### F16DM-52: Skin Slot 1 - TuAF 161. Eagles / Bats
+The two-seat F-16DM-52 gets the eagle and bat tail as **skin 1**. The original skin 1 moves to slot 3, and skin 2 stays. Every F-16DM-52 flight that uses skin 1, including in campaigns, now shows the Turkish skin. Changes models 2002 (outside) and 1801 (seen from the cockpit). Other theaters that use the base game's F-16DM-52 get it too.
+
+### F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force
+The two-seat F-16D Block 52+ CFT RSAF becomes a Polish Air Force jet: grey camouflage, red and white checkerboards, tail numbers 4077, 4084, 4085, 4086. The aircraft has only one skin, so the Singapore skin is replaced. 13 textures in `KoreaObj` (3011-3017, 3019-3024). HTO has its own copies, so it does not show there.
+
+### F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats (Korea, Balkans, LKTO-)
+Turns the **F-16C Block 52+ PXIV** into a THK Block 50+: the THK cockpit with WAR HUD, the eagle and bat skin as skin 3 (skins 1 and 2 stay Greek), and a Turkish weapon list without Greek equipment (no IRIS-T, no HARM). The name in the menu, the flight model, the engine and the avionics stay PXIV. The Greek PXII and PXIII keep their weapons.
+
+### KC-135R: TuAF - 101. Asena
+Repaints the KC-135R tanker as 101 Filo Asenalar, 57-2609: "TURK HAVA KUVVETLERI" on the fuselage, the Asena wolf and Turkish flag on the fin, Turkish roundels on the wings. Replaces the USAF scheme (`KoreaObj\2441.dds` and its shine map). The zip also has the same files for the Singapore and French schemes (2442, 2443), if your tankers show one of those.
+
+### HTO - TuAF Model Upgrade and Skin Pack
+For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed Korea models, and the Block 50+ gets HTO's detailed PXIV model, all with Turkish skins outside and in the view from the cockpit:
+- **Block 30:** 1 Ceylanlar
+- **Block 40:** 1 Beyaz Kartallar, 2 181 Pars
+- **Block 50:** 1 152 Akıncılar, 2 181 Pars, 3 Kartallar / Yarasalar, 4 192 Arctic Tiger (2012)
+- **Block 50+:** 1 eagle and bat
+
+The cockpit position of the Block 30, 40 and 50 is fixed, so you no longer sit too high. The Block 50+ can carry the AGM-88 HARM on stations 3 and 7, like the Block 50, but without an HTS pod. HTO's old skins for these aircraft can't be chosen while the pack is installed. The names, flight models, radar, cockpits and the other weapons stay HTO's own. Everything is inside `Data\Add-On Hellas`. Use the separate ORIGINAL_BACKUP zip to go back.
+
+### HTO - Bandirma AB runways and taxiways enhancement
+New runway, taxiway, apron and hardstand surfaces at Bandırma: sharper tyre marks in the touchdown zones, oil stains, soft joins between asphalt types, and new runway numbers 36 and 18. It adds new textures 7301-7310 and replaces one model file, `Models\6211\LTBG_L0.bml`, so no other airbase changes. From further than about 6000 ft the game shows the old distance models, which are not changed. The buildings, shelters and spawn points are not changed either.
+
+### HTO - Bandirma AB Spawn Point Priority Change
+The first two players start inside shelters: PK 1 and 2 on runway 36, and PK 1 and 6 on runway 17. A few open spots closer to the runway are kept for alert aircraft, so normal flights skip them. Replaces one file, `OCD_00658\PDX_00658.XML`. In multiplayer, the host and all players need the same file.
+
+### BALKANS - Gioia del Colle AB runways and taxiways enhancement
+The runways and taxiways at Gioia del Colle are redrawn at 16K (4 times the original resolution in each direction): finer asphalt and tyre marks, sharper lines and joints. Replaces one file, `Add-On Balkans\Terrdata\objects\KoreaObj\8122.dds`. It uses about 170 MB of video memory and needs the "High" texture setting to show the difference. From far away the runways look as before.
+
 ## Previews
 
 Most previews were made before the latest fixes, so the Turkish roundels and flags in them still have the old reds. The first picture shows the new red.
