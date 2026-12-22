@@ -1,15 +1,23 @@
-﻿HTO TuAF Model Upgrade and Skin Pack v1.1
+﻿HTO TuAF Model Upgrade and Skin Pack v1.2
 HTO theater, Falcon BMS 4.38
 ============================================================
 
 ENGLISH
 -------
-NEW (v1.1): the Atatürk signature on the top of the fuselage, behind the cockpit, is removed from the 50+ skin,
+NEW (v1.2): the THK Block 50 has a 5th skin, 191 Kobra, with the tail of the real jets: the cobra,
+the black band with KOBRA 191, the flag and the tail number where they sit on 94-0071.
+Tail numbers 93-0679, 93-0681, 93-0684 and 94-0071 (191 Filo Block 50 jets).
+The body is the same as on the other Block 50 skins. Only 5809\TUAF50_Kobra_2.dds is new; the
+materials, .mti and Parent.dat files of 5809 and 5806 list the new skin.
+The same skin is also available for the Korea Block 50 (model 1052) as skin 8, in a separate package.
+Approved on 21 December 2026.
+
+v1.1: the Atatürk signature on the top of the fuselage, behind the cockpit, is removed from the 50+ skin,
 both outside and in the view from the cockpit. The rivets, the walkway line and the stencils around it stay.
 Only 5715\TUAF52P_Pars_1.dds and 5716\THK50P_ParsIn1.dds changed.
-Tested in BMS and approved on 21 December 2026.
+v1.1 was approved on 21 December 2026.
 
-NEW (v1.0): the THK Block 50+ can now carry the AGM-88 HARM (and the CATM-88D training round)
+v1.0: the THK Block 50+ can now carry the AGM-88 HARM (and the CATM-88D training round)
 on stations 3 and 7, like HTO's THK Block 50. Only the 50+ changes: the list of weapons for its
 stations 3 and 7 is used by no other aircraft. Its avionics already had the HARM modes. Like the Block 50
 it has no HTS pod, so the HARM works without the pod modes that need it.
@@ -25,11 +33,11 @@ The models, cockpits and the other skins are the same files as in v0.9.
 What it does
   HTO's THK F-16C Block 30, 40 and 50 now use the detailed Block 30, 40 and 50 models
   of the Korea theater, with our Turkish skins, outside and in the view from the cockpit.
-  The THK Block 50+ uses the detailed F-16C Block 52+ PXIV model that HTO already has.
+  The THK Block 50+ uses the detailed F-16C Block 52+ PXIV model of the Korea theater (KTO).
 
     THK Block 30    1 = Ceylanlar
     THK Block 40    1 = Beyaz Kartallar (Kartallar / Yarasalar)    2 = 181 Pars
-    THK Block 50    1 = 152 Akıncılar    2 = 181 Pars    3 = Kartallar / Yarasalar    4 = 192 Arctic Tiger (2012)
+    THK Block 50    1 = 152 Akıncılar    2 = 181 Pars    3 = Kartallar / Yarasalar    4 = 192 Arctic Tiger (2012)    5 = 191 Kobra
     THK Block 50+   1 = Eagle (left) and bat (right)    07-1001, 07-1004, 07-1006, 07-1010
 
   The names in the list, the other weapons, flight models, radar and cockpits stay HTO's own.
@@ -74,6 +82,7 @@ Remove
   3. Copy the "Data" folder that is inside ORIGINAL_BACKUP into "Falcon BMS 4.38".
 
 What to check in the game (Block 30, 40, 50 and 50+)
+  - Block 50 skin 5 (191 Kobra): do the cobra, band and tail numbers look right on both sides?
   - Can you choose the skins listed above, and do they look right near and far away?
   - Is the skin seen from the cockpit the same as outside, and does the cockpit sit correctly?
   - Do weapons, tanks and pods sit correctly?
@@ -91,18 +100,28 @@ Good to know
     20 December 2026, do not use this pack.
   - For online flights, ask your group if changed files are allowed.
   Credits: Ceylanlar tail art from HTO's THK Block 30, 50+ eagle and bat tail art from HTO's THK 50+.
+  191 Kobra: tail drawn from photos of 94-0071 and 93-0677; 191 squadron pilot patch and flag from
+  the DCS livery "TUAF 191st Squadron Cobras" by Nightstorm (base textures by Akın Parlak/sw1sterK).
   For the other tails and the
   airframe, see the readmes of the single Block 50 skins.
 
 
 TÜRKÇE
 ------
-YENİ (v1.1): 50+ kaplamasında kokpitin arkasında, gövde üstündeki Atatürk imzası kaldırıldı; hem dışarıda
-hem kokpitten bakınca. Çevresindeki perçinler, yürüme yolu çizgisi ve yazılar yerinde kaldı.
-Yalnızca 5715\TUAF52P_Pars_1.dds and 5716\THK50P_ParsIn1.dds değişti.
-BMS'te test edildi ve 21 Aralık 2026'da onaylandı.
+YENİ (v1.2): THK Block 50'nin 5. kaplaması var, 191 Kobra. Kuyruk gerçek uçaklardaki gibidir:
+kobra, üzerinde KOBRA 191 yazan siyah bant, bayrak ve kuyruk numarası 94-0071'deki yerlerindedir.
+Kuyruk numaraları 93-0679, 93-0681, 93-0684 ve 94-0071 (191. Filo Block 50 uçakları).
+Gövde diğer Block 50 kaplamalarıyla aynıdır. Yalnızca 5809\TUAF50_Kobra_2.dds yenidir; 5809 ve 5806'nın
+materials, .mti ve Parent.dat dosyaları yeni kaplamayı listeler.
+Aynı kaplama Kore Block 50 (model 1052) için 8. kaplama olarak ayrı bir pakette de var.
+21 Aralık 2026'da onaylandı.
 
-YENİ (v1.0): THK Block 50+ artık HTO'nun THK Block 50'si gibi 3 ve 7 numaralı istasyonlarda AGM-88 HARM
+v1.1: 50+ kaplamasında kokpitin arkasında, gövde üstündeki Atatürk imzası kaldırıldı; hem dışarıda
+hem kokpitten bakınca. Çevresindeki perçinler, yürüme yolu çizgisi ve yazılar yerinde kaldı.
+Yalnızca 5715\TUAF52P_Pars_1.dds ve 5716\THK50P_ParsIn1.dds değişti.
+v1.1, 21 Aralık 2026'da onaylandı.
+
+v1.0: THK Block 50+ artık HTO'nun THK Block 50'si gibi 3 ve 7 numaralı istasyonlarda AGM-88 HARM
 (ve CATM-88D eğitim füzesi) taşıyabiliyor. Yalnızca 50+ değişiyor: 3 ve 7 numaralı istasyonlarının
 silah listesini başka hiçbir uçak kullanmıyor. Aviyoniğinde HARM modları zaten vardı. Block 50 gibi
 HTS podu yoktur; HARM, podu gerektiren modlar olmadan çalışır.
@@ -118,12 +137,12 @@ Modeller, kokpitler ve diğer kaplamalar v0.9 ile aynı dosyalardır.
 Ne yapar
   HTO'nun THK F-16C Block 30, 40 ve 50 uçakları artık Kore sahasının ayrıntılı Block 30,
   40 ve 50 modellerini kullanıyor. Türk kaplamalarımız hem dışarıda hem kokpitten
-  bakınca görünür. THK Block 50+ ise HTO'da zaten bulunan ayrıntılı F-16C Block 52+ PXIV
+  bakınca görünür. THK Block 50+ ise Kore sahasının (KTO) ayrıntılı F-16C Block 52+ PXIV
   modelini kullanıyor.
 
     THK Block 30    1 = Ceylanlar
     THK Block 40    1 = Beyaz Kartallar (Kartallar / Yarasalar)    2 = 181 Pars
-    THK Block 50    1 = 152 Akıncılar    2 = 181 Pars    3 = Kartallar / Yarasalar    4 = 192 Arctic Tiger (2012)
+    THK Block 50    1 = 152 Akıncılar    2 = 181 Pars    3 = Kartallar / Yarasalar    4 = 192 Arctic Tiger (2012)    5 = 191 Kobra
     THK Block 50+   1 = Kartal (sol) ve yarasa (sağ)    07-1001, 07-1004, 07-1006, 07-1010
 
   Listedeki adlar, diğer silahlar, uçuş modelleri, radar ve kokpitler HTO'nunki olarak kalır.
@@ -186,5 +205,7 @@ Bilmeniz gerekenler
     20 Aralık 2026'dan sonra güncellendiyse bu paketi kullanmayın.
   - Çevrimiçi uçuşlarda, değiştirilmiş dosyalara izin verilip verilmediğini grubunuza sorun.
   Emeği geçenler: Ceylanlar kuyruk çizimi HTO'nun THK Block 30'undan, 50+ kartal ve yarasa
-  çizimleri HTO'nun THK 50+'ından. Diğer kuyruklar ve
+  çizimleri HTO'nun THK 50+'ından. 191 Kobra: kuyruk 94-0071 ve 93-0677 fotoğraflarından çizildi;
+  191. Filo pilot arması ve bayrak Nightstorm'un "TUAF 191st Squadron Cobras" DCS kaplamasından
+  (temel dokular Akın Parlak/sw1sterK). Diğer kuyruklar ve
   gövde için tek Block 50 kaplamalarının readme dosyalarına bakın.

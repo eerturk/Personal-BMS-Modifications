@@ -13,10 +13,11 @@ Unofficial, personal modifications. Each package includes the original files it 
 | F16CM-50: Skin Slot 5 - TuAF 181. Pars | `Skin5_Pars181_v8_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin5_Pars181_v8_FULL.txt) |
 | F16CM-50: Skin Slot 6 - TuAF 161. Eagles / Bats | `Skin6_KartallarYarasalar_v7_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v7_FULL.txt) |
 | F16CM-50: Skin Slot 7 - 192. Arctic Tiger (2012) | `Skin7_ArcticTiger192_v2_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin7_ArcticTiger192_v2_FULL.txt) |
+| F16CM-50: Skin Slot 8 - TuAF 191. Kobra | `Skin8_Kobra191_v1_FULL.zip` | [Release](../../releases/tag/block50-skin8-kobra-v1) | [Read](readmes/Skin8_Kobra191_v1_FULL.txt) |
 | F16DM-52: Skin Slot 1 - TuAF 161. Eagles / Bats | `F16D_Block52_Korea_KartallarYarasalar_v5_FULL.zip` | [Release](../../releases/tag/f16d-block52-eagle-bat-v5) | [Read](readmes/F16D_Block52_Korea_KartallarYarasalar_v5_FULL.txt) |
 | F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force | `Polish_F16D_Block52plus_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-polish-v1) | [Read](readmes/Polish_F16D_Block52plus_v1_FULL.txt) |
 | F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v6_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v6) | [Read](readmes/THK_Block50plus_Korea_Balkans_v6_FULL.txt) |
-| HTO - TuAF Model Upgrade and Skin Pack v1.1 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.1.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.1) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.1.txt) |
+| HTO - TuAF Model Upgrade and Skin Pack v1.2 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.2.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.2) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.2.txt) |
 | HTO - Bandirma AB Spawn Point Priority Change | `Bandirma_LTBG_Spawn_Priority_v5_FULL.zip` | [Release](../../releases/tag/bandirma-spawn-v5) | [Read](readmes/Bandirma_LTBG_Spawn_Priority_v5_FULL.txt) |
 
 A new version replaces the old one only after it is tested in BMS and approved.
@@ -25,13 +26,14 @@ A new version replaces the old one only after it is tested in BMS and approved.
 
 Every package is a full set, never an update. Each zip has a README in English and Turkish with the install steps: for most packages you copy its `Data` folder into your `Falcon BMS 4.38` folder and allow it to replace files. Back up the listed files first. Most packages also include an `ORIGINAL_BACKUP` folder with the stock files, so you can go back. Nothing changes until you copy the files in, and only the files listed below are replaced.
 
-### F16CM-50 skins, slots 3 to 7 (Korea, base game)
+### F16CM-50 skins, slots 3 to 8 (Korea, base game)
 Each package replaces one skin of the F-16CM Block 50 (model 1052): two paint textures and two shine/wetness textures in `Data\TerrData\Objects\Models\1052`. Choose the F-16CM-50 in the mission editor and pick the skin number. The outside view and the body you see from the cockpit both change. The other skins, the cockpit, the flight model and the weapons stay the same.
 - **Skin 3, Arctic Splinter:** grey splinter camouflage on top and under the fuselage.
 - **Skin 4, TuAF 152. Raiders (Akıncılar):** Turkish greys and markings, 152 Filo tail, rescue and warning markings, white walkway line.
 - **Skin 5, TuAF 181. Pars:** the same Turkish airframe with the 181 Filo leopard tail and DIYARBAKIR band. Tail numbers 07-1018, 07-1005, 07-1011, 07-1006.
 - **Skin 6, TuAF 161. Eagles / Bats:** eagle (KARTALLAR) on the left of the fin, bat (YARASALAR) on the right.
 - **Skin 7, 192. Arctic Tiger (2012):** the NATO Tiger Meet tail on the Akıncılar airframe. Whatever was in skin 7 before is replaced.
+- **Skin 8, TuAF 191. Kobra:** the tail of the real 191 Filo jets, drawn from photos: the cobra, the black band with KOBRA 191, the flag. Tail numbers 93-0679, 93-0681, 93-0684, 94-0071. The body is the same as the Pars skin. Replaces the stock USAF skin 8 (SW).
 
 ### F16DM-52: Skin Slot 1 - TuAF 161. Eagles / Bats
 The two-seat F-16DM-52 gets the eagle and bat tail as **skin 1**. The original skin 1 moves to slot 3, and skin 2 stays. Every F-16DM-52 flight that uses skin 1, including in campaigns, now shows the Turkish skin. Changes models 2002 (outside) and 1801 (seen from the cockpit). Other theaters that use the base game's F-16DM-52 get it too.
@@ -46,7 +48,7 @@ Turns the **F-16C Block 52+ PXIV** into a THK Block 50+: the THK cockpit with WA
 For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed Korea (KTO) Block 30, 40 and 50 models, and the Block 50+ gets KTO's detailed F-16C Block 52+ PXIV model, all with Turkish skins outside and in the view from the cockpit:
 - **Block 30:** 113. Ceylanlar (Gazelle)
 - **Block 40:** 161. Kartal-Yarasa (Eagle Bat), 181. Pars
-- **Block 50:** 152. Akıncılar (Raiders), 181. Pars, 161. Kartal-Yarasa (Eagle Bat), 192. Tiger Arctic Tiger (2012)
+- **Block 50:** 152. Akıncılar (Raiders), 181. Pars, 161. Kartal-Yarasa (Eagle Bat), 192. Tiger Arctic Tiger (2012), 191. Kobra
 - **Block 50+ CFT:** 161. Kartal-Yarasa (Eagle Bat)
 
 The cockpit position of the Block 30, 40 and 50 is fixed, so you no longer sit too high. The Block 50+ can carry the AGM-88 HARM on stations 3 and 7, like the Block 50, but without an HTS pod. HTO's old skins for these aircraft can't be chosen while the pack is installed. The names, flight models, radar, cockpits and the other weapons stay HTO's own. Everything is inside `Data\Add-On Hellas`. Use the separate ORIGINAL_BACKUP zip to go back.

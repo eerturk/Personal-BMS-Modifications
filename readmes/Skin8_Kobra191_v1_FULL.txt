@@ -1,0 +1,68 @@
+﻿191 Filo "Kobra" (Cobra) - v1 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 8
+Full set (4 files). Unofficial fan-made skin.
+
+ENGLISH
+191 Filo "Kobra" (9th Main Jet Base, Balıkesir) for skin slot 8.
+Replaces skin 8 (F-16CM50_Albedo15/16, ARMW15/16). In the base game skin 8 is a USAF skin (SW, Shaw).
+Skins 1-7, 9 and 10 are not touched. It works together with our skin 3-7 packages.
+Approved on 21 December 2026.
+
+  Tail   the tail of the real jets, drawn from photos of 94-0071 and 93-0677:     Albedo16
+         the cobra, the black band with KOBRA 191, the flag and the tail number
+         where they sit on 94-0071
+  Body   the same as our 181 Pars skin (skin 5, v8)                               Albedo15
+  Shine  the same as the Pars skin                                                ARMW15, ARMW16
+The outside view and the body seen from the cockpit both use these files.
+- Each of the 4 tail-number variants of the BMS model has a 191 Filo Block 50 serial:
+  93-0679, 93-0681, 93-0684, 94-0071.
+- Pilot patch: the 191 squadron patch.
+- The tail is the same file as Block 50 skin 5 of our HTO TuAF pack (v1.2).
+- The cobra is traced from small photos, so up close it is a little soft.
+
+INSTALL
+1. Close BMS.
+2. Back up these 4 files first, from  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
+   F-16CM50_Albedo15.dds  F-16CM50_Albedo16.dds  F-16CM50_ARMW15.dds  F-16CM50_ARMW16.dds
+3. Copy the "Data" folder from this zip into your "Falcon BMS 4.38" folder and allow it to
+   replace files. The files are already in the right folders.
+4. In BMS choose the F-16CM-50 and skin (texture) 8.
+UNDO: copy your backup files back.
+
+Credits: tail drawn from photos of 94-0071 and 93-0677. 191 squadron pilot patch and flag from
+the DCS livery "TUAF 191st Squadron Cobras" by Nightstorm (base textures by Akın Parlak/sw1sterK).
+Airframe: see the readme of our skin 5 (181 Pars).
+
+------------------------------------------------------------------------------
+TÜRKÇE
+191. Filo "Kobra" (9. Ana Jet Üs, Balıkesir), 8. kaplama yuvası için.
+8. kaplamanın yerine geçer (F-16CM50_Albedo15/16, ARMW15/16). Oyunun kendisinde 8. kaplama bir
+USAF kaplamasıdır (SW, Shaw). 1-7, 9 ve 10 numaralı kaplamalara dokunmaz. 3-7 numaralı kaplama
+paketlerimizle birlikte çalışır.
+21 Aralık 2026'da onaylandı.
+
+  Kuyruk     gerçek uçakların kuyruğu, 94-0071 ve 93-0677 fotoğraflarından çizildi:   Albedo16
+             kobra, KOBRA 191 yazılı siyah bant, bayrak ve kuyruk numarası
+             94-0071'deki yerlerinde
+  Gövde      181 Pars kaplamamız (5. kaplama, v8) ile aynı                           Albedo15
+  Parlaklık  Pars kaplaması ile aynı                                                 ARMW15, ARMW16
+Hem dış görünüm hem de kokpitten görünen gövde bu dosyaları kullanır.
+- BMS modelindeki 4 kuyruk numarası varyantının her birinde bir 191. Filo Block 50 seri
+  numarası var: 93-0679, 93-0681, 93-0684, 94-0071.
+- Pilot arması: 191. Filo arması.
+- Kuyruk, HTO TuAF paketimizdeki (v1.2) Block 50 5. kaplamanın kuyruğuyla aynı dosyadır.
+- Kobra küçük fotoğraflardan çizildi, bu yüzden yakından biraz yumuşak görünür.
+
+KURULUM
+1. BMS'i kapatın.
+2. Önce şu 4 dosyanın yedeğini alın:  Falcon BMS 4.38\Data\TerrData\Objects\Models\1052
+   F-16CM50_Albedo15.dds  F-16CM50_Albedo16.dds  F-16CM50_ARMW15.dds  F-16CM50_ARMW16.dds
+3. Bu zip içindeki "Data" klasörünü "Falcon BMS 4.38" klasörünüze kopyalayın ve dosyaların
+   değiştirilmesine izin verin. Dosyalar zaten doğru klasörlerde.
+4. BMS'te F-16CM-50 uçağını ve 8. kaplamayı (texture) seçin.
+GERİ ALMA: yedek dosyalarınızı geri kopyalayın.
+
+Emeği geçenler: kuyruk 94-0071 ve 93-0677 fotoğraflarından çizildi. 191. Filo pilot arması ve
+bayrak Nightstorm'un "TUAF 191st Squadron Cobras" DCS kaplamasından (temel dokular Akın Parlak/sw1sterK).
+Gövde: 5. kaplamamızın (181 Pars) okubeni dosyasına bakın.
+
+Resmi olmayan, hayran yapımı kaplama.
