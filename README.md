@@ -11,13 +11,13 @@ Unofficial, personal modifications. Each package includes the original files it 
 | F16CM-50: Skin Slot 3 - Arctic Splinter | `Skin3_ArcticSplinter_Original_v2_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin3_ArcticSplinter_Original_v2_FULL.txt) |
 | F16CM-50: Skin Slot 4 - TuAF 152. Raiders | `Skin4_Akincilar152_v24_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin4_Akincilar152_v24_FULL.txt) |
 | F16CM-50: Skin Slot 5 - TuAF 181. Pars | `Skin5_Pars181_v8_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin5_Pars181_v8_FULL.txt) |
-| F16CM-50: Skin Slot 6 - TuAF 161. Eagles / Bats | `Skin6_KartallarYarasalar_v7_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v7_FULL.txt) |
+| F16CM-50: Skin Slot 6 - TuAF 161. Eagles / Bats | `Skin6_KartallarYarasalar_v8_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin6_KartallarYarasalar_v8_FULL.txt) |
 | F16CM-50: Skin Slot 7 - 192. Arctic Tiger (2012) | `Skin7_ArcticTiger192_v2_FULL.zip` | [Release](../../releases/tag/block50-skins-2026-12-18) | [Read](readmes/Skin7_ArcticTiger192_v2_FULL.txt) |
 | F16CM-50: Skin Slot 8 - TuAF 191. Kobra | `Skin8_Kobra191_v1_FULL.zip` | [Release](../../releases/tag/block50-skin8-kobra-v1) | [Read](readmes/Skin8_Kobra191_v1_FULL.txt) |
 | F16DM-52: Skin Slot 1 - TuAF 161. Eagles / Bats | `F16D_Block52_Korea_KartallarYarasalar_v5_FULL.zip` | [Release](../../releases/tag/f16d-block52-eagle-bat-v5) | [Read](readmes/F16D_Block52_Korea_KartallarYarasalar_v5_FULL.txt) |
 | F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force | `Polish_F16D_Block52plus_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-polish-v1) | [Read](readmes/Polish_F16D_Block52plus_v1_FULL.txt) |
 | F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v6_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v6) | [Read](readmes/THK_Block50plus_Korea_Balkans_v6_FULL.txt) |
-| HTO - TuAF Model Upgrade and Skin Pack v1.2 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.2.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.2) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.2.txt) |
+| HTO - TuAF Model Upgrade and Skin Pack v1.3 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.3.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.3) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.3.txt) |
 | HTO - Bandirma AB Spawn Point Priority Change | `Bandirma_LTBG_Spawn_Priority_v5_FULL.zip` | [Release](../../releases/tag/bandirma-spawn-v5) | [Read](readmes/Bandirma_LTBG_Spawn_Priority_v5_FULL.txt) |
 
 A new version replaces the old one only after it is tested in BMS and approved.
@@ -31,7 +31,7 @@ Each package replaces one skin of the F-16CM Block 50 (model 1052): two paint te
 - **Skin 3, Arctic Splinter:** grey splinter camouflage on top and under the fuselage.
 - **Skin 4, TuAF 152. Raiders (Akıncılar):** Turkish greys and markings, 152 Filo tail, rescue and warning markings, white walkway line.
 - **Skin 5, TuAF 181. Pars:** the same Turkish airframe with the 181 Filo leopard tail and DIYARBAKIR band. Tail numbers 07-1018, 07-1005, 07-1011, 07-1006.
-- **Skin 6, TuAF 161. Eagles / Bats:** eagle (KARTALLAR) on the left of the fin, bat (YARASALAR) on the right.
+- **Skin 6, TuAF 161. Eagles / Bats:** the same tail as the THK 50+: grey and black eagle head on the left of the fin, bat on the right, checkered band near the top. Tail numbers 92-0018, 92-0019, 92-0020, 92-0021.
 - **Skin 7, 192. Arctic Tiger (2012):** the NATO Tiger Meet tail on the Akıncılar airframe. Whatever was in skin 7 before is replaced.
 - **Skin 8, TuAF 191. Kobra:** the tail of the real 191 Filo jets, drawn from photos: the cobra, the black band with KOBRA 191, the flag. Tail numbers 93-0679, 93-0681, 93-0684, 94-0071. The body is the same as the Pars skin. Replaces the stock USAF skin 8 (SW).
 
@@ -60,11 +60,11 @@ I am also planning to add more objects around the AB, based on the photos I can 
 
 ## Previews
 
-Screenshots from BMS.
+Screenshots from BMS, except the F16CM-50 skin 6 tail, which is rendered from the texture files.
 
 | | |
 |---|---|
-| ![F16CM-50 skin 6, 161. Eagles / Bats, 92-0019](previews/Block50_Skin6_Kartallar_92-0019.webp) | ![F16-PXIV skin 3, THK 50+ eagle and bat, 07-1006](previews/THK_50plus_EagleBat_07-1006.webp) |
+| ![F16CM-50 skin 6, 161. Eagles / Bats, 92-0019](previews/Block50_Skin6_EagleBat_92-0019.jpg) | ![F16-PXIV skin 3, THK 50+ eagle and bat, 07-1006](previews/THK_50plus_EagleBat_07-1006.webp) |
 | ![F16CM-50 skin 7, 192. Arctic Tiger (2012)](previews/Block50_Skin7_ArcticTiger.webp) | ![F16DM-52 skin 1, 161. Eagles / Bats, 07-1006](previews/F16D_Block52_EagleBat_07-1006.webp) |
 | ![F16CM-50 skin 4, 152. Raiders, 90-0023](previews/Block50_Skin4_Akincilar_90-0023.webp) | ![F16CM-50 skin 3, Arctic Splinter](previews/Block50_Skin3_ArcticSplinter.webp) |
 | ![TuAF F-16 from above](previews/TuAF_F-16_top_view.webp) | ![152. Raiders in formation](previews/Block50_Akincilar_formation.webp) |

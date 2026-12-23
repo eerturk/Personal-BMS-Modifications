@@ -1,16 +1,22 @@
-﻿HTO TuAF Model Upgrade and Skin Pack v1.2
+﻿HTO TuAF Model Upgrade and Skin Pack v1.3
 HTO theater, Falcon BMS 4.38
 ============================================================
 
 ENGLISH
 -------
-NEW (v1.2): the THK Block 50 has a 5th skin, 191 Kobra, with the tail of the real jets: the cobra,
+NEW (v1.3): Block 50 skin 3 (Kartallar / Yarasalar) now has the same tail as the THK Block 50+: the grey
+and black eagle head on the left, the bat on the right and the checkered band.
+It keeps its Block 50 tail numbers: 92-0018, 92-0019, 92-0020, 92-0021. The pilot patch shows the new eagle.
+Only 5809\TUAF50_Kartallar_2.dds changed. The Block 40 keeps its own Kartallar / Yarasalar tail.
+Tested in BMS and approved on 23 December 2026.
+
+v1.2: the THK Block 50 has a 5th skin, 191 Kobra, with the tail of the real jets: the cobra,
 the black band with KOBRA 191, the flag and the tail number where they sit on 94-0071.
 Tail numbers 93-0679, 93-0681, 93-0684 and 94-0071 (191 Filo Block 50 jets).
 The body is the same as on the other Block 50 skins. Only 5809\TUAF50_Kobra_2.dds is new; the
 materials, .mti and Parent.dat files of 5809 and 5806 list the new skin.
 The same skin is also available for the Korea Block 50 (model 1052) as skin 8, in a separate package.
-Approved on 21 December 2026.
+v1.2 was approved on 21 December 2026.
 
 v1.1: the Atatürk signature on the top of the fuselage, behind the cockpit, is removed from the 50+ skin,
 both outside and in the view from the cockpit. The rivets, the walkway line and the stencils around it stay.
@@ -82,6 +88,7 @@ Remove
   3. Copy the "Data" folder that is inside ORIGINAL_BACKUP into "Falcon BMS 4.38".
 
 What to check in the game (Block 30, 40, 50 and 50+)
+  - Block 50 skin 3 (Kartallar / Yarasalar): do the new eagle, bat, band and tail numbers look right?
   - Block 50 skin 5 (191 Kobra): do the cobra, band and tail numbers look right on both sides?
   - Can you choose the skins listed above, and do they look right near and far away?
   - Is the skin seen from the cockpit the same as outside, and does the cockpit sit correctly?
@@ -99,7 +106,7 @@ Good to know
   - An HTO or BMS update may overwrite these files. If either has been updated since
     20 December 2026, do not use this pack.
   - For online flights, ask your group if changed files are allowed.
-  Credits: Ceylanlar tail art from HTO's THK Block 30, 50+ eagle and bat tail art from HTO's THK 50+.
+  Credits: Ceylanlar tail art from HTO's THK Block 30, 50+ and Block 50 eagle and bat tail art from HTO's THK 50+.
   191 Kobra: tail drawn from photos of 94-0071 and 93-0677; 191 squadron pilot patch and flag from
   the DCS livery "TUAF 191st Squadron Cobras" by Nightstorm (base textures by Akın Parlak/sw1sterK).
   For the other tails and the
@@ -108,13 +115,19 @@ Good to know
 
 TÜRKÇE
 ------
-YENİ (v1.2): THK Block 50'nin 5. kaplaması var, 191 Kobra. Kuyruk gerçek uçaklardaki gibidir:
+YENİ (v1.3): Block 50'nin 3. kaplaması (Kartallar / Yarasalar) artık THK Block 50+ ile aynı kuyruğa
+sahip: solda gri-siyah kartal başı, sağda yarasa ve damalı şerit.
+Block 50 kuyruk numaraları aynı kaldı: 92-0018, 92-0019, 92-0020, 92-0021. Pilot armasında da yeni kartal var.
+Yalnızca 5809\TUAF50_Kartallar_2.dds değişti. Block 40'ın kendi Kartallar / Yarasalar kuyruğu aynı kaldı.
+BMS'te test edildi ve 23 Aralık 2026'da onaylandı.
+
+v1.2: THK Block 50'nin 5. kaplaması var, 191 Kobra. Kuyruk gerçek uçaklardaki gibidir:
 kobra, üzerinde KOBRA 191 yazan siyah bant, bayrak ve kuyruk numarası 94-0071'deki yerlerindedir.
 Kuyruk numaraları 93-0679, 93-0681, 93-0684 ve 94-0071 (191. Filo Block 50 uçakları).
 Gövde diğer Block 50 kaplamalarıyla aynıdır. Yalnızca 5809\TUAF50_Kobra_2.dds yenidir; 5809 ve 5806'nın
 materials, .mti ve Parent.dat dosyaları yeni kaplamayı listeler.
 Aynı kaplama Kore Block 50 (model 1052) için 8. kaplama olarak ayrı bir pakette de var.
-21 Aralık 2026'da onaylandı.
+v1.2, 21 Aralık 2026'da onaylandı.
 
 v1.1: 50+ kaplamasında kokpitin arkasında, gövde üstündeki Atatürk imzası kaldırıldı; hem dışarıda
 hem kokpitten bakınca. Çevresindeki perçinler, yürüme yolu çizgisi ve yazılar yerinde kaldı.
@@ -187,6 +200,7 @@ Geri alma
   3. ORIGINAL_BACKUP içindeki "Data" klasörünü "Falcon BMS 4.38" klasörüne kopyalayın.
 
 Oyunda kontrol edilecekler (Block 30, 40, 50 ve 50+)
+  - Block 50 3. kaplama (Kartallar / Yarasalar): yeni kartal, yarasa, şerit ve kuyruk numaraları doğru görünüyor mu?
   - Yukarıdaki kaplamalar seçilebiliyor mu, yakından ve uzaktan doğru görünüyor mu?
   - Kokpitten görünen kaplama dışarıdakiyle aynı mı, kokpit doğru oturuyor mu?
   - Silahlar, tanklar ve podlar doğru duruyor mu?
@@ -204,7 +218,7 @@ Bilmeniz gerekenler
   - Bir HTO veya BMS güncellemesi bu dosyaların üzerine yazabilir. İkisinden biri
     20 Aralık 2026'dan sonra güncellendiyse bu paketi kullanmayın.
   - Çevrimiçi uçuşlarda, değiştirilmiş dosyalara izin verilip verilmediğini grubunuza sorun.
-  Emeği geçenler: Ceylanlar kuyruk çizimi HTO'nun THK Block 30'undan, 50+ kartal ve yarasa
+  Emeği geçenler: Ceylanlar kuyruk çizimi HTO'nun THK Block 30'undan, 50+ ve Block 50 kartal ve yarasa
   çizimleri HTO'nun THK 50+'ından. 191 Kobra: kuyruk 94-0071 ve 93-0677 fotoğraflarından çizildi;
   191. Filo pilot arması ve bayrak Nightstorm'un "TUAF 191st Squadron Cobras" DCS kaplamasından
   (temel dokular Akın Parlak/sw1sterK). Diğer kuyruklar ve

@@ -1,10 +1,16 @@
-﻿"Kartallar / Yarasalar" (Beyaz Kartallar) - v7 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 6
+﻿"Kartallar / Yarasalar" (Beyaz Kartallar) - v8 - Falcon BMS 4.38, F-16 Block 50 (model 1052) - SKIN 6
 Full set (4 files). Unofficial fan-made skin.
 
 ENGLISH
-NEW (v7): the red of the roundels and of the Turkish flag is now the same on all our TuAF skins
+NEW (v8): the tail is now the same as on our THK Block 50+: the grey and black eagle head on the
+left, the bat on the right and the checkered band. It replaces the large eagle and the bat with the
+missile. The Block 50 tail numbers stay, and the pilot patch shows the new eagle.
+Only F-16CM50_Albedo12.dds changed.
+Tested in BMS and approved on 23 December 2026.
+
+v7: the red of the roundels and of the Turkish flag is now the same on all our TuAF skins
 (RGB 189, 20, 28). Before, the roundels were a much brighter red than the flag. Nothing else changed.
-Approved on 20 December 2026.
+v7 was approved on 20 December 2026.
 
 FIX (v6): the rocket of the bat on 92-0020 is no longer cut off, and a faint dark corner on the back
 of 92-0019 is gone. Only F-16CM50_Albedo12.dds changed.
@@ -26,12 +32,9 @@ Only F-16CM50_Albedo12.dds changed.
 
 Eagle (left) and bat (right) tail for skin slot 6.
 Replaces skin 6 (F-16CM50_Albedo11/12, ARMW11/12).
-- Left side: black fin cap with orange KARTALLAR lettering and a large eagle head.
-- Right side: black fin cap with green YARASALAR lettering and a bat carrying a missile.
-- Turkish flag and serial on both sides. The eagle and bat were traced from DCS
-  screenshots of 92-0019; lettering, flag, serials and the bat's teeth were redrawn.
-- The 4 tail-number variants read 92-0019 and 92-0018 (from the screenshots), 92-0020 and
-  92-0021 (chosen as neighbouring numbers). Includes the fin-edge fix (no see-through gap).
+- Left side: grey and black eagle head. Right side: bat. Checkered band near the top on both sides.
+- Turkish flag and serial on both sides. The eagle and bat tail art is from HTO's THK 50+.
+- The 4 tail-number variants read 92-0018, 92-0019, 92-0020 and 92-0021.
 - Pilot patch: the same eagle head on a round patch (made up for this skin).
 - Airframe: the same as Akincilar 152 v20 (DCS greys, standard Turkish markings).
   Note: the canopy data block still reads the 152 serial 90-0035.
@@ -47,9 +50,15 @@ UNDO: copy your backup files back.
 
 ------------------------------------------------------------------------------
 TÜRKÇE
-YENİ (v7): yuvarlak armaların ve Türk bayrağının kırmızısı artık bütün TuAF kaplamalarımızda aynı
+YENİ (v8): kuyruk artık THK Block 50+ uçağımızla aynı: solda gri-siyah kartal başı, sağda yarasa ve
+damalı şerit. Büyük kartalın ve füze taşıyan yarasanın yerine geçti. Block 50 kuyruk numaraları aynı
+kaldı, pilot armasında da yeni kartal var.
+Yalnızca F-16CM50_Albedo12.dds değişti.
+BMS'te test edildi ve 23 Aralık 2026'da onaylandı.
+
+v7: yuvarlak armaların ve Türk bayrağının kırmızısı artık bütün TuAF kaplamalarımızda aynı
 (RGB 189, 20, 28). Önceden armaların kırmızısı bayraktan çok daha parlaktı. Başka bir şey değişmedi.
-20 Aralık 2026'da onaylandı.
+v7, 20 Aralık 2026'da onaylandı.
 
 DÜZELTME (v6): 92-0020'deki yarasanın roketi artık kesik değil; 92-0019'un sırtındaki soluk koyu
 köşe temizlendi. Sadece F-16CM50_Albedo12.dds değişti.
@@ -71,13 +80,9 @@ Sadece F-16CM50_Albedo12.dds değişti.
 
 6. kaplama yuvası için kartallı (sol) ve yarasalı (sağ) kuyruk.
 6. kaplamanın yerine geçer (F-16CM50_Albedo11/12, ARMW11/12).
-- Sol taraf: turuncu KARTALLAR yazılı siyah kuyruk ucu ve büyük kartal başı.
-- Sağ taraf: yeşil YARASALAR yazılı siyah kuyruk ucu ve füze taşıyan yarasa.
-- İki tarafta da Türk bayrağı ve seri numarası. Kartal ve yarasa, 92-0019'un DCS ekran
-  görüntülerinden çizildi; yazılar, bayrak, seri numaraları ve yarasanın dişleri yeniden
-  çizildi.
-- 4 kuyruk numarası varyantı: 92-0019 ve 92-0018 (ekran görüntülerinden), 92-0020 ve
-  92-0021 (komşu numaralar olarak seçildi). Kuyruk kenarı düzeltmesi de dahil (saydam boşluk yok).
+- Sol taraf: gri-siyah kartal başı. Sağ taraf: yarasa. İki tarafta da üste yakın damalı şerit.
+- İki tarafta da Türk bayrağı ve seri numarası. Kartal ve yarasa çizimleri HTO'nun THK 50+'ından.
+- 4 kuyruk numarası varyantı: 92-0018, 92-0019, 92-0020 ve 92-0021.
 - Pilot arması: yuvarlak arma üzerinde aynı kartal başı (bu kaplama için tasarlandı).
 - Gövde: Akıncılar 152 v20 ile aynı (DCS grileri, standart Türk işaretleri).
   Not: kanopi bilgi etiketinde hâlâ 152'nin 90-0035 seri numarası yazıyor.
