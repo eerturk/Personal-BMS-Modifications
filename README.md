@@ -22,6 +22,19 @@ Unofficial, personal modifications. Each package includes the original files it 
 
 A new version replaces the old one only after it is tested in BMS and approved.
 
+## Test versions
+
+These have passed file checks, but they are **not tested in BMS yet**. The versions above are the tested ones.
+
+| Package | New | File | Download | Readme |
+|---|---|---|---|---|
+| HTO - TuAF Model Upgrade and Skin Pack v1.4 | Block 50+ skin 2 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.4_TEST.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.4-test) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.4_TEST.txt) |
+| F16-PXIV: Skin Slots 3 and 4 - TuAF 161. Eagles / Bats, v7 | Skin 4 | `THK_Block50plus_Korea_Balkans_v7_FULL_TEST.zip` | [Release](../../releases/tag/korea-balkans-50plus-v7-test) | [Read](readmes/THK_Block50plus_Korea_Balkans_v7_FULL_TEST.txt) |
+
+Both add the large Kartallar / Yarasalar (Eagle / Bat) tail to the THK 50+ as an extra skin: the big eagle on the left, the bat with the missile on the right, and the black band with the names on top. The skins that were there stay as they are. Tail numbers 07-1001, 07-1004, 07-1006, 07-1010.
+
+![THK 50+ with the large eagle and bat tail, rendered from the texture files](previews/THK_50plus_large_EagleBat_07-1006.jpg)
+
 ## What each package does
 
 Every package is a full set, never an update. Each zip has a README in English and Turkish with the install steps: for most packages you copy its `Data` folder into your `Falcon BMS 4.38` folder and allow it to replace files. Back up the listed files first. Most packages also include an `ORIGINAL_BACKUP` folder with the stock files, so you can go back. Nothing changes until you copy the files in, and only the files listed below are replaced.
