@@ -1,21 +1,26 @@
-﻿F-16 CANOPY SCRATCHES v4
+﻿F-16 CANOPY SCRATCHES v4.1
 Falcon BMS 4.38 (Korea, Hellas, Hellas WCP)
 ======================================================================
 
 ENGLISH
 ======================================================================
 Makes the F-16 canopy glass look used, seen from inside the cockpit:
-fine scratches, wiping marks, dried rain, dust and a little dirt.
+scratches, wiping marks, dried rain, dust and a little dirt. Around the
+sun the marks light up as short, bright glints, and they change as you
+turn the jet or move your head.
 
-The marks react to the sun like on real glass:
-  Towards the sun     scratches and dust light up, most of all where a
-                      scratch lies across the line to the sun, so the
-                      short glints form rings around it.
-  Away from the sun   the glass looks much cleaner, with only a few
-                      faint marks.
-  Turning             the glints change as you turn the jet or move your
-                      head.
-Best seen by day with the sun 20 to 60 degrees off the nose.
+SIX VERSIONS, CHOOSE ONE
+                standard                few micro scratches
+  Lighter       OPTION_Lighter          OPTION_FewMicroScratches_Lighter
+  Medium        Data                    OPTION_FewMicroScratches_Medium
+  Stronger      OPTION_Stronger         OPTION_FewMicroScratches_Stronger
+
+  Few micro scratches: about 8% of the many short hairline scratches are
+  left. The long scratches, wiping marks, rain, dust and dirt are the same
+  and in the same places.
+
+  New in v4.1: the three versions with few micro scratches. The three
+  standard versions are the same as in v4.
 
 COCKPITS
   Korea                 : F-16CM-40, F-16CM-50, F-16C-52+ PXIV, F-2A
@@ -29,11 +34,10 @@ INSTALL
   2. Back up the 4 materials.mtl files listed below. The originals are
      also in ORIGINAL_BACKUP.
   3. Copy ONE "Data" folder into your Falcon BMS 4.38 folder and allow it
-     to replace files. Each of the three is a complete set:
-       Data                   medium marks (main version)
-       OPTION_Lighter/Data    weaker marks
-       OPTION_Stronger/Data   stronger marks
-     To change the strength later, copy another one over it.
+     to replace files: the "Data" folder next to this file (medium), or
+     the "Data" folder inside one of the OPTION folders. Each of the six
+     is a complete set.
+     To change the version later, copy another one over it.
   Without the Hellas theater, leave out the folder "Data/Add-On Hellas".
 
 FILES
@@ -60,31 +64,37 @@ NOTES
   - If you use another mod that changes these materials.mtl files, this
     package replaces its changes.
   - No model or shader is changed.
-  - Needs about 75 MB more graphics memory than the original glass.
-  - If the marks flicker too much in VR, use OPTION_Lighter.
-  - Flown so far: the medium version in the F-16C 50+ THK, in Hellas WCP.
-    The other cockpits and the two other strengths passed file checks.
+  - Needs about 75 MB more graphics memory than the original glass, the
+    same for all six versions.
+  - Flown so far, in the F-16C 50+ THK in Hellas WCP: standard medium, few
+    micro scratches medium and lighter. The other versions and cockpits
+    passed file checks only.
 
 CREDITS
-  The five textures were made for this package. The settings files belong
-  to Falcon BMS and to the Hellas theater team (HTO); only their canopy
-  part is changed. Unofficial modification.
+  The textures were made for this package. The settings files belong to
+  Falcon BMS and to the Hellas theater team (HTO); only their canopy part
+  is changed. Unofficial modification.
 
 
 TÜRKÇE
 ======================================================================
-F-16 kanopi camına, kokpitten bakınca kullanılmış bir görünüm verir: ince
-çizikler, silme izleri, kurumuş yağmur, toz ve biraz kir.
+F-16 kanopi camına, kokpitten bakınca kullanılmış bir görünüm verir:
+çizikler, silme izleri, kurumuş yağmur, toz ve biraz kir. İzler güneşin
+çevresinde kısa ve parlak parıltılar olarak görünür; uçağı döndürdükçe
+veya başınızı oynattıkça değişir.
 
-İzler güneşe gerçek camdaki gibi tepki verir:
-  Güneşe doğru        çizikler ve toz parlar; en çok da güneşe giden
-                      çizgiye dik duran çizikler. Bu yüzden kısa
-                      parıltılar güneşin çevresinde halkalar oluşturur.
-  Güneşin tersinde    cam çok daha temiz görünür, yalnızca birkaç hafif
-                      iz kalır.
-  Dönerken            uçağı döndürdükçe veya başınızı oynattıkça
-                      parıltılar değişir.
-En iyi gündüz, güneş burnun 20 - 60 derece yanındayken görülür.
+ALTI SÜRÜM, BİRİNİ SEÇİN
+                standart                az mikro çizik
+  Zayıf         OPTION_Lighter          OPTION_FewMicroScratches_Lighter
+  Orta          Data                    OPTION_FewMicroScratches_Medium
+  Güçlü         OPTION_Stronger         OPTION_FewMicroScratches_Stronger
+
+  Az mikro çizik: çok sayıdaki kısa, kıl gibi ince çiziğin yaklaşık %8'i
+  kaldı. Uzun çizikler, silme izleri, yağmur, toz ve kir aynıdır ve aynı
+  yerlerdedir.
+
+  v4.1'de yeni: az mikro çizikli üç sürüm. Üç standart sürüm v4 ile
+  aynıdır.
 
 KOKPİTLER
   Kore                 : F-16CM-40, F-16CM-50, F-16C-52+ PXIV, F-2A
@@ -98,11 +108,10 @@ KURULUM
   2. Yukarıda (FILES) yazan 4 materials.mtl dosyasını yedekleyin.
      Orijinalleri ORIGINAL_BACKUP klasöründe de var.
   3. TEK BİR "Data" klasörünü Falcon BMS 4.38 klasörüne kopyalayın ve
-     dosyaların değiştirilmesine izin verin. Üçü de tam settir:
-       Data                   orta güçte izler (ana sürüm)
-       OPTION_Lighter/Data    daha zayıf izler
-       OPTION_Stronger/Data   daha güçlü izler
-     Gücü sonradan değiştirmek için diğerini üzerine kopyalayın.
+     dosyaların değiştirilmesine izin verin: bu dosyanın yanındaki "Data"
+     (orta) veya OPTION klasörlerinden birinin içindeki "Data". Altısı da
+     tam settir.
+     Sürümü sonradan değiştirmek için diğerini üzerine kopyalayın.
   Hellas harekât alanı kurulu değilse "Data/Add-On Hellas" klasörünü
   kopyalamayın.
 
@@ -120,12 +129,12 @@ NOTLAR
     bu paket onun değişikliklerinin yerine geçer.
   - Hiçbir model veya shader değiştirilmedi.
   - Orijinal cama göre yaklaşık 75 MB daha fazla ekran kartı belleği
-    kullanır.
-  - İzler VR'de fazla titrerse OPTION_Lighter kullanın.
-  - Şimdiye kadar uçulan: orta güçteki sürüm, F-16C 50+ THK, Hellas WCP. Diğer
-    kokpitler ve diğer iki güç yalnızca dosya kontrollerinden geçti.
+    kullanır; altı sürümde de aynıdır.
+  - Şimdiye kadar uçulanlar (Hellas WCP, F-16C 50+ THK): standart orta, az
+    mikro çizikli orta ve zayıf. Diğer sürümler ve kokpitler yalnızca dosya
+    kontrollerinden geçti.
 
 EMEĞİ GEÇENLER
-  Beş doku bu paket için yapıldı. Ayar dosyaları Falcon BMS'e ve Hellas
+  Dokular bu paket için yapıldı. Ayar dosyaları Falcon BMS'e ve Hellas
   harekât alanı ekibine (HTO) aittir; yalnızca kanopi bölümleri
   değiştirildi. Resmi olmayan modifikasyon.

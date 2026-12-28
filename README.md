@@ -18,7 +18,7 @@ Unofficial, personal modifications. Each package includes the original files it 
 | F16DM-52+ RSAF: Skin Slot 1 - Polish Air Force | `Polish_F16D_Block52plus_v1_FULL.zip` | [Release](../../releases/tag/f16d-52plus-polish-v1) | [Read](readmes/Polish_F16D_Block52plus_v1_FULL.txt) |
 | F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v6_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v6) | [Read](readmes/THK_Block50plus_Korea_Balkans_v6_FULL.txt) |
 | HTO - TuAF Model Upgrade and Skin Pack v1.3 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.3.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.3) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.3.txt) |
-| F-16 cockpits: Canopy Scratches v4 | `F16_Canopy_Scratches_v4_FULL.zip` | [Release](../../releases/tag/canopy-scratches-v4) | [Read](readmes/F16_Canopy_Scratches_v4_FULL.txt) |
+| F-16 cockpits: Canopy Scratches v4.1 | `F16_Canopy_Scratches_v4.1_FULL.zip` | [Release](../../releases/tag/canopy-scratches-v4) | [Read](readmes/F16_Canopy_Scratches_v4.1_FULL.txt) |
 | HTO - Bandirma AB Spawn Point Priority Change | `Bandirma_LTBG_Spawn_Priority_v5_FULL.zip` | [Release](../../releases/tag/bandirma-spawn-v5) | [Read](readmes/Bandirma_LTBG_Spawn_Priority_v5_FULL.txt) |
 
 A new version replaces the old one only after it is tested in BMS and approved.
@@ -59,23 +59,30 @@ The two-seat F-16D Block 52+ CFT RSAF becomes a Polish Air Force jet: grey camou
 Turns the **F-16C Block 52+ PXIV** into a THK Block 50+: the THK cockpit with WAR HUD, the eagle and bat skin as skin 3 (skins 1 and 2 stay Greek), and a Turkish weapon list without Greek equipment (no IRIS-T, no HARM). The name in the menu, the flight model, the engine and the avionics stay PXIV. The Greek PXII and PXIII keep their weapons.
 
 ### F-16 cockpits: Canopy Scratches (Korea, Hellas, Hellas WCP)
-Makes the canopy glass look used, seen from inside the cockpit: fine scratches, wiping marks, dried rain, dust and a little dirt. The marks react to the sun like on real glass. They light up when you look towards it, change as you turn, and almost disappear on the side away from the sun.
+Makes the canopy glass look used, seen from inside the cockpit: scratches, wiping marks, dried rain, dust and a little dirt. Around the sun the marks light up as short, bright glints, and they change as you turn the jet or move your head.
 
-**Video from BMS, medium version:** https://youtu.be/avFZrn7CvYs
+**Video from BMS, standard medium version:** https://youtu.be/avFZrn7CvYs
 
-The zip has three strengths, and each one is a complete set. Copy only one of them:
-- `Data`: medium (main version)
-- `OPTION_Lighter/Data`: lighter
-- `OPTION_Stronger/Data`: stronger
+The zip has six versions, and each one is a complete set. Copy only one `Data` folder:
+
+| | Standard | Few micro scratches |
+|---|---|---|
+| Lighter | `OPTION_Lighter/Data` | `OPTION_FewMicroScratches_Lighter/Data` |
+| Medium | `Data` | `OPTION_FewMicroScratches_Medium/Data` |
+| Stronger | `OPTION_Stronger/Data` | `OPTION_FewMicroScratches_Stronger/Data` |
+
+"Few micro scratches" is new in v4.1: about 8% of the many short hairline scratches are left, everything else is the same. The standard versions are the same as in v4.
 
 - **Korea:** F-16CM-40, F-16CM-50, F-16C-52+ PXIV, F-2A.
 - **Hellas and Hellas WCP:** F-16C Block 30, 40, 50 and 50+ THK, F-16CM-40, F-16CM-50. The 52+ PXIV inside Hellas is not included.
 
-Replaces the `materials.mtl` of four cockpits (888, 899, and HTO's 4125 and 4126), only the canopy part, and adds five textures in `Data\TerrData\MiscTex`. The original files are in `ORIGINAL_BACKUP`. No model or shader is changed. Based on BMS 4.38.2 and HTO 1.0.5. The medium version was flown in the F-16C 50+ THK; the other cockpits and the other two strengths passed file checks only.
+Replaces the `materials.mtl` of four cockpits (888, 899, and HTO's 4125 and 4126), only the canopy part, and adds five textures in `Data\TerrData\MiscTex`. The original files are in `ORIGINAL_BACKUP`. No model or shader is changed. Based on BMS 4.38.2 and HTO 1.0.5. Flown in the F-16C 50+ THK: standard medium, and few micro scratches medium and lighter. The other versions and cockpits passed file checks only.
 
 ![Original canopy glass on the left, Canopy Scratches v4 medium on the right, calculated from the texture files](previews/F16_Canopy_Scratches_v4_comparison.jpg)
 
-*Calculated from the texture files with BMS's lighting formulas, not a screenshot. The video shows it in the game.*
+![All six versions side by side, calculated from the texture files](previews/F16_Canopy_Scratches_v4.1_versions.jpg)
+
+*Both pictures are calculated from the texture files with BMS's lighting formulas, they are not screenshots. The video shows it in the game.*
 
 ### HTO - TuAF Model Upgrade and Skin Pack
 For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed Korea (KTO) Block 30, 40 and 50 models, and the Block 50+ gets KTO's detailed F-16C Block 52+ PXIV model, all with Turkish skins outside and in the view from the cockpit:
