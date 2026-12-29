@@ -78,6 +78,8 @@ The zip has six versions, and each one is a complete set. Copy only one `Data` f
 
 Replaces the `materials.mtl` of four cockpits (888, 899, and HTO's 4125 and 4126), only the canopy part, and adds five textures in `Data\TerrData\MiscTex`. The original files are in `ORIGINAL_BACKUP`. No model or shader is changed. Based on BMS 4.38.2 and HTO 1.0.5. Flown in the F-16C 50+ THK: standard medium, and few micro scratches medium and lighter. The other versions and cockpits passed file checks only.
 
+**Guide for AI assistants:** [docs/CANOPY_SCRATCHES_AI_GUIDE.md](docs/CANOPY_SCRATCHES_AI_GUIDE.md) explains how the scratches work: the six options, the files, the exact `materials.mtl` changes, how BMS uses each texture, how the textures were made, what failed on the way, and how to start on another aircraft. Give it to your AI before you ask it to change the canopy. Only the F-16 cockpits above were done; the steps for other aircraft are not tested.
+
 ![Original canopy glass on the left, Canopy Scratches v4 medium on the right, calculated from the texture files](previews/F16_Canopy_Scratches_v4_comparison.jpg)
 
 ![All six versions side by side, calculated from the texture files](previews/F16_Canopy_Scratches_v4.1_versions.jpg)
