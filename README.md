@@ -19,6 +19,7 @@ Unofficial, personal modifications. Each package includes the original files it 
 | F16-PXIV: Skin Slot 3 - TuAF 161. Eagles / Bats | `THK_Block50plus_Korea_Balkans_v6_FULL.zip` | [Release](../../releases/tag/korea-balkans-50plus-v6) | [Read](readmes/THK_Block50plus_Korea_Balkans_v6_FULL.txt) |
 | HTO - TuAF Model Upgrade and Skin Pack v1.3 | `HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.3.zip` | [Release](../../releases/tag/hto-tuaf-pack-v1.3) | [Read](readmes/HTO_TuAF_Model_Upgrade_and_Skin_Pack_v1.3.txt) |
 | F-16 cockpits: Canopy Scratches v4.1 | `F16_Canopy_Scratches_v4.1_FULL.zip` | [Release](../../releases/tag/canopy-scratches-v4) | [Read](readmes/F16_Canopy_Scratches_v4.1_FULL.txt) |
+| HTO - THK F-16 Cockpit Flag v3 | `F16_THK_Cockpit_Flag_v3_FULL.zip` | [Release](../../releases/tag/thk-cockpit-flag-v3) | [Read](readmes/F16_THK_Cockpit_Flag_v3_FULL.txt) |
 | HTO - Bandirma AB Spawn Point Priority Change | `Bandirma_LTBG_Spawn_Priority_v5_FULL.zip` | [Release](../../releases/tag/bandirma-spawn-v5) | [Read](readmes/Bandirma_LTBG_Spawn_Priority_v5_FULL.txt) |
 
 A new version replaces the old one only after it is tested in BMS and approved.
@@ -85,6 +86,22 @@ Replaces the `materials.mtl` of four cockpits (888, 899, and HTO's 4125 and 4126
 ![All six versions side by side, calculated from the texture files](previews/F16_Canopy_Scratches_v4.1_versions.jpg)
 
 *Both pictures are calculated from the texture files with BMS's lighting formulas, they are not screenshots. The video shows it in the game.*
+
+### HTO - THK F-16 Cockpit Flag
+A cloth Turkish flag lies over the glareshield of the THK F-16C Block 30, 40, 50 and 50+, in front of the HUD. It has folds, a sewn hem and a fabric surface, and it reads correctly for someone looking at the jet from the front. For Hellas and Hellas WCP.
+
+The zip has four versions, and each one is a complete set. Copy only one `Data` folder. The options use texture files of two other packages on this page; without that package BMS can crash because of missing textures.
+
+| Folder | Flag shows | You need |
+|---|---|---|
+| `Data` | inside the cockpit | only the Hellas theater |
+| `OPTION_Canopy_Scratches/Data` | inside the cockpit | Canopy Scratches v4.1 |
+| `OPTION_Outside/Data` | inside, and from outside up to 500 ft away | HTO TuAF pack v1.3, not the v1.4 test version |
+| `OPTION_Outside_and_Canopy_Scratches/Data` | inside, and from outside up to 500 ft away | both |
+
+Replaces the model and `materials.mtl` of HTO's cockpits 4125 and 4126; the outside versions also replace the models 5715, 5803, 5809 and 5811. The original files are in `ORIGINAL_BACKUP`. From the seat you normally see only a thin red line; raise your head or lean to the side to look over the panel. Based on BMS 4.38.2 and HTO 1.0.5. The version with both options was flown in BMS with a THK F-16 with the 181. Pars skin; the other versions and jets passed file checks only.
+
+![The flag from the nose, from the front left, from behind the seat and from the seat, rendered from the package files](previews/F16_THK_Cockpit_Flag_v3.jpg)
 
 ### HTO - TuAF Model Upgrade and Skin Pack
 For the HTO theater only. HTO's THK F-16C Block 30, 40 and 50 get the detailed Korea (KTO) Block 30, 40 and 50 models, and the Block 50+ gets KTO's detailed F-16C Block 52+ PXIV model, all with Turkish skins outside and in the view from the cockpit:

@@ -1,0 +1,131 @@
+﻿Turkish cloth flag in the THK F-16 cockpits - v3 - Falcon BMS 4.38, Hellas Theater (HTO)
+Unofficial fan-made modification.
+
+ENGLISH
+WHAT IT IS
+A cloth Turkish flag, about 45 x 30 cm, lies over the glareshield in front of the HUD. It has folds, a
+sewn hem and a fabric surface, and it covers the cable there. It reads correctly for someone looking at
+the jet from the front; from the pilot's seat the crescent is on the right.
+The red is the same as on our TuAF skins (RGB 189, 20, 28).
+
+Jets: F-16C Block 30, 40, 50 and 50+ THK in Hellas and Hellas WCP.
+
+CHOOSE ONE VERSION - PLEASE READ
+Each of the four "Data" folders is a complete set. Copy only one. The options use texture files of two other
+packages. If you copy an option without having that package, BMS can crash because of missing textures.
+
+1) Data
+   Flag inside the cockpit. Needs only the Hellas theater. If you are not sure, take this one.
+2) OPTION_Canopy_Scratches\Data
+   Flag inside the cockpit. For F-16 Canopy Scratches v4.1 (any of its six versions). The scratches stay.
+3) OPTION_Outside\Data
+   Flag inside the cockpit and also visible from outside, up to 500 ft away, on every THK F-16 with every
+   skin of the pack. Needs the HTO TuAF Model Upgrade and Skin Pack v1.3, exactly this version.
+4) OPTION_Outside_and_Canopy_Scratches\Data
+   Like 3, for Canopy Scratches v4.1. Needs both packages.
+
+Both packages: https://github.com/eerturk/Personal-BMS-Modifications
+With the v1.4 test version of the TuAF pack use only 1) or 2): the Block 50+ has a second skin there, and the
+outside files of 3) and 4) do not fit it.
+Versions 1) and 3) use the original canopy glass, so they switch Canopy Scratches off in these jets.
+
+INSTALL
+1. Close BMS.
+2. Back up these folders first:
+   Falcon BMS 4.38\Data\Add-On Hellas\TerrData\Objects\Models\
+   4125, 4126 (cockpits); for 3) and 4) also 5715 (Block 50+), 5803 (Block 30), 5809 (Block 50) and
+   5811 (Block 40)
+3. Copy ONE "Data" folder into your "Falcon BMS 4.38" folder and allow it to replace files.
+In each model folder, always copy or remove all files together (Model_*.bml, Model_*.mti, materials.mtl).
+If you install a canopy package or the TuAF pack again later, copy the flag again afterwards.
+
+UNDO
+Copy the matching "Data" folders from ORIGINAL_BACKUP into your "Falcon BMS 4.38" folder:
+- Installed 1) or 3): Cockpit_original_HTO_glass
+- Installed 2) or 4): Cockpit_with_Canopy_Scratches_v4.1
+- Installed 3) or 4): also Outside_HTO_TuAF_Pack_v1.3
+The three THK_CockpitFlag pictures in Data\TerrData\MiscTex can stay or be deleted after that.
+
+WHERE YOU SEE IT
+- Outside view: best from above and in front of the nose. From behind, the HUD hides part of it.
+- From your seat: at the normal head position you see only a thin red line. Raise your head, or lean to
+  the side and look over the panel.
+
+TESTED
+Version 4) was flown in BMS with a THK F-16 with the 181. Pars skin. The other three versions and the other
+jets passed file checks only. Based on BMS 4.38.2 and HTO 1.0.5; after a BMS or HTO update do not copy old
+files over new ones.
+
+FILES
+Data\Add-On Hellas\TerrData\Objects\Models\4125 and 4126: Model_0.bml, materials.mtl
+Data\Add-On Hellas\TerrData\Objects\Models\5715, 5803, 5809 and 5811 (only 3 and 4): Model_0 to Model_2 (.bml and .mti),
+materials.mtl
+Data\TerrData\MiscTex: THK_CockpitFlag_ALB.dds, THK_CockpitFlag_ARMW.dds, THK_CockpitFlag_NRM.dds
+The flag adds about 2% to the cockpit model and less than 1% to each outside model.
+The jet and cockpit models belong to Falcon BMS and the Hellas theater team (HTO).
+
+------------------------------------------------------------------------------
+TÜRKÇE
+NEDİR
+HUD'ın önündeki gösterge paneli siperliğinin üzerine serilmiş, yaklaşık 45 x 30 cm kumaş bir Türk bayrağı.
+Kıvrımları, dikişli kenarı ve kumaş dokusu var; oradaki kablonun üstünü örter. Uçağa önden bakan biri için
+doğru okunur; pilot koltuğundan bakınca hilal sağda kalır.
+Kırmızısı TuAF kaplamalarımızla aynıdır (RGB 189, 20, 28).
+
+Uçaklar: Hellas ve Hellas WCP'de F-16C Block 30, 40, 50 ve 50+ THK.
+
+BİR SÜRÜM SEÇİN - LÜTFEN OKUYUN
+Dört "Data" klasörünün her biri tam settir. Yalnızca birini kopyalayın. Seçenekler başka iki paketin doku
+dosyalarını kullanır. O paket sizde yokken seçeneği kopyalarsanız BMS eksik dokular yüzünden çökebilir.
+
+1) Data
+   Bayrak kokpitin içinde. Yalnızca Hellas tiyatrosu gerekir. Emin değilseniz bunu alın.
+2) OPTION_Canopy_Scratches\Data
+   Bayrak kokpitin içinde. F-16 Canopy Scratches v4.1 için (altı sürümünün hepsi). Çizikler kalır.
+3) OPTION_Outside\Data
+   Bayrak hem kokpitin içinde hem de dışarıdan görünür, yaklaşık 500 ft (150 m) uzaklığa kadar; paketteki
+   bütün THK F-16'larda ve bütün kaplamalarda. HTO TuAF Model Upgrade and Skin Pack v1.3 gerekir, tam olarak
+   bu sürüm.
+4) OPTION_Outside_and_Canopy_Scratches\Data
+   3 gibi, Canopy Scratches v4.1 için. İki paket de gerekir.
+
+İki paket de burada: https://github.com/eerturk/Personal-BMS-Modifications
+TuAF paketinin v1.4 test sürümüyle yalnızca 1) ya da 2)'yi kullanın: orada Block 50+ için ikinci bir kaplama
+var ve 3) ile 4)'ün dış dosyaları ona uymaz.
+1) ve 3) orijinal kanopi camını kullanır, yani bu uçaklarda Canopy Scratches'ı kapatır.
+
+KURULUM
+1. BMS'i kapatın.
+2. Önce şu klasörleri yedekleyin:
+   Falcon BMS 4.38\Data\Add-On Hellas\TerrData\Objects\Models\
+   4125, 4126 (kokpitler); 3) ve 4) için ayrıca 5715 (Block 50+), 5803 (Block 30), 5809 (Block 50) ve
+   5811 (Block 40)
+3. TEK BİR "Data" klasörünü "Falcon BMS 4.38" klasörünüze kopyalayın ve dosyaların değiştirilmesine izin verin.
+Her model klasöründe bütün dosyaları her zaman birlikte kopyalayın ya da birlikte geri alın (Model_*.bml,
+Model_*.mti, materials.mtl). Sonradan bir kanopi paketini ya da TuAF paketini yeniden kurarsanız ardından
+bayrağı da yeniden kopyalayın.
+
+GERİ ALMA
+ORIGINAL_BACKUP içindeki uygun "Data" klasörlerini "Falcon BMS 4.38" klasörünüze kopyalayın:
+- 1) ya da 3) kuruluysa: Cockpit_original_HTO_glass
+- 2) ya da 4) kuruluysa: Cockpit_with_Canopy_Scratches_v4.1
+- 3) ya da 4) kuruluysa ayrıca: Outside_HTO_TuAF_Pack_v1.3
+Data\TerrData\MiscTex içindeki üç THK_CockpitFlag resmi bundan sonra kalabilir ya da silinebilir.
+
+NEREDE GÖRÜNÜR
+- Dış görünüm: en iyi burnun önünden ve yukarıdan. Arkadan bakınca HUD bir kısmını kapatır.
+- Koltuktan: normal baş konumunda yalnızca ince kırmızı bir çizgi görünür. Başınızı kaldırın ya da yana
+  eğilip panelin üzerinden bakın.
+
+DENENDİ
+4) sürümü BMS'te 181. Pars kaplamalı bir THK F-16 ile uçuldu. Diğer üç sürüm ve diğer uçaklar yalnızca dosya
+kontrolünden geçti. BMS 4.38.2 ve HTO 1.0.5 temel alındı; bir BMS ya da HTO güncellemesinden sonra eski
+dosyaları yenilerin üzerine kopyalamayın.
+
+DOSYALAR
+Data\Add-On Hellas\TerrData\Objects\Models\4125 ve 4126: Model_0.bml, materials.mtl
+Data\Add-On Hellas\TerrData\Objects\Models\5715, 5803, 5809 ve 5811 (yalnızca 3 ve 4): Model_0 - Model_2 (.bml ve .mti),
+materials.mtl
+Data\TerrData\MiscTex: THK_CockpitFlag_ALB.dds, THK_CockpitFlag_ARMW.dds, THK_CockpitFlag_NRM.dds
+Bayrak kokpit modeline yaklaşık %2, her dış modele %1'den az ekler.
+Uçak ve kokpit modelleri Falcon BMS'e ve Hellas tiyatrosu ekibine (HTO) aittir.
